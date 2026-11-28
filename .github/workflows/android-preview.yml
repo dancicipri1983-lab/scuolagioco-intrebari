@@ -1,0 +1,28 @@
+name: Android Preview
+on:
+  push:
+    branches: [android-preview]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y apktool
+          apktool d -f apk/ScuolaGioco.apk -o decoded
+      - run: |
+          python tools/preview_patch.py
+          apktool b decoded -o unsigned.apk
+          keytool -genkeypair -keystore preview.jks -storepass preview123 -keypass preview123 -alias preview -keyalg RSA -keysize 2048 -validity 3650 -dname "CN=ScuolaGioco Preview"
+          BT=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
+          "$(dirname "$BT")/zipalign" -f 4 unsigned.apk aligned.apk
+          "$BT" sign --ks preview.jks --ks-pass pass:preview123 --key-pass pass:preview123 --out ScuolaGioco-Preview.apk aligned.apk
+          "$BT" verify --verbose ScuolaGioco-Preview.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ScuolaGioco-Preview
+          path: ScuolaGioco-Preview.apk
