@@ -19,8 +19,29 @@ Semnarea folosește cheia Preview dacă sunt configurate `PREVIEW_KEYSTORE_BASE6
 
 ## Audit și reconstrucție Android
 
-Versiunea anterioară de workflow a eșuat cu `First type is not attr!` în AAPT. Rularea `46191874647` a trecut după schimbarea la AAPT2. APK-ul are un singur DEX, un WebView și punți native Android pentru voce, microfon, partajare, invitații, rețea, galerie și actualizări. Modificările Preview sunt ținute în fișiere lizibile, aplicate la puncte de integrare verificate. Această procedură construiește un APK reproductibil din baza versionată.
+Versiunea anterioară de workflow a eșuat cu `First type is not attr!` în AAPT. Rularea `46191874647` a trecut după schimbarea la AAPT2. APK-ul are un singur DEX, un WebView și punți native Android pentru voce, microfon, partajare, invitații, rețea, galerie și actualizări. Modificările Preview sunt ținute în fișiere lizibile, aplicate la puncte de integrare verificate. Această procedură permite recompilarea APK-ului din baza versionată.
 
 Un proiect Gradle/Android Studio complet se poate reconstrui prin separarea interfeței WebView într-un modul de assets și reimplementarea punților native, a notificărilor, serviciului de invitații și regulilor de backup. Manifestul și Smali-ul decodat furnizează contractele de compatibilitate. Pentru paritate sunt necesare teste de integrare pe Android și cu două dispozitive. Proiectul Gradle nativ rămâne o etapă separată.
 
 Scripturile Python includ generatoare de întrebări și povești, producție audio Piper, validare și filtrare de conținut, un patch APK istoric și utilitare pentru Scutul/Raspberry Pi. Pentru baseline și Preview se execută `python validate.py` și verificarea sintactică Python. Generatoarele care rescriu pachetul și utilitarele care schimbă starea dispozitivelor sunt verificate prin citire și sintaxă.
+
+## Rezultatele verificărilor
+
+| Verificare | Rezultat |
+| --- | --- |
+| Pachet didactic | `validate.py` a validat v30, 1.224 întrebări pe limbă, 3 povești și 21 de povești ale zilei. |
+| Sursă | Verificarea sintactică a scripturilor Python și a JavaScript-ului Preview a trecut. Am verificat integritatea ZIP și certificatele celor două APK-uri din repository. |
+| Interfață originală și Preview | Chromium a deschis 35 de destinații pentru fiecare variantă fără erori JavaScript la deschidere. Testele au acoperit configurarea, profilul, avatarul, recompensele, raportul, poveștile, biblioteca de limbi, ecranele sociale, harta și intrările în mini-jocuri. |
+| Layout | Cele cinci ecrane principale au fost verificate fără derulare orizontală la 320, 360, 412 și 768 pixeli CSS. |
+| Progres | Răspunsurile corecte au crescut nivelul, unul greșit l-a redus, iar stelele au rămas după redeschidere. Finalizarea simulată a unei etape a deblocat următorul nod pe hartă și a actualizat progresul unei insule. |
+| Generare întrebări | 48 de combinații limbă–clasă în modul mixt și 1.259 de combinații limbă–clasă–materie în modul individual au produs fiecare o serie de 10 întrebări distincte. Două sesiuni de științe au pornit cu întrebări diferite. |
+| Piper offline | 840 de clipuri incluse, câte 105 în fiecare din cele opt limbi. În Chromium, cu accesul la internet blocat, s-a redat câte un fișier per limbă. |
+| Protecția versiunii originale | `main` a fost verificată la `df362e7a6d60e2a6f67ac7522ff337245ee4ca57`. SHA-256 al APK-ului original este `72ad4055ea897f535e04d7bc755944ce3d8ea0be4b12950a8519576a75036e43`. Certificatul SHA-256 de producție este `f9d1e4ffbce88016548c569d8cffddd6f4ab73458d820e6f6920a963ea54d85a`. |
+
+Testul de deschidere acoperă randarea inițială și nu garantează toate interacțiunile de pe fiecare ecran. Duelurile cu două dispozitive, chatul, invitațiile și notificările, microfonul și camera, sincronizarea online, importul complet de backup, scripturile pe Raspberry Pi și rundele complete ale tuturor mini-jocurilor rămân neverificate cap-coadă. Mai rămân verificarea pe telefoane fizice, un benchmark de performanță și o evaluare auditivă a tuturor înregistrărilor. Ecranele secundare păstrează layoutul lor original sub tema comună.
+
+Rularea GitHub Actions [46194020454](https://github.com/dancicipri1983-lab/scuolagioco-intrebari/actions/runs/46194020454), pentru commitul `87c49aa`, a trecut cu ambele joburi. Pe emulatorul Android 14 (API 34), `adb` a instalat ambele APK-uri pe același dispozitiv. Originalul și Preview au pornit fiecare cu `Status: ok`, iar testul a verificat WebView-ul ambelor aplicații. AAPT2, verificarea și semnarea APK-ului, alinierea și încărcarea artefactului au trecut. Primele încercări au evidențiat lipsa `sdkmanager` pe runner și lipsa temporară a arborelui de accesibilitate după pornire. Workflow-ul instalează explicit SDK-ul, iar testul Android reîncearcă după primul cadru.
+
+APK-ul testat se găsește în [artefactul GitHub Actions](https://github.com/dancicipri1983-lab/scuolagioco-intrebari/actions/runs/46194020454/artifacts/15283046476). SHA-256 al APK-ului este `6c5a85f2f46a8d4dffb35f22d3e340bc8e7de920ef6f26dae39a90f2312b5f8b`. Certificatul Preview are SHA-256 `0daad749ea7b2b1c340b7338497a165b1bbd1a8253668e04b14b00e288d7df27`.
+
+Workflow-ul separat [Voice preview](https://github.com/dancicipri1983-lab/scuolagioco-intrebari/actions/runs/46186118370) a publicat mostre Piper și Kokoro pentru evaluare. Android Preview împachetează corpusul Piper lexical existent în repository.
