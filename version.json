@@ -1,16 +1,16 @@
 {
- "vc": 68,
- "vn": "12.3",
+ "vc": 69,
+ "vn": "12.4",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/ScuolaGioco.apk",
  "date": "2026-11-28",
  "n": {
-  "ro": "Mai puține permisiuni sensibile (fără cererea de „ignorare a optimizării bateriei”), ca Google Play Protect să aibă mai puține motive de avertizare.",
-  "it": "Meno permessi sensibili, per ridurre gli avvisi di Google Play Protect.",
-  "en": "Fewer sensitive permissions, to reduce Google Play Protect warnings.",
-  "es": "Menos permisos sensibles.",
-  "fr": "Moins d'autorisations sensibles.",
-  "de": "Weniger sensible Berechtigungen.",
-  "nb": "Færre sensitive tillatelser.",
-  "pl": "Mniej wrażliwych uprawnień."
+  "ro": "Buton nou „🆕 Noutăți” pe pagina principală: vezi ce s-a schimbat la fiecare versiune și încerci direct exercițiile noi.",
+  "it": "Nuovo pulsante «🆕 Novità» nella pagina principale: vedi cosa è cambiato e provi subito i nuovi esercizi.",
+  "en": "New “🆕 What's new” button on the home page.",
+  "es": "Nuevo botón «🆕 Novedades».",
+  "fr": "Nouveau bouton « 🆕 Nouveautés ».",
+  "de": "Neuer Knopf „🆕 Neuigkeiten“.",
+  "nb": "Ny knapp «🆕 Nyheter».",
+  "pl": "Nowy przycisk „🆕 Nowości”."
  }
 }
