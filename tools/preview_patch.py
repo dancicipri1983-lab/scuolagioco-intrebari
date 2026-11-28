@@ -68,7 +68,9 @@ def patch_manifest(path):
 
 def set_preview_version(path):
     source = path.read_text(encoding="utf-8")
-    source = replace_once(source, "versionCode: 69", "versionCode: 70")
+    source, count = re.subn(r"(?m)^(  versionCode: )['\"]?69['\"]?$", r"\g<1>70", source)
+    if count != 1:
+        raise ValueError("Expected original version code 69")
     source, count = re.subn(r"(?m)^(  versionName: )['\"]?12\.4['\"]?$",
                             r"\g<1>12.4-preview.2", source)
     if count != 1:
