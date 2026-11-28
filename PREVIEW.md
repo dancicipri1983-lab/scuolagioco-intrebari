@@ -49,3 +49,13 @@ Workflow-ul separat [Voice preview](https://github.com/dancicipri1983-lab/scuola
 ## Parcursul de aventură
 
 Ecranul principal oferă acces direct la următoarea insulă de parcurs, la hartă, provocarea zilei, recompense și profil. „Explorează” reunește cardurile existente, cu comenzile și condițiile lor de disponibilitate. Prima insulă are o misiune ilustrată cu Pico și patru repere de restaurare a pădurii. Reperele citesc progresul existent, iar numărul de răspunsuri necesare și recompensele sunt gestionate de joc ca înainte. Noile texte sunt disponibile în toate cele opt limbi.
+
+Versiunea nouă afișează `12.4-preview.2` (cod 70). Versiunea de producție folosită ca bază este 12.4 (cod 69). Sistemul de semnare rămâne separat pentru Preview.
+
+În Chromium am comparat ecranele principale din APK-ul Preview anterior și din noul build. Toate cele 58 de comenzi existente au rămas accesibile. Am deschis Biblioteca de limbi din „Explorează”, am parcurs primul quiz al pădurii cu zece răspunsuri, am revenit din ecranul rezultatului și am verificat că reperul restaurat persistă după redeschidere. Am verificat alegerea următoarei insule cu prima marcată completă. Au trecut și verificările de deschidere pentru 35 de destinații, generarea a 480 de întrebări în modul mixt, redarea câte unui clip offline în toate cele opt limbi și verificările de layout la patru dimensiuni.
+
+Am parcurs și misiunea integrală în Chromium, cu cele 35 de răspunsuri din trei etape și confruntarea finală. Jocul a marcat toate patru reperele, a acordat stelele și a deblocat insula următoare. În test au fost reduse pauzele dintre întrebări.
+
+Compilarea a fost verificată cu Apktool 2.10 local și cu Apktool 2.7 în CI. Prima rulare cu versiunea nouă a eșuat deoarece Apktool 2.7 scrie codul de versiune între ghilimele. Patch-ul acceptă ambele formate. APK-ul `12.4-preview.2` este în [artefactul GitHub Actions](https://github.com/dancicipri1983-lab/scuolagioco-intrebari/actions/runs/46195254758/artifacts/15283336543). SHA-256 verificat local este `eb617fda879fa5eddb2813d428beaca266b86b3fa317337c993ea4d6c6c552c5`.
+
+Joburile de compilare și de test Android din [rularea 46195254758](https://github.com/dancicipri1983-lab/scuolagioco-intrebari/actions/runs/46195254758) au trecut pentru commitul `fa06aed`. APK-ul original și `12.4-preview.2` s-au instalat împreună și au pornit pe emulatorul Android 14. Compilarea folosește o cheie Preview distinctă de cea a artefactului Preview anterior.
