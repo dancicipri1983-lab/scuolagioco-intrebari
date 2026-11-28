@@ -1,0 +1,28 @@
+name: Voice preview
+on:
+  push:
+    branches: [voice-preview]
+    paths:
+      - tools/voice_preview.py
+      - .github/workflows/voice-preview.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install piper-tts kokoro soundfile scipy
+      - run: python tools/voice_preview.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice-samples
+          path: voice-samples/
