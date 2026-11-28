@@ -165,6 +165,89 @@
     pl: ['Odkrywaj', 'Mój profil', 'Nagrody'],
   };
   const words = () => labels[LC] || labels.en;
+  const journey = {
+    "ro": [
+      "Continuă aventura",
+      "Alege o insulă",
+      "Aventura de azi",
+      "Ajută-l pe Pico să refacă pădurea. Fiecare etapă trecută deblochează următoarea.",
+      "🌱 Semințe",
+      "🍄 Ciuperci",
+      "🌿 Puieți",
+      "🌳 Pădure"
+    ],
+    "it": [
+      "Continua l’avventura",
+      "Scegli un’isola",
+      "L’avventura di oggi",
+      "Aiuta Pico a far rinascere il bosco. Ogni tappa superata sblocca la prossima.",
+      "🌱 Semi",
+      "🍄 Funghi",
+      "🌿 Germogli",
+      "🌳 Bosco"
+    ],
+    "en": [
+      "Continue adventure",
+      "Choose an island",
+      "Today’s adventure",
+      "Help Pico restore the forest. Each completed stage unlocks the next.",
+      "🌱 Seeds",
+      "🍄 Mushrooms",
+      "🌿 Saplings",
+      "🌳 Forest"
+    ],
+    "es": [
+      "Continúa la aventura",
+      "Elige una isla",
+      "La aventura de hoy",
+      "Ayuda a Pico a recuperar el bosque. Cada etapa superada desbloquea la siguiente.",
+      "🌱 Semillas",
+      "🍄 Setas",
+      "🌿 Brotes",
+      "🌳 Bosque"
+    ],
+    "fr": [
+      "Continuer l’aventure",
+      "Choisir une île",
+      "L’aventure du jour",
+      "Aide Pico à restaurer la forêt. Chaque étape réussie débloque la suivante.",
+      "🌱 Graines",
+      "🍄 Champignons",
+      "🌿 Pousses",
+      "🌳 Forêt"
+    ],
+    "de": [
+      "Abenteuer fortsetzen",
+      "Wähle eine Insel",
+      "Das heutige Abenteuer",
+      "Hilf Pico, den Wald wieder aufzubauen. Jede geschaffte Etappe schaltet die nächste frei.",
+      "🌱 Samen",
+      "🍄 Pilze",
+      "🌿 Setzlinge",
+      "🌳 Wald"
+    ],
+    "nb": [
+      "Fortsett eventyret",
+      "Velg en øy",
+      "Dagens eventyr",
+      "Hjelp Pico med å gjenreise skogen. Hvert fullførte trinn låser opp det neste.",
+      "🌱 Frø",
+      "🍄 Sopp",
+      "🌿 Småtrær",
+      "🌳 Skog"
+    ],
+    "pl": [
+      "Kontynuuj przygodę",
+      "Wybierz wyspę",
+      "Dzisiejsza przygoda",
+      "Pomóż Pico odbudować las. Każdy ukończony etap odblokowuje następny.",
+      "🌱 Nasiona",
+      "🍄 Grzyby",
+      "🌿 Sadzonki",
+      "🌳 Las"
+    ]
+  };
+  const journeyWords = () => journey[LC] || journey.en;
   const art = (name, role = '') => `<img class="preview-art ${role}" src="preview/art/${name}.webp" alt="" draggable="false">`;
   const appear = show;
   show = function (html, name) {
@@ -174,6 +257,9 @@
       image.loading = 'lazy';
       image.decoding = 'async';
     });
+    if (name === 'result' && ['isl', 'boss'].includes(sess?.kind) && sess.extra?.isl === 0) {
+      surface.insertAdjacentHTML('beforeend', `<div class="bar"><button class="big" onclick="islOpen(0)">${esc(tA('is_n')[0])}</button></div>`);
+    }
     if (name === 'quiz') {
       surface.querySelectorAll('.opt').forEach((option, index) => option.dataset.letter = String.fromCharCode(65 + index));
       const mascot = surface.querySelector('.qpico .pbase');
@@ -196,6 +282,17 @@
       </div>`, 'preview-profile');
   };
 
+  function nextIsland() {
+    const state = islSt();
+    return ISL.findIndex((_, index) => index <= state.u && (state.l[index] || 0) < 4);
+  }
+
+  globalThis.previewContinue = function () {
+    const index = nextIsland();
+    return index < 0 ? islScr() : islOpen(index);
+  };
+
+  let exploreOpen = false;
   const originalHome = home;
   home = function () {
     originalHome();
@@ -213,11 +310,38 @@
     }
     const actions = root.querySelector('.magic-top-actions');
     actions?.insertAdjacentHTML('beforeend', `<button class="magic-icon-btn" onclick="previewProfile()" aria-label="${words()[1]}">${S.avt ? avSVG(S.avt, 26) : esc(S.av)}</button>`);
-    hero?.insertAdjacentHTML('afterend', `<nav class="preview-destinations" aria-label="${words()[0]}">
+    if (!hero) return;
+    const index = nextIsland();
+    const title = hero.querySelector('h1');
+    const kicker = hero.querySelector('.hero-kicker');
+    const cta = hero.querySelector('.hero-cta');
+    if (title) title.textContent = index < 0 ? t('is_t') : tA('is_n')[index];
+    if (kicker) kicker.textContent = journeyWords()[2];
+    if (cta) {
+      cta.setAttribute('onclick', 'previewContinue()');
+      cta.textContent = index < 0 ? journeyWords()[1] : journeyWords()[0];
+    }
+
+    // Move the original cards as nodes so their IDs and event handlers stay intact.
+    const extra = document.createElement('details');
+    extra.className = 'preview-explore';
+    extra.open = exploreOpen;
+    const summary = document.createElement('summary');
+    summary.textContent = words()[0];
+    extra.append(summary);
+    const catalog = document.createElement('div');
+    catalog.className = 'preview-catalog';
+    extra.append(catalog);
+    for (const child of [...root.children]) {
+      if (child !== hero && !child.matches('.magic-top')) catalog.append(child);
+    }
+    extra.addEventListener('toggle', () => { exploreOpen = extra.open; });
+    hero.insertAdjacentHTML('afterend', `<nav class="preview-destinations" aria-label="${words()[0]}">
       <button onclick="islScr()">${art('map')}<b>${t('is_t')}</b></button>
-      <button onclick="adventureMenu()">${art('book')}<b>${t('adv')}</b></button>
+      <button onclick="startDaily()">${art('book')}<b>${t('daily')}</b></button>
       <button onclick="prizes()">${art('chest')}<b>${words()[2]}</b></button>
     </nav>`);
+    root.append(extra);
   };
 
   const originalPrizes = prizes;
@@ -242,6 +366,21 @@
           <small>${locked ? '🔒 ' + t('is_lock') : '⭐ ' + Math.min(points, 4) + '/4'}</small>
         </button>`;
       }).join('')}</div>`, 'isl');
+  };
+
+  const openIsland = islOpen;
+  islOpen = function (index) {
+    openIsland(index);
+    if (index !== 0) return;
+    const card = app.querySelector('.scr > .card');
+    if (!card) return;
+    const points = Math.max(0, Math.min(4, islSt().l[0] || 0));
+    const text = journeyWords();
+    card.insertAdjacentHTML('beforebegin', `<section class="preview-forest">
+      <div class="preview-forest-scene">${picoSVG(112, 'bob', points === 4 ? 'clap' : 'point')}</div>
+      <p>${esc(text[3])}</p>
+      <ol>${text.slice(4).map((label, stage) => `<li class="${stage < points ? 'restored' : ''}" ${stage === points ? 'aria-current="step"' : ''}>${esc(label)}</li>`).join('')}</ol>
+    </section>`);
   };
 
   const bundled = JSON.parse(globalThis.previewPack);

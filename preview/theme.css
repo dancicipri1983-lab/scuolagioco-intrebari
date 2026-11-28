@@ -225,3 +225,53 @@ body {
   border: 0;
   line-height: 0;
 }
+
+.preview-explore {
+  border: 1px solid var(--preview-edge);
+  border-radius: 22px;
+  background: #242040;
+}
+.preview-explore summary {
+  padding: 16px 18px;
+  font-weight: 850;
+  cursor: pointer;
+}
+.preview-catalog {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0 10px 14px;
+}
+.preview-forest {
+  overflow: hidden;
+  margin-bottom: 14px;
+  border: 1px solid var(--preview-edge);
+  border-radius: 24px;
+  background: #242040;
+}
+.preview-forest-scene {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  min-height: 150px;
+  padding: 10px;
+  background: url(art/valley.webp) center 65% / cover;
+}
+.preview-forest p { margin: 14px 14px 8px; }
+.preview-forest ol {
+  list-style: none;
+  padding: 0;
+  margin: 0 12px 12px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+.preview-forest li {
+  min-width: 0;
+  padding: 6px 8px;
+  color: var(--preview-muted);
+  border: 1px solid var(--preview-edge);
+  border-radius: 10px;
+}
+.preview-forest li.restored { background: #255244; color: #e1ffde; }
+.preview-forest li[aria-current] { border-color: var(--preview-gold); color: var(--preview-gold); }

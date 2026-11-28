@@ -45,3 +45,7 @@ Rularea GitHub Actions [46194020454](https://github.com/dancicipri1983-lab/scuol
 APK-ul testat se găsește în [artefactul GitHub Actions](https://github.com/dancicipri1983-lab/scuolagioco-intrebari/actions/runs/46194020454/artifacts/15283046476). SHA-256 al APK-ului este `6c5a85f2f46a8d4dffb35f22d3e340bc8e7de920ef6f26dae39a90f2312b5f8b`. Certificatul Preview are SHA-256 `0daad749ea7b2b1c340b7338497a165b1bbd1a8253668e04b14b00e288d7df27`.
 
 Workflow-ul separat [Voice preview](https://github.com/dancicipri1983-lab/scuolagioco-intrebari/actions/runs/46186118370) a publicat mostre Piper și Kokoro pentru evaluare. Android Preview împachetează corpusul Piper lexical existent în repository.
+
+## Parcursul de aventură
+
+Ecranul principal oferă acces direct la următoarea insulă de parcurs, la hartă, provocarea zilei, recompense și profil. „Explorează” reunește cardurile existente, cu comenzile și condițiile lor de disponibilitate. Prima insulă are o misiune ilustrată cu Pico și patru repere de restaurare a pădurii. Reperele citesc progresul existent, iar numărul de răspunsuri necesare și recompensele sunt gestionate de joc ca înainte. Noile texte sunt disponibile în toate cele opt limbi.
