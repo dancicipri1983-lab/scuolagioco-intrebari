@@ -1,0 +1,226 @@
+:root {
+  color-scheme: dark;
+  --preview-deep: #100d22;
+  --preview-panel: #242040;
+  --preview-ink: #fff3dc;
+  --preview-muted: #d1c5e6;
+  --preview-edge: #8874ba66;
+  --preview-gold: #ffd88e;
+}
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: radial-gradient(ellipse at 80% 0%, #322459 0%, transparent 42%), var(--preview-deep);
+  color: var(--preview-ink);
+}
+#app { max-width: 760px; }
+#app .scr { padding-inline: clamp(12px, 4vw, 24px); }
+#app :focus-visible { outline: 3px solid var(--preview-gold); outline-offset: 3px; }
+#app .sub, #app .lv, #app .lbl { color: var(--preview-muted); }
+#app .card, #app .qcard, #app .res, #app .magic-parent-area {
+  background: linear-gradient(145deg, #30284d, #201b37);
+  color: var(--preview-ink);
+  border: 1px solid var(--preview-edge);
+  border-radius: 24px;
+  box-shadow: 0 8px 18px #08041345;
+}
+#app .note { background: #292142; color: var(--preview-ink); }
+#app .chip, #app .avb, #app .big:not(.pri) {
+  background: #35294f;
+  border-color: var(--preview-edge);
+  color: var(--preview-ink);
+}
+#app .chip.on, #app .avb.on { background: #674bb3; }
+#app .big.pri, #app .hero-cta {
+  background: linear-gradient(160deg, #ffdf9a, #eeb567);
+  color: #2f1d38;
+  border: 0;
+  box-shadow: 0 4px 0 #ad714c;
+}
+#app .big { min-height: 48px; }
+#app .field { background: #18142e; color: var(--preview-ink); border-color: var(--preview-edge); }
+#app .magic-top {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding-inline: 0;
+  gap: 8px;
+}
+#app .magic-top .hello { color: var(--preview-ink); }
+#app .magic-eyebrow { color: var(--preview-gold); letter-spacing: .13em; font-size: 9px; }
+#app .magic-avatar { display: none; }
+#app .magic-icon-btn, #app .magic-stars, #app .qtop .pill, #app .qtop .x {
+  background: #372c57;
+  color: var(--preview-ink);
+  border: 1px solid var(--preview-edge);
+}
+#app .magic-icon-btn { min-width: 42px; min-height: 42px; }
+#app .magic-hero {
+  min-height: 260px;
+  isolation: isolate;
+  border-radius: 30px;
+  color: var(--preview-ink);
+  background: linear-gradient(90deg, #18122ee8, #18122e30), url(art/valley.webp) center / cover, #21183e;
+  border: 1px solid #b49aff84;
+  box-shadow: 0 12px 30px #0a051a80;
+}
+#app .hero-copy { max-width: 70%; }
+#app .hero-copy h1 {
+  color: #fff4d6;
+  font-family: Georgia, serif;
+  font-size: clamp(27px, 8vw, 54px);
+  text-shadow: 0 2px 9px #100a24;
+  line-height: 1;
+}
+#app .hero-copy p { color: #eee0ff; }
+#app .hero-kicker { color: var(--preview-gold); background: #201436b8; }
+#app .hero-spark, #app .hero-orb, #app .section-kicker, #app .section-count { display: none; }
+#app .hero-mascot { right: 2%; bottom: 2%; pointer-events: none; }
+#app .hero-mascot .pico { pointer-events: auto; }
+#app .magic-section-head .sec { color: #f8e6ff; }
+#app .magic-subj, #app .magic-game {
+  background: linear-gradient(155deg, #35294f, #211a39);
+  border: 1px solid var(--preview-edge);
+  color: var(--preview-ink);
+  box-shadow: none;
+  min-width: 0;
+}
+#app .magic-subj { display: grid; justify-items: center; text-align: center; min-height: 132px; }
+#app .magic-subj .ic, #app .magic-game .ic { background: #483564; font-size: 36px; }
+#app .magic-subj .subj-go { display: none; }
+#app .magic-subj .nm, #app .magic-game .nm { color: var(--preview-ink); overflow-wrap: anywhere; }
+#app .magic-bottom button { color: var(--preview-ink); background: #30264b; }
+.preview-art { display: block; width: 100%; max-width: 132px; aspect-ratio: 1; object-fit: contain; }
+.preview-destinations {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 8px;
+  margin: 14px 0;
+}
+.preview-destinations > button, .preview-island {
+  display: grid;
+  place-items: center;
+  align-content: start;
+  min-width: 0;
+  padding: 7px 4px 12px;
+  border: 1px solid var(--preview-edge);
+  border-radius: 19px;
+  background: #181330;
+  color: var(--preview-ink);
+  font: inherit;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.preview-destinations b { font-size: clamp(.8rem, 3.6vw, 1rem); }
+.preview-islands {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 22px 12px;
+  padding: 20px 10px;
+  border-radius: 26px;
+  background: linear-gradient(#19122e50,#19122e85), url(art/valley.webp) center / cover, #251a45;
+}
+.preview-island { align-content: center; background: #181330e8; padding: 8px 8px 12px; }
+.preview-island small { color: var(--preview-gold); margin-top: 4px; }
+.preview-island:disabled { filter: saturate(.45); }
+.preview-profile, .preview-prize-banner {
+  display: grid;
+  justify-items: center;
+  padding: 18px;
+  margin: 0 0 14px;
+  border: 1px solid var(--preview-edge);
+  border-radius: 25px;
+  background: radial-gradient(ellipse at top,#483468,#181330 74%);
+  text-align: center;
+}
+.preview-profile h1 { margin: 8px 0 0; overflow-wrap: anywhere; }
+.preview-profile p { margin: 6px 0; color: var(--preview-muted); }
+.preview-profile strong, .preview-prize-banner strong { color: var(--preview-gold); font-size: 1.3rem; }
+.preview-profile .big { margin-top: 12px; }
+.preview-avatar {
+  width: 105px;
+  height: 105px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #bc9df2;
+  border-radius: 34%;
+  background: #7254a9;
+  font-size: 58px;
+}
+[data-screen="preview-profile"] .preview-destinations { grid-template-columns: repeat(2,minmax(0,1fr)); }
+#app[data-screen="quiz"] .qtop { background: transparent; color: var(--preview-ink); }
+#app[data-screen="quiz"] .qcard { min-height: 170px; display: grid; place-items: center; padding: 28px 14px 18px; }
+#app[data-screen="quiz"] .qt { color: var(--preview-ink); font-size: clamp(20px, 5.6vw, 32px); }
+#app[data-screen="quiz"] .tag { color: #fff; background: #513976 !important; }
+#app[data-screen="quiz"] .opt {
+  position: relative;
+  min-height: 70px;
+  padding: 13px 8px 13px 37px;
+  border-radius: 18px;
+  border: 1px solid var(--preview-edge);
+  background: #2d2347;
+  color: var(--preview-ink);
+  overflow-wrap: anywhere;
+  box-shadow: 0 3px 0 #171129;
+}
+#app[data-screen="quiz"] .opt::before {
+  content: attr(data-letter);
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  translate: 0 -50%;
+  width: 23px;
+  line-height: 25px;
+  border-radius: 7px;
+  background: #503d78;
+  color: white;
+  font-size: 13px;
+}
+#app[data-screen="quiz"] .opt.ok { background: #205744; border-color: #91e8b9; }
+#app[data-screen="quiz"] .opt.ko { background: #69344b; border-color: #ff9fae; }
+#app[data-screen="quiz"] .xbox { color: #29213a; }
+#app .mapbox { background: linear-gradient(#1a123445,#1a123455), url(art/valley.webp) top center / 100% auto repeat-y, #211837 !important; }
+#app .mnode.cur { outline: 4px solid var(--preview-gold); }
+#app .mnode.lock { background: #3c3558; }
+#app .pico.happy { animation: preview-hop .48s ease-out 2; }
+#app .pico.sad { animation: preview-nod .65s ease-out; }
+@keyframes preview-hop { 50% { transform: translateY(-10px) rotate(-5deg); } }
+@keyframes preview-nod { 50% { transform: translateY(3px) rotate(7deg); } }
+@media (max-width: 375px) {
+  #app .hero-mascot { transform: scale(.8); transform-origin: right bottom; }
+  #app .magic-top-actions { gap: 3px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #app *, #app *::before, #app *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+#app .scr > .qcard {
+  background: linear-gradient(145deg,#30284d,#201b37);
+  border: 1px solid var(--preview-edge);
+  box-shadow: 0 8px 18px #08041365;
+}
+#app[data-screen="quiz"] .qtop :is(.pill,.x) {
+  background: #372c57;
+  color: var(--preview-ink);
+  border: 1px solid var(--preview-edge);
+  box-shadow: none;
+}
+#app[data-screen="quiz"] .vis { color: var(--preview-gold); }
+#app[data-screen="quiz"] .vis svg { max-width: 100%; }
+#app .prog { background: #4d3b6c; }
+#app .prog i { background: linear-gradient(90deg,#b688ff,#ffd88e); }
+#app .magic-subj.mix-subj, #app .magic-game {
+  background: linear-gradient(155deg, #35294f, #211a39) !important;
+}
+#app .newsbtn, #app .magic-quick-card, #app .nwbtn, #app .explore-card {
+  background: linear-gradient(145deg,#37284f,#221b3a) !important;
+  color: var(--preview-ink);
+  border: 1px solid var(--preview-edge);
+  box-shadow: none;
+}
+#app .magic-quick-card small, #app .nwbtn small, #app .explore-card small { color: var(--preview-muted); }
+.preview-pico-button {
+  background: transparent;
+  padding: 0;
+  border: 0;
+  line-height: 0;
+}

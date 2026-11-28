@@ -7,23 +7,52 @@ permissions:
   contents: read
 jobs:
   preview:
+    if: github.ref == 'refs/heads/android-preview'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: |
+      - name: Validate questions and Preview sources
+        run: |
+          python validate.py
+          python -m py_compile tools/preview_patch.py
+          node --check preview/app.js
+      - name: Install Android packaging tools
+        run: |
           sudo apt-get update
           sudo apt-get install -y apktool
+          sdkmanager 'build-tools;35.0.0'
+      - name: Build and verify isolated APK
+        env:
+          PREVIEW_KEYSTORE_BASE64: ${{ secrets.PREVIEW_KEYSTORE_BASE64 }}
+          PREVIEW_KEY_PASSWORD: ${{ secrets.PREVIEW_KEY_PASSWORD }}
+        run: |
+          bt="$ANDROID_HOME/build-tools/35.0.0"
           apktool d -f apk/ScuolaGioco.apk -o decoded
-      - run: |
           python tools/preview_patch.py
-          BT=$(find "$ANDROID_HOME/build-tools" -name aapt2 | sort -V | tail -1)
-          apktool b --use-aapt2 -a "$BT" decoded -o unsigned.apk
-          keytool -genkeypair -keystore preview.jks -storepass preview123 -keypass preview123 -alias preview -keyalg RSA -keysize 2048 -validity 3650 -dname "CN=ScuolaGioco Preview"
-          BT=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
-          "$(dirname "$BT")/zipalign" -f 4 unsigned.apk aligned.apk
-          "$BT" sign --ks preview.jks --ks-pass pass:preview123 --key-pass pass:preview123 --out ScuolaGioco-Preview.apk aligned.apk
-          "$BT" verify --verbose ScuolaGioco-Preview.apk
+          apktool b --use-aapt2 -a "$bt/aapt2" decoded -o unsigned.apk
+          keystore="$RUNNER_TEMP/scuolagioco-preview.p12"
+          if [[ -n "$PREVIEW_KEYSTORE_BASE64" ]]; then
+            printf '%s' "$PREVIEW_KEYSTORE_BASE64" | base64 -d > "$keystore"
+          else
+            PREVIEW_KEY_PASSWORD=$(openssl rand -hex 20)
+            export PREVIEW_KEY_PASSWORD
+            keytool -genkeypair -storetype PKCS12 -keystore "$keystore" \
+              -storepass:env PREVIEW_KEY_PASSWORD -alias preview -keyalg RSA -keysize 2048 \
+              -validity 3650 -dname "CN=ScuolaGioco Preview"
+          fi
+          "$bt/zipalign" -P 16 -f 4 unsigned.apk aligned.apk
+          "$bt/apksigner" sign --ks "$keystore" --ks-key-alias preview \
+            --ks-pass env:PREVIEW_KEY_PASSWORD --out ScuolaGioco-Preview.apk aligned.apk
+          "$bt/apksigner" verify --verbose --print-certs ScuolaGioco-Preview.apk
+          "$bt/zipalign" -c -P 16 4 ScuolaGioco-Preview.apk
+          "$bt/aapt" dump badging ScuolaGioco-Preview.apk > badging.txt
+          grep "^package: name='it.cipri.scuolagioco.preview'" badging.txt
+          grep "^launchable-activity: name='it.cipri.scuolagioco.MainActivity'" badging.txt
+          sha256sum ScuolaGioco-Preview.apk > ScuolaGioco-Preview.sha256
       - uses: actions/upload-artifact@v4
         with:
           name: ScuolaGioco-Preview
-          path: ScuolaGioco-Preview.apk
+          path: |
+            ScuolaGioco-Preview.apk
+            ScuolaGioco-Preview.sha256
+          if-no-files-found: error
