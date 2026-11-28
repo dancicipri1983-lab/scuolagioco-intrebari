@@ -66,6 +66,16 @@ def patch_manifest(path):
     manifest.write(path, encoding="utf-8", xml_declaration=True)
 
 
+def set_preview_version(path):
+    source = path.read_text(encoding="utf-8")
+    source = replace_once(source, "versionCode: 69", "versionCode: 70")
+    source, count = re.subn(r"(?m)^(  versionName: )['\"]?12\.4['\"]?$",
+                            r"\g<1>12.4-preview.2", source)
+    if count != 1:
+        raise ValueError("Expected original version name 12.4")
+    path.write_text(source, encoding="utf-8")
+
+
 def disable_native_updater(decoded):
     updater = decoded / "smali/it/cipri/scuolagioco/UpdCheck.smali"
     text, count = re.subn(
@@ -86,4 +96,5 @@ if __name__ == "__main__":
     if not args.assets_only:
         patch_manifest(args.decoded / "AndroidManifest.xml")
         disable_native_updater(args.decoded)
+        set_preview_version(args.decoded / "apktool.yml")
     patch_assets(args.decoded / "assets")

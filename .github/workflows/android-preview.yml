@@ -48,7 +48,7 @@ jobs:
           "$bt/apksigner" verify --verbose --print-certs ScuolaGioco-Preview.apk
           "$bt/zipalign" -c -P 16 4 ScuolaGioco-Preview.apk
           "$bt/aapt" dump badging ScuolaGioco-Preview.apk > badging.txt
-          grep "^package: name='it.cipri.scuolagioco.preview'" badging.txt
+          grep "^package: name='it.cipri.scuolagioco.preview' versionCode='70' versionName='12.4-preview.2'" badging.txt
           grep "^launchable-activity: name='it.cipri.scuolagioco.MainActivity'" badging.txt
           sha256sum ScuolaGioco-Preview.apk > ScuolaGioco-Preview.sha256
       - uses: actions/upload-artifact@v4
