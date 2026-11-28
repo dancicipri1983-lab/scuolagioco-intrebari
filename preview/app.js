@@ -335,6 +335,7 @@
     for (const child of [...root.children]) {
       if (child !== hero && !child.matches('.magic-top')) catalog.append(child);
     }
+    catalog.insertAdjacentHTML('afterbegin', `<button class="big preview-catalog-adventure" onclick="adventureMenu()">🧭 ${t('adv')}</button>`);
     extra.addEventListener('toggle', () => { exploreOpen = extra.open; });
     hero.insertAdjacentHTML('afterend', `<nav class="preview-destinations" aria-label="${words()[0]}">
       <button onclick="islScr()">${art('map')}<b>${t('is_t')}</b></button>
