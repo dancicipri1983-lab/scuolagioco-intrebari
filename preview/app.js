@@ -42,16 +42,17 @@
   fromBank = function (bank, grade, level) {
     if (!selecting) return originalBank(bank, grade, level);
     const target = Math.max(0, grade + (level - 1) * .75);
-    const eligible = bank.filter(item => Number.isFinite(item.g) && item.g >= grade - 2 && item.g <= grade + 1);
-    // Built-in banks can start above grade 1. Keep their closest material playable.
-    const pool = eligible.length ? eligible : bank;
     let best;
-    for (const item of pool) {
-      if (selecting.has(identity(item))) continue;
-      const distance = Math.abs(item.g - target) + Math.random() * .5;
+    for (const item of bank) {
+      if (!Number.isFinite(item.g) || selecting.has(identity(item))) continue;
+      // Prefer the age band, then easier review and finally the nearest higher grade.
+      const band = item.g > grade + 1 ? 2 : item.g < grade - 2 ? 1 : 0;
+      const gap = Math.abs(item.g - target);
+      const group = band === 0 ? 0 : band * 20 + gap;
+      const distance = gap + Math.random() * .5;
       const seen = rank(item);
-      if (!best || seen < best.seen || (seen === best.seen && distance < best.distance)) {
-        best = {item, distance, seen};
+      if (!best || (group - best.group || seen - best.seen || distance - best.distance) < 0) {
+        best = {item, group, seen, distance};
       }
     }
     const chosen = best?.item;

@@ -7,6 +7,7 @@
   --preview-edge: #8874ba66;
   --preview-gold: #ffd88e;
 }
+body::before, body::after { display: none; }
 body {
   margin: 0;
   min-height: 100dvh;
