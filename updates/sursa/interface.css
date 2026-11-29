@@ -51,3 +51,9 @@
 .sg-journey-forest li.is-restored { color: #154e40; background: #dff5e9; border-color: #85bdac; }
 .sg-journey-forest li[aria-current] { border-color: #7659b0; font-weight: 800; }
 .sg-journey-result button { width: 100%; }
+
+.sg-share { text-align: center; }
+.sg-share-qr { width: 200px; height: 200px; margin: 10px auto; display: block; background: #fff; border-radius: 12px; padding: 6px; }
+.sg-share-link { font-size: 11px; opacity: .65; word-break: break-all; margin: 4px 0 10px; }
+.sg-share-bar { display: flex; flex-direction: column; gap: 8px; }
+.sg-share-how { font-size: 13px; opacity: .8; text-align: left; margin-top: 10px; }
