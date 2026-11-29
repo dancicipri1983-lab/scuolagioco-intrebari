@@ -100,6 +100,24 @@ jobs:
             --js interface/interface.js --css interface/interface.css --out "$dir/interface.json"
           test "$(python interface/verify_interface_update.py "$dir/interface.json" "$dir/public.pem")" = "$version"
           rm "$dir/key.pem"
+          if [[ -f "$dir/previous.json" ]] && python - "$dir/previous.json" "$dir/interface.json" <<'PY'
+          import base64
+          import json
+          from pathlib import Path
+          import sys
+
+          def content(path):
+              envelope = json.loads(Path(path).read_bytes())
+              bundle = json.loads(base64.b64decode(envelope["payload"]))
+              del bundle["version"]
+              return bundle
+
+          sys.exit(0 if content(sys.argv[1]) == content(sys.argv[2]) else 1)
+          PY
+          then
+            echo 'The interface is already published.'
+            exit 0
+          fi
 
           git switch --detach "$main"
           mkdir -p updates
