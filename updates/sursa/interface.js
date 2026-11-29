@@ -546,14 +546,14 @@
 /* Primary grade 2: sort familiar objects by their material. */
 (() => {
   const copy = {
-    it: ['Laboratorio dei materiali', 'Tocca il cesto del materiale giusto.', 'Carta', 'Legno', 'Metallo', 'Ascolta', 'Indizio', 'Riprova.', 'Esatto!', 'Continua', 'Hai ordinato tutti gli oggetti!', 'Gioca ancora', 'Pagina di quaderno', 'Cartolina', 'Ramoscello', 'Flauto di legno', 'Graffetta', 'Chiave', 'Si può piegare e strappare.', 'Viene da un albero e può avere venature.', 'È duro e spesso lucido.'],
-    ro: ['Laboratorul materialelor', 'Atinge coșul pentru materialul potrivit.', 'Hârtie', 'Lemn', 'Metal', 'Ascultă', 'Indiciu', 'Mai încearcă.', 'Corect!', 'Continuă', 'Ai sortat toate obiectele!', 'Joacă din nou', 'Pagină de caiet', 'Carte poștală', 'Crenguță', 'Fluier de lemn', 'Agrafă de birou', 'Cheie', 'Se poate îndoi și rupe.', 'Vine dintr-un copac și poate avea dungi naturale.', 'Este tare și adesea lucios.'],
-    en: ['Materials lab', 'Tap the basket for the right material.', 'Paper', 'Wood', 'Metal', 'Listen', 'Hint', 'Try again.', 'Correct!', 'Continue', 'You sorted every object!', 'Play again', 'Notebook page', 'Postcard', 'Twig', 'Wooden flute', 'Paper clip', 'Key', 'You can fold it and tear it.', 'It comes from a tree and can have a grain.', 'It is hard and often shiny.'],
-    es: ['Laboratorio de materiales', 'Toca la cesta del material correcto.', 'Papel', 'Madera', 'Metal', 'Escucha', 'Pista', 'Inténtalo otra vez.', '¡Correcto!', 'Continuar', '¡Has clasificado todos los objetos!', 'Jugar de nuevo', 'Hoja de cuaderno', 'Postal', 'Ramita', 'Flauta de madera', 'Clip', 'Llave', 'Se puede doblar y rasgar.', 'Viene de un árbol y puede tener vetas.', 'Es duro y suele brillar.'],
-    fr: ['Atelier des matériaux', 'Touche le panier du bon matériau.', 'Papier', 'Bois', 'Métal', 'Écouter', 'Indice', 'Réessaie.', 'Bravo !', 'Continuer', 'Tu as trié tous les objets !', 'Rejouer', 'Page de cahier', 'Carte postale', 'Brindille', 'Flûte en bois', 'Trombone', 'Clé', 'On peut le plier et le déchirer.', 'Il vient d’un arbre et peut avoir des veines.', 'Il est dur et souvent brillant.'],
-    de: ['Materiallabor', 'Tippe auf den Korb für das richtige Material.', 'Papier', 'Holz', 'Metall', 'Anhören', 'Tipp', 'Versuch es noch mal.', 'Richtig!', 'Weiter', 'Du hast alle Dinge sortiert!', 'Noch mal spielen', 'Heftseite', 'Postkarte', 'Zweig', 'Holzflöte', 'Büroklammer', 'Schlüssel', 'Man kann es falten und zerreißen.', 'Es kommt von einem Baum und kann eine Maserung haben.', 'Es ist hart und glänzt oft.'],
-    nb: ['Materiallaboratoriet', 'Trykk på kurven for det riktige materialet.', 'Papir', 'Tre', 'Metall', 'Lytt', 'Hint', 'Prøv igjen.', 'Riktig!', 'Fortsett', 'Du sorterte alle tingene!', 'Spill igjen', 'Side fra en skrivebok', 'Postkort', 'Kvist', 'Trefløyte', 'Binders', 'Nøkkel', 'Du kan brette og rive det.', 'Det kommer fra et tre og kan ha årringer.', 'Det er hardt og skinner ofte.'],
-    pl: ['Laboratorium materiałów', 'Dotknij kosza na właściwy materiał.', 'Papier', 'Drewno', 'Metal', 'Posłuchaj', 'Wskazówka', 'Spróbuj ponownie.', 'Brawo!', 'Dalej', 'Wszystkie przedmioty posortowane!', 'Zagraj ponownie', 'Kartka z zeszytu', 'Pocztówka', 'Gałązka', 'Drewniany flet', 'Spinacz biurowy', 'Klucz', 'Można go zgiąć i podrzeć.', 'Pochodzi z drzewa i może mieć widoczne słoje.', 'Jest twardy i często błyszczący.'],
+    it: ['Laboratorio dei materiali', 'Trascina l’oggetto nel cesto giusto o tocca il cesto.', 'Carta', 'Legno', 'Metallo', 'Ascolta', 'Indizio', 'Riprova.', 'Esatto!', 'Continua', 'Hai ordinato tutti gli oggetti!', 'Gioca ancora', 'Pagina di quaderno', 'Cartolina', 'Ramoscello', 'Flauto di legno', 'Graffetta', 'Chiave', 'Si può piegare e strappare.', 'Viene da un albero e può avere venature.', 'È duro e spesso lucido.'],
+    ro: ['Laboratorul materialelor', 'Trage obiectul în coșul potrivit sau atinge coșul.', 'Hârtie', 'Lemn', 'Metal', 'Ascultă', 'Indiciu', 'Mai încearcă.', 'Corect!', 'Continuă', 'Ai sortat toate obiectele!', 'Joacă din nou', 'Pagină de caiet', 'Carte poștală', 'Crenguță', 'Fluier de lemn', 'Agrafă de birou', 'Cheie', 'Se poate îndoi și rupe.', 'Vine dintr-un copac și poate avea dungi naturale.', 'Este tare și adesea lucios.'],
+    en: ['Materials lab', 'Drag the object into the right basket or tap the basket.', 'Paper', 'Wood', 'Metal', 'Listen', 'Hint', 'Try again.', 'Correct!', 'Continue', 'You sorted every object!', 'Play again', 'Notebook page', 'Postcard', 'Twig', 'Wooden flute', 'Paper clip', 'Key', 'You can fold it and tear it.', 'It comes from a tree and can have a grain.', 'It is hard and often shiny.'],
+    es: ['Laboratorio de materiales', 'Arrastra el objeto a la cesta correcta o toca la cesta.', 'Papel', 'Madera', 'Metal', 'Escucha', 'Pista', 'Inténtalo otra vez.', '¡Correcto!', 'Continuar', '¡Has clasificado todos los objetos!', 'Jugar de nuevo', 'Hoja de cuaderno', 'Postal', 'Ramita', 'Flauta de madera', 'Clip', 'Llave', 'Se puede doblar y rasgar.', 'Viene de un árbol y puede tener vetas.', 'Es duro y suele brillar.'],
+    fr: ['Atelier des matériaux', 'Glisse l’objet dans le bon panier ou touche le panier.', 'Papier', 'Bois', 'Métal', 'Écouter', 'Indice', 'Réessaie.', 'Bravo !', 'Continuer', 'Tu as trié tous les objets !', 'Rejouer', 'Page de cahier', 'Carte postale', 'Brindille', 'Flûte en bois', 'Trombone', 'Clé', 'On peut le plier et le déchirer.', 'Il vient d’un arbre et peut avoir des veines.', 'Il est dur et souvent brillant.'],
+    de: ['Materiallabor', 'Zieh den Gegenstand in den passenden Korb oder tippe auf den Korb.', 'Papier', 'Holz', 'Metall', 'Anhören', 'Tipp', 'Versuch es noch mal.', 'Richtig!', 'Weiter', 'Du hast alle Dinge sortiert!', 'Noch mal spielen', 'Heftseite', 'Postkarte', 'Zweig', 'Holzflöte', 'Büroklammer', 'Schlüssel', 'Man kann es falten und zerreißen.', 'Es kommt von einem Baum und kann eine Maserung haben.', 'Es ist hart und glänzt oft.'],
+    nb: ['Materiallaboratoriet', 'Dra tingen til riktig kurv eller trykk på kurven.', 'Papir', 'Tre', 'Metall', 'Lytt', 'Hint', 'Prøv igjen.', 'Riktig!', 'Fortsett', 'Du sorterte alle tingene!', 'Spill igjen', 'Side fra en skrivebok', 'Postkort', 'Kvist', 'Trefløyte', 'Binders', 'Nøkkel', 'Du kan brette og rive det.', 'Det kommer fra et tre og kan ha årringer.', 'Det er hardt og skinner ofte.'],
+    pl: ['Laboratorium materiałów', 'Przeciągnij przedmiot do właściwego kosza lub dotknij kosza.', 'Papier', 'Drewno', 'Metal', 'Posłuchaj', 'Wskazówka', 'Spróbuj ponownie.', 'Brawo!', 'Dalej', 'Wszystkie przedmioty posortowane!', 'Zagraj ponownie', 'Kartka z zeszytu', 'Pocztówka', 'Gałązka', 'Drewniany flet', 'Spinacz biurowy', 'Klucz', 'Można go zgiąć i podrzeć.', 'Pochodzi z drzewa i może mieć widoczne słoje.', 'Jest twardy i często błyszczący.'],
   };
   const objects = [
     {icon: '📄', material: 0}, {icon: '💌', material: 0},
@@ -580,11 +580,14 @@
     const clues = content.slice(6);
     const deck = shuffle(objects.map((object, index) => ({...object, name: names[index]})));
     show(`${backBar(esc(title), 'sgSchoolOpen(2)')}<section class="card sg-materials">
-      <div class="sg-materials-task"></div><div class="sg-materials-baskets"></div>
+      <div class="sg-materials-pico" aria-hidden="true"></div><div class="sg-materials-task"></div><div class="sg-materials-baskets"></div>
       <p class="sg-materials-feedback" role="status" aria-live="polite"></p>
       <div class="sg-materials-tools"></div></section>`, 'sgmaterials');
     const scene = app.querySelector('.sg-materials');
     const task = scene.querySelector('.sg-materials-task');
+    const mascot = scene.querySelector('.sg-materials-pico');
+    const animate = S.anim3d !== false && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    scene.classList.toggle('sg-materials-still', !animate);
     const tools = scene.querySelector('.sg-materials-tools');
     const baskets = scene.querySelector('.sg-materials-baskets');
     const feedback = scene.querySelector('.sg-materials-feedback');
@@ -592,11 +595,100 @@
     let sorted = false;
     const binTokens = [];
 
+    function pose(name) {
+      mascot.dataset.pose = name;
+      mascot.innerHTML = picoSVG(74, '', name);
+      mascot.querySelector('.pico')?.removeAttribute('onclick');
+    }
+
+    function pointInScene(x, y) {
+      const bounds = scene.getBoundingClientRect();
+      return [x - bounds.left - scene.clientLeft, y - bounds.top - scene.clientTop];
+    }
+
+    function position(token, x, y) {
+      const [left, top] = pointInScene(x, y);
+      token.style.left = left + 'px';
+      token.style.top = top + 'px';
+    }
+
+    function makeToken(icon, x, y) {
+      const token = document.createElement('span');
+      token.className = 'sg-materials-token';
+      token.setAttribute('aria-hidden', 'true');
+      token.textContent = icon;
+      position(token, x, y);
+      scene.append(token);
+      return token;
+    }
+
+    function finishToken(token, destination) {
+      if (!token) return;
+      if (!animate || !token.animate || !destination) {
+        token.remove();
+        return;
+      }
+      const bounds = destination.getBoundingClientRect();
+      const [left, top] = pointInScene(bounds.left + bounds.width / 2, bounds.top + bounds.height / 2);
+      const dx = left - parseFloat(token.style.left);
+      const dy = top - parseFloat(token.style.top);
+      const flight = token.animate([
+        {transform: 'translate(-50%, -50%) scale(1)', opacity: 1},
+        {transform: `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px)) scale(.45)`, opacity: .3},
+      ], {duration: 280, easing: 'cubic-bezier(.16,.7,.4,1)'});
+      flight.onfinish = () => token.remove();
+      flight.oncancel = () => token.remove();
+    }
+
+    function enableDrag(object, icon) {
+      let drag;
+      const binAt = (x, y) => [...baskets.children].findIndex(bin => {
+        const r = bin.getBoundingClientRect();
+        return x >= r.left && x <= r.right && y >= r.top && y <= r.bottom;
+      });
+      const highlight = index => [...baskets.children].forEach((bin, i) => bin.classList.toggle('is-target', index === i));
+      object.addEventListener('pointerdown', event => {
+        if (sorted || drag || !event.isPrimary || event.button !== 0) return;
+        drag = {id: event.pointerId, x: event.clientX, y: event.clientY, token: null};
+        object.setPointerCapture(drag.id);
+      });
+      object.addEventListener('pointermove', event => {
+        if (drag?.id !== event.pointerId) return;
+        const {clientX: x, clientY: y} = event;
+        if (!drag.token && Math.hypot(x - drag.x, y - drag.y) < 7) return;
+        if (!drag.token) {
+          drag.token = makeToken(icon, x, y);
+          object.classList.add('is-dragging');
+        }
+        position(drag.token, x, y);
+        highlight(binAt(x, y));
+      });
+      function end(event, drop) {
+        if (drag?.id !== event.pointerId) return;
+        const {token} = drag;
+        drag = null;
+        object.classList.remove('is-dragging');
+        highlight(-1);
+        if (!token) return;
+        if (drop) position(token, event.clientX, event.clientY);
+        const bin = drop ? binAt(event.clientX, event.clientY) : -1;
+        if (bin < 0) finishToken(token, object);
+        else choose(bin, token);
+      }
+      object.addEventListener('pointerup', event => end(event, true));
+      object.addEventListener('pointercancel', event => end(event, false));
+      object.addEventListener('lostpointercapture', event => end(event, false));
+    }
+
     function render() {
       const item = deck[step];
       sorted = false;
       feedback.textContent = '';
-      for (const bin of baskets.children) bin.disabled = !item;
+      for (const bin of baskets.children) {
+        bin.disabled = !item;
+        bin.classList.remove('is-correct', 'is-wrong');
+      }
+      pose(item ? 'point' : 'clap');
       task.replaceChildren();
       tools.replaceChildren();
       if (!item) {
@@ -618,6 +710,7 @@
       const name = document.createElement('strong');
       name.textContent = item.name;
       object.append(icon, name);
+      enableDrag(object, item.icon);
       const progress = document.createElement('progress');
       progress.max = deck.length;
       progress.value = step;
@@ -631,15 +724,32 @@
       );
     }
 
-    function choose(bin) {
-      if (sorted || step >= deck.length) return;
+    function choose(bin, token) {
+      if (sorted || step >= deck.length) {
+        token?.remove();
+        return;
+      }
       const item = deck[step];
+      const basket = baskets.children[bin];
+      const source = task.querySelector('.sg-materials-object');
+      for (const target of baskets.children) target.classList.remove('is-wrong');
       if (item.material !== bin) {
+        basket.classList.add('is-wrong');
+        pose('think');
+        finishToken(token, source);
         sKo();
         feedback.textContent = retry + ' ' + clues[item.material];
         return;
       }
       sorted = true;
+      if (animate && !token) {
+        const r = source.getBoundingClientRect();
+        token = makeToken(item.icon, r.left + r.width / 2, r.top + r.height / 2);
+      }
+      finishToken(token, basket);
+      source.classList.add('is-sorted');
+      basket.classList.add('is-correct');
+      pose('clap');
       sOk();
       feedback.textContent = correct + ' ' + item.name + ' → ' + materialNames[bin];
       binTokens[bin].textContent += item.icon;
@@ -677,4 +787,96 @@
       section.querySelector('.sg-school-grades').after(entry);
     }
   };
+})();
+
+/* Pico's play area: illustrated choices and spoken instructions. */
+(() => {
+  const copy = {
+    it: ['Gioca con Pico', 'Scegli un gioco. Tocca la figura per iniziare.', 'Ascolta', 'Laboratorio dei materiali', 'Ordina gli oggetti nei cesti.'],
+    ro: ['Joacă-te cu Pico', 'Alege un joc. Atinge imaginea ca să începi.', 'Ascultă', 'Laboratorul materialelor', 'Sortează obiectele în coșuri.'],
+    en: ['Play with Pico', 'Choose a game. Tap its picture to start.', 'Listen', 'Materials lab', 'Sort the objects into baskets.'],
+    es: ['Juega con Pico', 'Elige un juego. Toca su imagen para empezar.', 'Escucha', 'Laboratorio de materiales', 'Ordena los objetos en las cestas.'],
+    fr: ['Joue avec Pico', 'Choisis un jeu. Touche son image pour commencer.', 'Écouter', 'Atelier des matériaux', 'Trie les objets dans les paniers.'],
+    de: ['Spiel mit Pico', 'Wähle ein Spiel. Tippe zum Starten auf das Bild.', 'Anhören', 'Materiallabor', 'Sortiere die Gegenstände in die Körbe.'],
+    nb: ['Lek med Pico', 'Velg et spill. Trykk på bildet for å starte.', 'Lytt', 'Materiallaboratoriet', 'Sorter tingene i kurvene.'],
+    pl: ['Graj z Pico', 'Wybierz grę. Dotknij obrazka, aby zacząć.', 'Posłuchaj', 'Laboratorium materiałów', 'Posortuj przedmioty do koszy.'],
+  };
+  const words = () => copy[LC] || copy.en;
+  function art(card, icon) {
+    const picture = document.createElement('span');
+    picture.className = 'sg-play-art';
+    picture.setAttribute('aria-hidden', 'true');
+    picture.textContent = icon;
+    card.append(picture);
+  }
+
+  function openPlay() {
+    stopSpeak();
+    stopGame();
+    const [title, hint, listen, labName, labHint] = words();
+    show(`${backBar(esc(title))}<div class="sg-play-stage"></div><section class="sg-play-choices"></section>`, 'sgplay');
+    const stage = app.querySelector('.sg-play-stage');
+    stage.innerHTML = picoSVG(94, '', 'point');
+    stage.querySelector('.pico')?.removeAttribute('onclick');
+    const sentence = document.createElement('p');
+    sentence.textContent = hint;
+    const listenButton = document.createElement('button');
+    listenButton.type = 'button';
+    listenButton.className = 'big sg-play-listen';
+    listenButton.textContent = '🔊 ' + listen;
+    listenButton.addEventListener('click', () => {
+      speak(hint);
+      picoMood('happy');
+    });
+    stage.append(sentence, listenButton);
+
+    const activities = [
+      ['balloons', '🎈', t('g_bal'), t('g_bal_d'), () => balloons()],
+      ['memory', '🃏', t('g_mem'), t('g_mem_d'), () => memory()],
+      ['feed', '🦖', t('g_feed'), t('g_feed_d'), () => feedGame()],
+    ];
+    if (S.cls >= 1 && S.cls <= 5 && typeof sgMaterialsLab === 'function') {
+      activities.push(['lab', '🧪', labName, labHint, () => sgMaterialsLab()]);
+    }
+    const grid = app.querySelector('.sg-play-choices');
+    for (const [id, icon, label, description, launch] of activities) {
+      const card = document.createElement('button');
+      card.type = 'button';
+      card.className = 'sg-play-card';
+      card.dataset.activity = id;
+      art(card, icon);
+      const name = document.createElement('strong');
+      name.textContent = label;
+      const summary = document.createElement('small');
+      summary.textContent = description;
+      card.append(name, summary);
+      card.addEventListener('click', () => { stopSpeak(); launch(); });
+      grid.append(card);
+    }
+  }
+
+  function addPlayEntry() {
+    const entry = app.querySelector('.sg-school-entry');
+    if (!entry || app.querySelector('.sg-play-entry')) return;
+    const card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'sg-play-entry';
+    card.innerHTML = picoSVG(67, '', 'jump');
+    card.querySelector('.pico')?.removeAttribute('onclick');
+    const name = document.createElement('strong');
+    name.textContent = words()[0];
+    const arrow = document.createElement('span');
+    arrow.textContent = '▶';
+    arrow.setAttribute('aria-hidden', 'true');
+    card.append(name, arrow);
+    card.addEventListener('click', openPlay);
+    entry.before(card);
+    if (S.anim3d === false) card.classList.add('sg-play-still');
+  }
+  const previousHome = home;
+  home = function (...args) {
+    previousHome.apply(this, args);
+    addPlayEntry();
+  };
+  if (screen === 'home') addPlayEntry();
 })();
