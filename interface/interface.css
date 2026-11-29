@@ -298,3 +298,64 @@
 }
 
 .sg-play-choices .sg-play-card:focus-visible { outline-offset: -3px; }
+
+/* Pico's illustrated activity gallery */
+[data-screen="sgplay"] .sg-play-stage {
+  background:
+    radial-gradient(circle at 48px 45%, #fff6bd 0 23px, transparent 24px),
+    linear-gradient(150deg, #e9faff, #e5e1ff 58%, #ffe5f3);
+}
+.sg-play-card {
+  --frame: #d9eafb;
+  --shadow: #aec9e6;
+  --sparkle: #fff4b1;
+  border-color: var(--shadow);
+  background: linear-gradient(160deg, #fff 35%, var(--frame));
+  box-shadow: 0 4px 0 var(--shadow);
+}
+.sg-play-card[data-activity="balloons"] { --frame: #ffe1ed; --shadow: #ecb5cd; }
+.sg-play-card[data-activity="memory"] { --frame: #e9defb; --shadow: #cab2e7; }
+.sg-play-card[data-activity="feed"] { --frame: #d9f4dc; --shadow: #9fd4b4; }
+.sg-play-card[data-activity="lab"] { --frame: #fff0c5; --shadow: #e1c379; }
+.sg-play-card[data-activity="stories"] { --frame: #ffe5d7; --shadow: #e9b59b; }
+.sg-play-card[data-activity="islands"] { --frame: #d8f4f1; --shadow: #9bd2d0; }
+.sg-play-art b {
+  right: 9px;
+  bottom: 9px;
+  background: linear-gradient(145deg, #fff, var(--frame));
+  border: 2px solid #fff;
+  box-shadow: 0 3px 0 var(--shadow);
+}
+.sg-play-art::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  width: 16px;
+  height: 16px;
+  background: var(--sparkle);
+  clip-path: polygon(50% 0, 64% 35%, 100% 50%, 64% 65%, 50% 100%, 36% 65%, 0 50%, 36% 35%);
+  opacity: 0;
+}
+@keyframes sg-gallery-sparkle {
+  from { transform: translateY(6px) rotate(-25deg) scale(.55); opacity: 0; }
+  35% { opacity: 1; }
+  to { transform: translateY(-5px) rotate(18deg) scale(1.15); opacity: 0; }
+}
+@keyframes sg-gallery-arrival {
+  from { opacity: .65; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sg-play-stage { animation: sg-gallery-arrival .24s ease-out both; }
+  .sg-play-art img, .sg-play-art b { transition: transform .18s ease-out; }
+  .sg-play-card:is(:focus-visible, :active) .sg-play-art img { transform: scale(1.06); }
+  .sg-play-card:is(:focus-visible, :active) .sg-play-art b { transform: translateY(-4px) rotate(-8deg); }
+  .sg-play-card:is(:focus-visible, :active) .sg-play-art::after { animation: sg-gallery-sparkle .36s ease-out; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .sg-play-card:hover .sg-play-art img { transform: scale(1.06); }
+  .sg-play-card:hover .sg-play-art b { transform: translateY(-4px) rotate(-8deg); }
+  .sg-play-card:hover .sg-play-art::after { animation: sg-gallery-sparkle .36s ease-out; }
+}
