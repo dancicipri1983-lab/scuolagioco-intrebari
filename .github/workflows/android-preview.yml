@@ -2,6 +2,9 @@ name: Android Preview
 on:
   push:
     branches: [android-preview]
+    paths-ignore:
+      - 'interface/**'
+      - '.github/workflows/interface-update.yml'
   workflow_dispatch:
 permissions:
   contents: read
