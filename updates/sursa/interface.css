@@ -57,3 +57,20 @@
 .sg-share-link { font-size: 11px; opacity: .65; word-break: break-all; margin: 4px 0 10px; }
 .sg-share-bar { display: flex; flex-direction: column; gap: 8px; }
 .sg-share-how { font-size: 13px; opacity: .8; text-align: left; margin-top: 10px; }
+.sg-school-entry {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #e5f4ff;
+  border-color: #a8d2f2;
+}
+.sg-school-entry span { margin: 0; }
+.sg-school-screen { display: grid; gap: 14px; }
+.sg-school-grades { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.sg-school-grades button { min-height: 44px; }
+.sg-school-grades button[aria-pressed="true"] { background: #5540a0; color: white; }
+.sg-school-subjects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.sg-school-subjects button:disabled { opacity: 0.7; }
+.sg-school-subjects small { display: block; font-size: 0.8em; margin-top: 5px; }

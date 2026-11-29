@@ -114,6 +114,83 @@
     return element;
   }
 
+  const schoolLabels = {
+    it: ['Programma scolastica', 'Scegli la classe della primaria', 'In preparazione'],
+    ro: ['Programa școlară', 'Alege clasa din ciclul primar', 'În pregătire'],
+    en: ['School curriculum', 'Choose a primary school grade', 'In preparation'],
+    es: ['Programa escolar', 'Elige un curso de primaria', 'En preparación'],
+    fr: ['Programme scolaire', 'Choisis une classe du primaire', 'En préparation'],
+    de: ['Schulprogramm', 'Wähle eine Grundschulklasse', 'In Vorbereitung'],
+    nb: ['Skoleprogram', 'Velg et trinn på barneskolen', 'Under arbeid'],
+    pl: ['Program szkolny', 'Wybierz klasę szkoły podstawowej', 'W przygotowaniu'],
+  };
+  const schoolWords = () => schoolLabels[LC] || schoolLabels.en;
+  const schoolSubjects = ['mat', 'ita', 'sci', 'sto', 'geo', 'dig', 'ing'];
+  const generatedSchoolSubjects = new Set(['mat', 'ita']);
+
+  function schoolRows(id, grade) {
+    if (grade < (SM[id].min ?? 1) || (id === 'ing' && LC === 'en')) return [];
+    return getBank(id, LC).filter(row => row.g === grade);
+  }
+
+  globalThis.sgSchoolPractice = function (id, grade) {
+    if (!schoolSubjects.includes(id) || !Number.isInteger(grade) || grade < 1 || grade > 5) return;
+    const rows = generatedSchoolSubjects.has(id) ? [] : shuffle(schoolRows(id, grade).slice());
+    const list = [];
+    const seen = new Set();
+    const add = q => {
+      if (!q?.opts || q.opts.length < 2) return;
+      const key = q.q + '|' + (q.vis || '');
+      if (seen.has(key)) return;
+      seen.add(key);
+      q.sid = id;
+      list.push(q);
+    };
+    if (generatedSchoolSubjects.has(id)) {
+      for (let attempt = 0; attempt < 35 && list.length < 8; attempt++) add(SM[id].g(grade, 0));
+    } else {
+      for (const row of rows) {
+        add(Q(row.q, row.a, row.w, {vis: row.vis, visc: row.vis ? 'emo' : ''}));
+        if (list.length === 8) break;
+      }
+    }
+    if (!list.length) return sgSchoolOpen(grade);
+    start(id, {list, kind: 'school', title: esc(sName(id)) + ' · ' + esc(clsLabel(grade)),
+      again: `sgSchoolPractice('${id}',${grade})`, extra: {col: SM[id].col, schoolGrade: grade}});
+  };
+
+  globalThis.sgSchoolOpen = function (grade = Math.min(5, Math.max(1, S.cls || 1))) {
+    stopSpeak();
+    stopGame();
+    const [title, chooseGrade, planned] = schoolWords();
+    show(`${backBar(esc(title))}<section class="sg-school-screen"></section>`, 'sgschool');
+    const section = app.querySelector('.sg-school-screen');
+    const grades = document.createElement('div');
+    grades.className = 'sg-school-grades';
+    grades.setAttribute('role', 'group');
+    grades.setAttribute('aria-label', chooseGrade);
+    for (let level = 1; level <= 5; level++) {
+      const tab = button(String(level), () => sgSchoolOpen(level));
+      tab.setAttribute('aria-label', clsLabel(level));
+      tab.setAttribute('aria-pressed', String(grade === level));
+      grades.append(tab);
+    }
+    const subjects = document.createElement('div');
+    subjects.className = 'sg-school-subjects';
+    for (const id of schoolSubjects) {
+      const available = generatedSchoolSubjects.has(id) || schoolRows(id, grade).length > 0;
+      const card = button(sName(id), () => sgSchoolPractice(id, grade), sIcon(id));
+      card.disabled = !available;
+      if (!available) {
+        const status = document.createElement('small');
+        status.textContent = planned;
+        card.append(status);
+      }
+      subjects.append(card);
+    }
+    section.append(grades, subjects);
+  };
+
   let exploreOpen = false;
   const drawHome = home;
   home = function (...args) {
@@ -161,7 +238,9 @@
       button(t('daily'), () => startDaily(), '📚'),
       button(words()[2], () => prizes(), '🏆'),
     );
-    hero.after(nav, explore);
+    const school = button(schoolWords()[0], () => sgSchoolOpen(), '🎒');
+    school.classList.add('sg-school-entry');
+    hero.after(nav, school, explore);
   };
 
   const openIsland = islOpen;
@@ -185,6 +264,12 @@
   const render = show;
   show = function (html, name) {
     render(html, name);
+    if (name === 'result' && sess?.kind === 'school') {
+      const row = document.createElement('div');
+      row.className = 'bar sg-journey-result';
+      row.append(button(schoolWords()[0], () => sgSchoolOpen(sess.extra.schoolGrade), '🎒'));
+      app.querySelector('.scr')?.append(row);
+    }
     if (name === 'result' && ['isl', 'boss'].includes(sess?.kind) && sess.extra?.isl === 0) {
       const row = document.createElement('div');
       row.className = 'bar sg-journey-result';
@@ -222,5 +307,72 @@
     const how = document.createElement('p'); how.className = 'sg-share-how'; how.textContent = x[6];
     card.append(h, p, img, link, bar, how);
     scr.append(card);
+  };
+})();
+
+/* Legătura „Programa școlară” ↔ Concurs online + „Continuă” ultima lecție (Claude). */
+(() => {
+  if (typeof sgSchoolOpen !== 'function') return;
+  const T = {"ro": ["⚔️ Concurs cu prietenii · {c}", "▶️ Continuă: {s} · {c}", "🎒 Programa școlară · {s} · {c}", "⚔️ Provoacă un prieten pe aceeași lecție"], "it": ["⚔️ Sfida gli amici · {c}", "▶️ Continua: {s} · {c}", "🎒 Programma scolastica · {s} · {c}", "⚔️ Sfida un amico sulla stessa lezione"], "en": ["⚔️ Contest with friends · {c}", "▶️ Continue: {s} · {c}", "🎒 School curriculum · {s} · {c}", "⚔️ Challenge a friend on the same lesson"], "es": ["⚔️ Concurso con amigos · {c}", "▶️ Continuar: {s} · {c}", "🎒 Programa escolar · {s} · {c}", "⚔️ Reta a un amigo en la misma lección"], "fr": ["⚔️ Concours entre amis · {c}", "▶️ Continuer : {s} · {c}", "🎒 Programme scolaire · {s} · {c}", "⚔️ Défie un ami sur la même leçon"], "de": ["⚔️ Wettbewerb mit Freunden · {c}", "▶️ Weiter: {s} · {c}", "🎒 Schulprogramm · {s} · {c}", "⚔️ Fordere einen Freund zur gleichen Lektion heraus"], "nb": ["⚔️ Konkurranse med venner · {c}", "▶️ Fortsett: {s} · {c}", "🎒 Skoleprogram · {s} · {c}", "⚔️ Utfordre en venn på samme leksjon"], "pl": ["⚔️ Konkurs z przyjaciółmi · {c}", "▶️ Kontynuuj: {s} · {c}", "🎒 Program szkolny · {s} · {c}", "⚔️ Wyzwij przyjaciela na tej samej lekcji"]};
+  const w = () => T[LC] || T.en;
+  const fill = (s, id, g) => s.replace('{s}', sName(id)).replace('{c}', clsLabel(g));
+  let duelSchool = null;
+  globalThis.sgSchoolDuel = function (id, grade) {
+    if (!SM[id] || !Number.isInteger(grade)) return;
+    duelSchool = { id, grade };
+    duH.sub = id; duH.n = duH.n || 10; if (duH.l == null) duH.l = 0; duH.mode = duH.mode || 'solo';
+    duHostSetup();
+  };
+  const hostSetup = duHostSetup;
+  duHostSetup = function (...a) {
+    hostSetup.apply(this, a);
+    if (!duelSchool) return;
+    duelSchool.id = duH.sub;
+    const card = app.querySelector('.scr .card');
+    const note = card && card.querySelector('.note');
+    if (note) note.textContent = w()[2].replace('{s}', duH.sub === 'mix' ? t('mix') : sName(duH.sub)).replace('{c}', clsLabel(duelSchool.grade));
+  };
+  const create = duCreate;
+  duCreate = function (...a) {
+    const pick = duelSchool;
+    create.apply(this, a);
+    if (pick && DU.hcfg) DU.hcfg.cls = pick.grade;
+    duelSchool = null;
+  };
+  const practice = sgSchoolPractice;
+  sgSchoolPractice = function (id, grade) {
+    try { S.sgLast = { id, grade }; save(); } catch (e) { }
+    return practice(id, grade);
+  };
+  const open = sgSchoolOpen;
+  sgSchoolOpen = function (...a) {
+    open.apply(this, a);
+    const sec = app.querySelector('.sg-school-screen');
+    if (!sec) return;
+    const L = S.sgLast;
+    if (L && SM[L.id]) {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'big pri';
+      b.textContent = fill(w()[1], L.id, L.grade); b.addEventListener('click', () => sgSchoolPractice(L.id, L.grade));
+      sec.prepend(b);
+    }
+    const grade = Number((sec.querySelector('.sg-school-grades [aria-pressed="true"]') || {}).textContent) || Math.min(5, Math.max(1, S.cls || 1));
+    const d = document.createElement('button'); d.type = 'button'; d.className = 'big';
+    d.textContent = w()[0].replace('{c}', clsLabel(grade));
+    d.addEventListener('click', () => {
+      const id = (S.sgLast && S.sgLast.grade === grade) ? S.sgLast.id : 'mat';
+      sgSchoolDuel(id, grade);
+    });
+    sec.append(d);
+  };
+  const render = show;
+  show = function (html, name) {
+    render(html, name);
+    if (name === 'result' && sess && sess.kind === 'school' && sess.extra && sess.extra.schoolGrade) {
+      const row = document.createElement('div'); row.className = 'bar';
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'big';
+      b.textContent = w()[3]; const id = sess.id, g = sess.extra.schoolGrade;
+      b.addEventListener('click', () => sgSchoolDuel(id, g));
+      row.append(b); const scr = app.querySelector('.scr'); if (scr) scr.append(row);
+    }
   };
 })();
