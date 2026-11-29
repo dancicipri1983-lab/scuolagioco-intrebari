@@ -788,3 +788,95 @@
     }
   };
 })();
+
+/* Pico's play area: illustrated choices and spoken instructions. */
+(() => {
+  const copy = {
+    it: ['Gioca con Pico', 'Scegli un gioco. Tocca la figura per iniziare.', 'Ascolta', 'Laboratorio dei materiali', 'Ordina gli oggetti nei cesti.'],
+    ro: ['Joacă-te cu Pico', 'Alege un joc. Atinge imaginea ca să începi.', 'Ascultă', 'Laboratorul materialelor', 'Sortează obiectele în coșuri.'],
+    en: ['Play with Pico', 'Choose a game. Tap its picture to start.', 'Listen', 'Materials lab', 'Sort the objects into baskets.'],
+    es: ['Juega con Pico', 'Elige un juego. Toca su imagen para empezar.', 'Escucha', 'Laboratorio de materiales', 'Ordena los objetos en las cestas.'],
+    fr: ['Joue avec Pico', 'Choisis un jeu. Touche son image pour commencer.', 'Écouter', 'Atelier des matériaux', 'Trie les objets dans les paniers.'],
+    de: ['Spiel mit Pico', 'Wähle ein Spiel. Tippe zum Starten auf das Bild.', 'Anhören', 'Materiallabor', 'Sortiere die Gegenstände in die Körbe.'],
+    nb: ['Lek med Pico', 'Velg et spill. Trykk på bildet for å starte.', 'Lytt', 'Materiallaboratoriet', 'Sorter tingene i kurvene.'],
+    pl: ['Graj z Pico', 'Wybierz grę. Dotknij obrazka, aby zacząć.', 'Posłuchaj', 'Laboratorium materiałów', 'Posortuj przedmioty do koszy.'],
+  };
+  const words = () => copy[LC] || copy.en;
+  function art(card, icon) {
+    const picture = document.createElement('span');
+    picture.className = 'sg-play-art';
+    picture.setAttribute('aria-hidden', 'true');
+    picture.textContent = icon;
+    card.append(picture);
+  }
+
+  function openPlay() {
+    stopSpeak();
+    stopGame();
+    const [title, hint, listen, labName, labHint] = words();
+    show(`${backBar(esc(title))}<div class="sg-play-stage"></div><section class="sg-play-choices"></section>`, 'sgplay');
+    const stage = app.querySelector('.sg-play-stage');
+    stage.innerHTML = picoSVG(94, '', 'point');
+    stage.querySelector('.pico')?.removeAttribute('onclick');
+    const sentence = document.createElement('p');
+    sentence.textContent = hint;
+    const listenButton = document.createElement('button');
+    listenButton.type = 'button';
+    listenButton.className = 'big sg-play-listen';
+    listenButton.textContent = '🔊 ' + listen;
+    listenButton.addEventListener('click', () => {
+      speak(hint);
+      picoMood('happy');
+    });
+    stage.append(sentence, listenButton);
+
+    const activities = [
+      ['balloons', '🎈', t('g_bal'), t('g_bal_d'), () => balloons()],
+      ['memory', '🃏', t('g_mem'), t('g_mem_d'), () => memory()],
+      ['feed', '🦖', t('g_feed'), t('g_feed_d'), () => feedGame()],
+    ];
+    if (S.cls >= 1 && S.cls <= 5 && typeof sgMaterialsLab === 'function') {
+      activities.push(['lab', '🧪', labName, labHint, () => sgMaterialsLab()]);
+    }
+    const grid = app.querySelector('.sg-play-choices');
+    for (const [id, icon, label, description, launch] of activities) {
+      const card = document.createElement('button');
+      card.type = 'button';
+      card.className = 'sg-play-card';
+      card.dataset.activity = id;
+      art(card, icon);
+      const name = document.createElement('strong');
+      name.textContent = label;
+      const summary = document.createElement('small');
+      summary.textContent = description;
+      card.append(name, summary);
+      card.addEventListener('click', () => { stopSpeak(); launch(); });
+      grid.append(card);
+    }
+  }
+
+  function addPlayEntry() {
+    const entry = app.querySelector('.sg-school-entry');
+    if (!entry || app.querySelector('.sg-play-entry')) return;
+    const card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'sg-play-entry';
+    card.innerHTML = picoSVG(67, '', 'jump');
+    card.querySelector('.pico')?.removeAttribute('onclick');
+    const name = document.createElement('strong');
+    name.textContent = words()[0];
+    const arrow = document.createElement('span');
+    arrow.textContent = '▶';
+    arrow.setAttribute('aria-hidden', 'true');
+    card.append(name, arrow);
+    card.addEventListener('click', openPlay);
+    entry.before(card);
+    if (S.anim3d === false) card.classList.add('sg-play-still');
+  }
+  const previousHome = home;
+  home = function (...args) {
+    previousHome.apply(this, args);
+    addPlayEntry();
+  };
+  if (screen === 'home') addPlayEntry();
+})();
