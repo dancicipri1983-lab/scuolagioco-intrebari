@@ -223,12 +223,32 @@
 .sg-play-stage .pico { pointer-events: none; }
 .sg-play-stage p { margin: 0; font-weight: 700; }
 .sg-play-listen { grid-column: 2; min-height: 44px; }
+.sg-play-shelf { min-width: 0; margin-top: 16px; }
+.sg-play-shelf header { display: flex; align-items: center; gap: 6px; margin: 0 0 5px; }
+.sg-play-shelf h2 { flex: 1; margin: 0; overflow-wrap: anywhere; font-size: 18px; }
+.sg-play-shelf header button {
+  flex: 0 0 44px;
+  min-height: 44px;
+  border: 1px solid #b6ceee;
+  border-radius: 12px;
+  background: #eaf5ff;
+  color: #274970;
+  font-size: 24px;
+  line-height: 1;
+}
+.sg-play-shelf header button:disabled { opacity: .42; }
 .sg-play-choices {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
-  margin-top: 12px;
+  grid-auto-flow: column;
+  grid-auto-columns: min(77%, 280px);
+  gap: 12px;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 3px;
+  padding: 3px 3px 8px;
 }
+
 .sg-play-card {
   display: grid;
   gap: 5px;
@@ -239,6 +259,7 @@
   border-radius: 17px;
   color: #332552;
   background: #fff9ff;
+  scroll-snap-align: start;
   box-shadow: 0 3px 0 #ddd0ee;
   overflow-wrap: anywhere;
 }
@@ -247,13 +268,27 @@
 .sg-play-card[data-activity="feed"] { --scene: #c5f3dc; }
 .sg-play-card[data-activity="lab"] { --scene: #ffe8a4; }
 .sg-play-art {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border-radius: 13px;
+  background: radial-gradient(circle at 36% 14%, #fff, var(--scene, #d7ebff) 70%);
+}
+.sg-play-art img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.sg-play-art b {
   display: grid;
   place-items: center;
-  min-height: 76px;
-  border-radius: 13px;
-  font-size: 42px;
-  background: radial-gradient(circle at 36% 14%, #fff, var(--scene) 70%);
+  position: absolute;
+  right: 7px;
+  bottom: 7px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 22px;
+  background: #fff5e5;
 }
+
 .sg-play-card small { line-height: 1.2; }
 .sg-play-entry:active, .sg-play-card:active { transform: scale(.97); }
 .sg-play-entry:focus-visible, .sg-play-card:focus-visible { outline: 3px solid #734bd0; outline-offset: 2px; }
@@ -261,3 +296,5 @@
 @media (prefers-reduced-motion: no-preference) {
   .sg-play-entry:not(.sg-play-still), .sg-play-card { transition: transform .15s ease-out; }
 }
+
+.sg-play-choices .sg-play-card:focus-visible { outline-offset: -3px; }

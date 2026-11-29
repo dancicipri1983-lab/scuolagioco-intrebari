@@ -801,12 +801,34 @@
     nb: ['Lek med Pico', 'Velg et spill. Trykk på bildet for å starte.', 'Lytt', 'Materiallaboratoriet', 'Sorter tingene i kurvene.'],
     pl: ['Graj z Pico', 'Wybierz grę. Dotknij obrazka, aby zacząć.', 'Posłuchaj', 'Laboratorium materiałów', 'Posortuj przedmioty do koszy.'],
   };
+  const shelves = {
+    it: ['Giochi da provare', 'Da scoprire', 'Indietro', 'Avanti'],
+    ro: ['Jocuri de încercat', 'De descoperit', 'Înapoi', 'Înainte'],
+    en: ['Games to try', 'Discover', 'Previous', 'Next'],
+    es: ['Juegos para probar', 'Descubre', 'Anterior', 'Siguiente'],
+    fr: ['Jeux à essayer', 'À découvrir', 'Précédent', 'Suivant'],
+    de: ['Spiele zum Ausprobieren', 'Entdecken', 'Zurück', 'Weiter'],
+    nb: ['Spill å prøve', 'Oppdag', 'Forrige', 'Neste'],
+    pl: ['Gry do wypróbowania', 'Odkrywaj', 'Poprzednie', 'Następne'],
+  };
+  const images = {
+    balloons: 'jocuri', memory: 'surpriza', feed: 'jocuri-2', lab: 'harta',
+    school: 'aventuri', stories: 'povesti', islands: 'harta-2',
+  };
   const words = () => copy[LC] || copy.en;
-  function art(card, icon) {
+  function art(card, icon, id) {
     const picture = document.createElement('span');
     picture.className = 'sg-play-art';
     picture.setAttribute('aria-hidden', 'true');
-    picture.textContent = icon;
+    const image = document.createElement('img');
+    image.src = 'il/' + images[id] + '.webp';
+    image.alt = '';
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    image.draggable = false;
+    const badge = document.createElement('b');
+    badge.textContent = icon;
+    picture.append(image, badge);
     card.append(picture);
   }
 
@@ -814,7 +836,7 @@
     stopSpeak();
     stopGame();
     const [title, hint, listen, labName, labHint] = words();
-    show(`${backBar(esc(title))}<div class="sg-play-stage"></div><section class="sg-play-choices"></section>`, 'sgplay');
+    show(`${backBar(esc(title))}<div class="sg-play-stage"></div><div class="sg-play-shelves"></div>`, 'sgplay');
     const stage = app.querySelector('.sg-play-stage');
     stage.innerHTML = picoSVG(94, '', 'point');
     stage.querySelector('.pico')?.removeAttribute('onclick');
@@ -838,21 +860,64 @@
     if (S.cls >= 1 && S.cls <= 5 && typeof sgMaterialsLab === 'function') {
       activities.push(['lab', '🧪', labName, labHint, () => sgMaterialsLab()]);
     }
-    const grid = app.querySelector('.sg-play-choices');
+    const [games, discover, previous, following] = shelves[LC] || shelves.en;
+    const sections = app.querySelector('.sg-play-shelves');
+    addShelf(sections, games, activities, previous, following);
+    addShelf(sections, discover, [
+      ['school', '🎒',
+        ({it:'Programma scolastico',ro:'Programa școlară',en:'School curriculum',es:'Programa escolar',
+          fr:'Programme scolaire',de:'Schulprogramm',nb:'Skoleprogram',pl:'Program szkolny'}[LC]), '', () => sgSchoolOpen()],
+      ['stories', '📖', t('st_title'), '', () => storiesScr()],
+      ['islands', '🗺️', t('is_t'), '', () => islScr()],
+    ], previous, following);
+  }
+
+  function addShelf(parent, title, activities, previous, following) {
+    const section = document.createElement('section');
+    section.className = 'sg-play-shelf';
+    const header = document.createElement('header');
+    const heading = document.createElement('h2');
+    heading.textContent = title;
+    const grid = document.createElement('div');
+    grid.className = 'sg-play-choices';
+    const arrows = [-1, 1].map((direction, index) => {
+      const arrow = document.createElement('button');
+      arrow.type = 'button';
+      arrow.textContent = direction < 0 ? '‹' : '›';
+      arrow.setAttribute('aria-label', index ? following : previous);
+      arrow.addEventListener('click', () => {
+        const width = grid.firstElementChild?.getBoundingClientRect().width || grid.clientWidth;
+        const motion = S.anim3d !== false && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+        grid.scrollTo({left: grid.scrollLeft + direction * (width + 12), behavior: motion ? 'smooth' : 'auto'});
+      });
+      return arrow;
+    });
+    header.append(heading, ...arrows);
+    section.append(header, grid);
+    parent.append(section);
     for (const [id, icon, label, description, launch] of activities) {
       const card = document.createElement('button');
       card.type = 'button';
       card.className = 'sg-play-card';
       card.dataset.activity = id;
-      art(card, icon);
+      art(card, icon, id);
       const name = document.createElement('strong');
       name.textContent = label;
-      const summary = document.createElement('small');
-      summary.textContent = description;
-      card.append(name, summary);
+      card.append(name);
+      if (description) {
+        const summary = document.createElement('small');
+        summary.textContent = description;
+        card.append(summary);
+      }
       card.addEventListener('click', () => { stopSpeak(); launch(); });
       grid.append(card);
     }
+    const update = () => {
+      arrows[0].disabled = grid.scrollLeft < 2;
+      arrows[1].disabled = grid.scrollLeft + grid.clientWidth >= grid.scrollWidth - 2;
+    };
+    grid.addEventListener('scroll', update, {passive: true});
+    update();
   }
 
   function addPlayEntry() {
