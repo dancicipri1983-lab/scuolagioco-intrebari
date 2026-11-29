@@ -1,0 +1,53 @@
+.sg-journey-nav {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.sg-journey-button {
+  min-width: 0;
+  min-height: 56px;
+  padding: 10px 6px;
+  border: 1px solid #d7c7fc;
+  border-radius: 17px;
+  background: #f5efff;
+  color: #342457;
+  font-weight: 800;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.sg-journey-button span { display: block; font-size: 26px; margin-bottom: 5px; }
+.sg-journey-explore, .sg-journey-forest {
+  border: 1px solid #decffa;
+  border-radius: 20px;
+  background: #fffaff;
+  color: #332650;
+}
+.sg-journey-explore summary { padding: 15px; cursor: pointer; font-weight: 800; }
+.sg-journey-catalog { padding: 0 10px 12px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.sg-journey-forest { overflow: hidden; margin-bottom: 14px; }
+.sg-journey-forest p { margin: 12px; }
+.sg-journey-scene {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 8px;
+  min-height: 145px;
+  padding: 10px;
+  background: linear-gradient(0deg, #17352f88, #25173522), url(il/harta.webp) center 65% / cover;
+}
+.sg-journey-garden {
+  font-size: clamp(18px, 6vw, 32px);
+  filter: drop-shadow(0 3px 3px #0b2922);
+}
+.sg-journey-forest ol {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 6px;
+  padding: 0;
+  margin: 0 12px 12px;
+}
+.sg-journey-forest li { padding: 7px; border: 1px solid #ddcfee; border-radius: 10px; }
+.sg-journey-forest li.is-restored { color: #154e40; background: #dff5e9; border-color: #85bdac; }
+.sg-journey-forest li[aria-current] { border-color: #7659b0; font-weight: 800; }
+.sg-journey-result button { width: 100%; }

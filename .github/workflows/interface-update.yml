@@ -1,0 +1,111 @@
+name: Interface update
+on:
+  push:
+    branches: [android-preview]
+    paths:
+      - 'interface/**'
+      - '.github/workflows/interface-update.yml'
+  pull_request:
+    branches: [android-preview]
+    paths:
+      - 'interface/**'
+      - '.github/workflows/interface-update.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate and exercise signing with a temporary key
+        run: |
+          set -euo pipefail
+          umask 077
+          dir=$(mktemp -d)
+          trap 'rm -rf "$dir"' EXIT
+          openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:2048 -out "$dir/key.pem" 2>/dev/null
+          openssl pkey -in "$dir/key.pem" -pubout -out "$dir/public.pem"
+          python interface/sign_interface_update.py 1 --key "$dir/key.pem" \
+            --js interface/interface.js --css interface/interface.css --out "$dir/update.json"
+          test "$(python interface/verify_interface_update.py "$dir/update.json" "$dir/public.pem")" = 1
+          python - "$dir/update.json" <<'PY'
+          import json
+          from pathlib import Path
+          import sys
+          path = Path(sys.argv[1])
+          envelope = json.loads(path.read_text())
+          envelope["payload"] = "e30="
+          path.write_text(json.dumps(envelope))
+          PY
+          if python interface/verify_interface_update.py "$dir/update.json" "$dir/public.pem"; then
+            echo 'Tampered package was accepted' >&2
+            exit 1
+          fi
+
+  publish:
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/android-preview' && vars.SCUOLAGIOCO_UI_AUTO_PUBLISH == 'true'
+    runs-on: ubuntu-24.04
+    environment: ui-production
+    permissions:
+      contents: write
+    concurrency:
+      group: scuolagioco-production-interface
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            interface
+            updates
+      - name: Sign against installed public key and publish only the interface package
+        env:
+          UI_PRIVATE_KEY: ${{ secrets.SCUOLAGIOCO_UI_SIGNING_KEY }}
+          UI_PUBLIC_FINGERPRINT: ${{ vars.SCUOLAGIOCO_UI_PUBLIC_KEY_SHA256 }}
+          UI_MIN_VERSION: ${{ vars.SCUOLAGIOCO_UI_MIN_VERSION }}
+        run: |
+          set -euo pipefail
+          : "${UI_PRIVATE_KEY:?Configure the interface signing key in ui-production}"
+          : "${UI_PUBLIC_FINGERPRINT:?Configure the SHA-256 of the installed public key}"
+          umask 077
+          dir=$(mktemp -d)
+          trap 'rm -rf "$dir"' EXIT
+          printf '%s\n' "$UI_PRIVATE_KEY" > "$dir/key.pem"
+          unset UI_PRIVATE_KEY
+          openssl pkey -in "$dir/key.pem" -passin pass: -pubout -out "$dir/public.pem"
+          actual=$(openssl pkey -pubin -in "$dir/public.pem" -outform DER | sha256sum | cut -d' ' -f1)
+          test "$actual" = "$UI_PUBLIC_FINGERPRINT"
+
+          git fetch --depth=1 --filter=blob:none origin \
+            +refs/heads/main:refs/remotes/origin/main \
+            +refs/heads/android-preview:refs/remotes/origin/android-preview
+          # A queued run may be stale after a newer interface contribution.
+          if ! git diff --quiet "$GITHUB_SHA" origin/android-preview -- interface .github/workflows/interface-update.yml; then
+            echo 'A newer source revision is available.'
+            exit 0
+          fi
+          main=$(git rev-parse origin/main)
+          previous=0
+          if git cat-file -e "$main:updates/interface.json" 2>/dev/null; then
+            git show "$main:updates/interface.json" > "$dir/previous.json"
+            previous=$(python interface/verify_interface_update.py "$dir/previous.json" "$dir/public.pem")
+          fi
+          version=$(python -c 'import sys; p, m = map(int, sys.argv[1:]); print(max(p + 1, m))' "$previous" "${UI_MIN_VERSION:-1}")
+          python interface/sign_interface_update.py "$version" --key "$dir/key.pem" \
+            --js interface/interface.js --css interface/interface.css --out "$dir/interface.json"
+          test "$(python interface/verify_interface_update.py "$dir/interface.json" "$dir/public.pem")" = "$version"
+          rm "$dir/key.pem"
+
+          git switch --detach "$main"
+          mkdir -p updates
+          cp "$dir/interface.json" updates/interface.json
+          git add updates/interface.json
+          test "$(git diff --cached --name-only)" = updates/interface.json
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m "Publish interface update $version"
+          git push origin HEAD:refs/heads/main
