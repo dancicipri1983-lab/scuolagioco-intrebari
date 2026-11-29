@@ -376,3 +376,100 @@
     }
   };
 })();
+
+/* Use the installed language voices for Pico's welcome and audio previews. */
+(() => {
+  const labels = {
+    it: ['Voce di Pico', 'Ciao, sono Pico. Pronto per una nuova avventura?', 'Ascolta il saluto', 'Salva la voce', 'Voce salvata'],
+    ro: ['Vocea lui Pico', 'Salut, sunt Pico. Pornim într-o aventură nouă?', 'Ascultă salutul', 'Salvează vocea', 'Voce salvată'],
+    en: ['Pico’s voice', 'Hi, I’m Pico. Ready for a new adventure?', 'Hear the greeting', 'Save voice', 'Voice saved'],
+    es: ['La voz de Pico', 'Hola, soy Pico. ¿Empezamos una aventura nueva?', 'Escucha el saludo', 'Guarda la voz', 'Voz guardada'],
+    fr: ['La voix de Pico', 'Salut, je suis Pico. On part pour une nouvelle aventure ?', 'Écouter le salut', 'Enregistrer la voix', 'Voix enregistrée'],
+    de: ['Picos Stimme', 'Hallo, ich bin Pico. Bereit für ein neues Abenteuer?', 'Begrüßung anhören', 'Stimme speichern', 'Stimme gespeichert'],
+    nb: ['Picos stemme', 'Hei, jeg er Pico. Klar for et nytt eventyr?', 'Hør hilsenen', 'Lagre stemme', 'Stemmen er lagret'],
+    pl: ['Głos Pico', 'Cześć, jestem Pico. Gotowi na nową przygodę?', 'Posłuchaj powitania', 'Zapisz głos', 'Głos zapisany'],
+  };
+  const words = lang => labels[lang] || labels.en;
+  const originalSpeak = speak;
+  speak = function (text, lang) {
+    if (document.getElementById('wlov') && text === t('hello', {n: S.name}) + ' ' + t('wl_go')) {
+      text = words(LC)[1];
+    }
+    return originalSpeak(text, lang);
+  };
+
+  const render = voiceScr;
+  voiceScr = function (...args) {
+    render.apply(this, args);
+    const bridge = window.AndroidTTS;
+    const container = app.querySelector('.scr');
+    if (!bridge?.voices || !bridge.getPref || !bridge.setVoice || !container) return;
+
+    const language = VO.lang || LC;
+    const locale = LP[language].tts;
+    const [title, , listen, saveVoice, saved] = words(LC);
+    let installed;
+    let current;
+    try {
+      installed = JSON.parse(bridge.voices(locale)).filter(voice => !voice.ni && !voice.net && voice.n);
+      current = bridge.getPref(locale);
+    } catch {
+      return;
+    }
+    if (!installed.length) return;
+    installed.sort((a, b) => (b.q - a.q) || a.n.localeCompare(b.n));
+
+    const card = document.createElement('section');
+    card.className = 'card sg-pico-voice';
+    const label = document.createElement('label');
+    label.htmlFor = 'sg-pico-voice';
+    label.textContent = title;
+    const picker = document.createElement('select');
+    picker.id = 'sg-pico-voice';
+    const options = [['', t('vo_auto')]];
+    const seen = new Set();
+    for (const voice of installed) {
+      if (seen.has(voice.n)) continue;
+      seen.add(voice.n);
+      options.push([voice.n, t('vo_v') + ' ' + options.length + (voice.c ? ' · ' + voice.c : '')]);
+    }
+    if (current && !seen.has(current)) options.push([current, t('vo_v') + ' · ' + current]);
+    for (const [value, text] of options) {
+      const option = document.createElement('option');
+      option.value = value;
+      option.textContent = text;
+      picker.append(option);
+    }
+    picker.value = current;
+    const status = document.createElement('span');
+    status.setAttribute('role', 'status');
+    const controls = document.createElement('div');
+    controls.className = 'sg-pico-voice-controls';
+    function action(text, callback) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'big';
+      b.textContent = text;
+      b.addEventListener('click', callback);
+      return b;
+    }
+    controls.append(action(listen, () => {
+      const selected = picker.value;
+      const previous = bridge.getPref(locale);
+      try {
+        if (previous !== selected) bridge.setVoice(locale, selected);
+        originalSpeak(words(language)[1], locale);
+      } finally {
+        if (previous !== selected) bridge.setVoice(locale, previous);
+      }
+    }), action(saveVoice, () => {
+      bridge.setVoice(locale, picker.value);
+      voiceScr();
+      const message = app.querySelector('.sg-pico-voice [role="status"]');
+      if (message) message.textContent = saved;
+    }));
+    picker.addEventListener('change', () => { status.textContent = ''; });
+    card.append(label, picker, controls, status);
+    container.querySelector('.card')?.before(card);
+  };
+})();
