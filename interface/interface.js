@@ -309,3 +309,70 @@
     scr.append(card);
   };
 })();
+
+/* Legătura „Programa școlară” ↔ Concurs online + „Continuă” ultima lecție (Claude). */
+(() => {
+  if (typeof sgSchoolOpen !== 'function') return;
+  const T = {"ro": ["⚔️ Concurs cu prietenii · {c}", "▶️ Continuă: {s} · {c}", "🎒 Programa școlară · {s} · {c}", "⚔️ Provoacă un prieten pe aceeași lecție"], "it": ["⚔️ Sfida gli amici · {c}", "▶️ Continua: {s} · {c}", "🎒 Programma scolastica · {s} · {c}", "⚔️ Sfida un amico sulla stessa lezione"], "en": ["⚔️ Contest with friends · {c}", "▶️ Continue: {s} · {c}", "🎒 School curriculum · {s} · {c}", "⚔️ Challenge a friend on the same lesson"], "es": ["⚔️ Concurso con amigos · {c}", "▶️ Continuar: {s} · {c}", "🎒 Programa escolar · {s} · {c}", "⚔️ Reta a un amigo en la misma lección"], "fr": ["⚔️ Concours entre amis · {c}", "▶️ Continuer : {s} · {c}", "🎒 Programme scolaire · {s} · {c}", "⚔️ Défie un ami sur la même leçon"], "de": ["⚔️ Wettbewerb mit Freunden · {c}", "▶️ Weiter: {s} · {c}", "🎒 Schulprogramm · {s} · {c}", "⚔️ Fordere einen Freund zur gleichen Lektion heraus"], "nb": ["⚔️ Konkurranse med venner · {c}", "▶️ Fortsett: {s} · {c}", "🎒 Skoleprogram · {s} · {c}", "⚔️ Utfordre en venn på samme leksjon"], "pl": ["⚔️ Konkurs z przyjaciółmi · {c}", "▶️ Kontynuuj: {s} · {c}", "🎒 Program szkolny · {s} · {c}", "⚔️ Wyzwij przyjaciela na tej samej lekcji"]};
+  const w = () => T[LC] || T.en;
+  const fill = (s, id, g) => s.replace('{s}', sName(id)).replace('{c}', clsLabel(g));
+  let duelSchool = null;
+  globalThis.sgSchoolDuel = function (id, grade) {
+    if (!SM[id] || !Number.isInteger(grade)) return;
+    duelSchool = { id, grade };
+    duH.sub = id; duH.n = duH.n || 10; if (duH.l == null) duH.l = 0; duH.mode = duH.mode || 'solo';
+    duHostSetup();
+  };
+  const hostSetup = duHostSetup;
+  duHostSetup = function (...a) {
+    hostSetup.apply(this, a);
+    if (!duelSchool) return;
+    duelSchool.id = duH.sub;
+    const card = app.querySelector('.scr .card');
+    const note = card && card.querySelector('.note');
+    if (note) note.textContent = w()[2].replace('{s}', duH.sub === 'mix' ? t('mix') : sName(duH.sub)).replace('{c}', clsLabel(duelSchool.grade));
+  };
+  const create = duCreate;
+  duCreate = function (...a) {
+    const pick = duelSchool;
+    create.apply(this, a);
+    if (pick && DU.hcfg) DU.hcfg.cls = pick.grade;
+    duelSchool = null;
+  };
+  const practice = sgSchoolPractice;
+  sgSchoolPractice = function (id, grade) {
+    try { S.sgLast = { id, grade }; save(); } catch (e) { }
+    return practice(id, grade);
+  };
+  const open = sgSchoolOpen;
+  sgSchoolOpen = function (...a) {
+    open.apply(this, a);
+    const sec = app.querySelector('.sg-school-screen');
+    if (!sec) return;
+    const L = S.sgLast;
+    if (L && SM[L.id]) {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'big pri';
+      b.textContent = fill(w()[1], L.id, L.grade); b.addEventListener('click', () => sgSchoolPractice(L.id, L.grade));
+      sec.prepend(b);
+    }
+    const grade = Number((sec.querySelector('.sg-school-grades [aria-pressed="true"]') || {}).textContent) || Math.min(5, Math.max(1, S.cls || 1));
+    const d = document.createElement('button'); d.type = 'button'; d.className = 'big';
+    d.textContent = w()[0].replace('{c}', clsLabel(grade));
+    d.addEventListener('click', () => {
+      const id = (S.sgLast && S.sgLast.grade === grade) ? S.sgLast.id : 'mat';
+      sgSchoolDuel(id, grade);
+    });
+    sec.append(d);
+  };
+  const render = show;
+  show = function (html, name) {
+    render(html, name);
+    if (name === 'result' && sess && sess.kind === 'school' && sess.extra && sess.extra.schoolGrade) {
+      const row = document.createElement('div'); row.className = 'bar';
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'big';
+      b.textContent = w()[3]; const id = sess.id, g = sess.extra.schoolGrade;
+      b.addEventListener('click', () => sgSchoolDuel(id, g));
+      row.append(b); const scr = app.querySelector('.scr'); if (scr) scr.append(row);
+    }
+  };
+})();
