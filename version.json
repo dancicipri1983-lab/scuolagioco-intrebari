@@ -1,16 +1,16 @@
 {
- "vc": 69,
- "vn": "12.4",
+ "vc": 70,
+ "vn": "12.5",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/ScuolaGioco.apk",
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "n": {
-  "ro": "Buton nou „🆕 Noutăți” pe pagina principală: vezi ce s-a schimbat la fiecare versiune și încerci direct exercițiile noi.",
-  "it": "Nuovo pulsante «🆕 Novità» nella pagina principale: vedi cosa è cambiato e provi subito i nuovi esercizi.",
-  "en": "New “🆕 What's new” button on the home page.",
-  "es": "Nuevo botón «🆕 Novedades».",
-  "fr": "Nouveau bouton « 🆕 Nouveautés ».",
-  "de": "Neuer Knopf „🆕 Neuigkeiten“.",
-  "nb": "Ny knapp «🆕 Nyheter».",
-  "pl": "Nowy przycisk „🆕 Nowości”."
+  "ro": "Versiune nouă a aplicației: de acum noutățile vizuale (Pădurea Științelor, Programa școlară, Joacă-te cu Pico, Laboratorul materialelor) vin direct în joc, fără APK nou. Progresul și stelele rămân.",
+  "it": "Nuova versione dell’app: da ora le novità grafiche (Foresta delle Scienze, Programma scolastica, Gioca con Pico, Laboratorio dei materiali) arrivano direttamente nel gioco, senza un nuovo APK. Progressi e stelle restano.",
+  "en": "New app version: visual updates (Science Forest, school curriculum, Play with Pico, Materials lab) now arrive directly in the game, without a new APK. Progress and stars are kept.",
+  "es": "Nueva versión: las novedades visuales llegan directamente al juego, sin un APK nuevo. Se conservan el progreso y las estrellas.",
+  "fr": "Nouvelle version : les nouveautés visuelles arrivent directement dans le jeu, sans nouvel APK. La progression et les étoiles sont conservées.",
+  "de": "Neue Version: Neuerungen der Oberfläche kommen jetzt direkt ins Spiel, ohne neue APK. Fortschritt und Sterne bleiben erhalten.",
+  "nb": "Ny versjon: visuelle nyheter kommer nå rett inn i spillet, uten ny APK. Fremgang og stjerner beholdes.",
+  "pl": "Nowa wersja: nowości wizualne trafiają teraz prosto do gry, bez nowego APK. Postępy i gwiazdki zostają."
  }
 }
