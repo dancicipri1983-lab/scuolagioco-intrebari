@@ -114,6 +114,83 @@
     return element;
   }
 
+  const schoolLabels = {
+    it: ['Programma scolastica', 'Scegli la classe della primaria', 'In preparazione'],
+    ro: ['Programa școlară', 'Alege clasa din ciclul primar', 'În pregătire'],
+    en: ['School curriculum', 'Choose a primary school grade', 'In preparation'],
+    es: ['Programa escolar', 'Elige un curso de primaria', 'En preparación'],
+    fr: ['Programme scolaire', 'Choisis une classe du primaire', 'En préparation'],
+    de: ['Schulprogramm', 'Wähle eine Grundschulklasse', 'In Vorbereitung'],
+    nb: ['Skoleprogram', 'Velg et trinn på barneskolen', 'Under arbeid'],
+    pl: ['Program szkolny', 'Wybierz klasę szkoły podstawowej', 'W przygotowaniu'],
+  };
+  const schoolWords = () => schoolLabels[LC] || schoolLabels.en;
+  const schoolSubjects = ['mat', 'ita', 'sci', 'sto', 'geo', 'dig', 'ing'];
+  const generatedSchoolSubjects = new Set(['mat', 'ita']);
+
+  function schoolRows(id, grade) {
+    if (grade < (SM[id].min ?? 1) || (id === 'ing' && LC === 'en')) return [];
+    return getBank(id, LC).filter(row => row.g === grade);
+  }
+
+  globalThis.sgSchoolPractice = function (id, grade) {
+    if (!schoolSubjects.includes(id) || !Number.isInteger(grade) || grade < 1 || grade > 5) return;
+    const rows = generatedSchoolSubjects.has(id) ? [] : shuffle(schoolRows(id, grade).slice());
+    const list = [];
+    const seen = new Set();
+    const add = q => {
+      if (!q?.opts || q.opts.length < 2) return;
+      const key = q.q + '|' + (q.vis || '');
+      if (seen.has(key)) return;
+      seen.add(key);
+      q.sid = id;
+      list.push(q);
+    };
+    if (generatedSchoolSubjects.has(id)) {
+      for (let attempt = 0; attempt < 35 && list.length < 8; attempt++) add(SM[id].g(grade, 0));
+    } else {
+      for (const row of rows) {
+        add(Q(row.q, row.a, row.w, {vis: row.vis, visc: row.vis ? 'emo' : ''}));
+        if (list.length === 8) break;
+      }
+    }
+    if (!list.length) return sgSchoolOpen(grade);
+    start(id, {list, kind: 'school', title: esc(sName(id)) + ' · ' + esc(clsLabel(grade)),
+      again: `sgSchoolPractice('${id}',${grade})`, extra: {col: SM[id].col, schoolGrade: grade}});
+  };
+
+  globalThis.sgSchoolOpen = function (grade = Math.min(5, Math.max(1, S.cls || 1))) {
+    stopSpeak();
+    stopGame();
+    const [title, chooseGrade, planned] = schoolWords();
+    show(`${backBar(esc(title))}<section class="sg-school-screen"></section>`, 'sgschool');
+    const section = app.querySelector('.sg-school-screen');
+    const grades = document.createElement('div');
+    grades.className = 'sg-school-grades';
+    grades.setAttribute('role', 'group');
+    grades.setAttribute('aria-label', chooseGrade);
+    for (let level = 1; level <= 5; level++) {
+      const tab = button(String(level), () => sgSchoolOpen(level));
+      tab.setAttribute('aria-label', clsLabel(level));
+      tab.setAttribute('aria-pressed', String(grade === level));
+      grades.append(tab);
+    }
+    const subjects = document.createElement('div');
+    subjects.className = 'sg-school-subjects';
+    for (const id of schoolSubjects) {
+      const available = generatedSchoolSubjects.has(id) || schoolRows(id, grade).length > 0;
+      const card = button(sName(id), () => sgSchoolPractice(id, grade), sIcon(id));
+      card.disabled = !available;
+      if (!available) {
+        const status = document.createElement('small');
+        status.textContent = planned;
+        card.append(status);
+      }
+      subjects.append(card);
+    }
+    section.append(grades, subjects);
+  };
+
   let exploreOpen = false;
   const drawHome = home;
   home = function (...args) {
@@ -161,7 +238,9 @@
       button(t('daily'), () => startDaily(), '📚'),
       button(words()[2], () => prizes(), '🏆'),
     );
-    hero.after(nav, explore);
+    const school = button(schoolWords()[0], () => sgSchoolOpen(), '🎒');
+    school.classList.add('sg-school-entry');
+    hero.after(nav, school, explore);
   };
 
   const openIsland = islOpen;
@@ -185,6 +264,12 @@
   const render = show;
   show = function (html, name) {
     render(html, name);
+    if (name === 'result' && sess?.kind === 'school') {
+      const row = document.createElement('div');
+      row.className = 'bar sg-journey-result';
+      row.append(button(schoolWords()[0], () => sgSchoolOpen(sess.extra.schoolGrade), '🎒'));
+      app.querySelector('.scr')?.append(row);
+    }
     if (name === 'result' && ['isl', 'boss'].includes(sess?.kind) && sess.extra?.isl === 0) {
       const row = document.createElement('div');
       row.className = 'bar sg-journey-result';
