@@ -473,3 +473,208 @@
     container.querySelector('.card')?.before(card);
   };
 })();
+
+/* Optional offline recordings for the Romanian and Italian pilot. */
+(() => {
+  let activeClip = null;
+  const previousStop = stopSpeak;
+  stopSpeak = function (...args) {
+    if (activeClip) {
+      const clip = activeClip;
+      activeClip = null;
+      clip.pause();
+    }
+    return previousStop.apply(this, args);
+  };
+
+  function clips() {
+    return LC === 'ro' || LC === 'it' ? globalThis.sgPicoNeuralClips?.[LC] : null;
+  }
+
+  function play(encoded, fallback) {
+    if (typeof encoded !== 'string' || encoded.length > 100000 || !/^[A-Za-z0-9+/]+={0,2}$/.test(encoded))
+      return fallback();
+    stopSpeak();
+    const clip = new Audio('data:audio/mpeg;base64,' + encoded);
+    activeClip = clip;
+    function finish() {
+      if (activeClip !== clip) return false;
+      activeClip = null;
+      picoTalk(0);
+      return true;
+    }
+    function fail() {
+      if (finish()) fallback();
+    }
+    clip.onplaying = () => {
+      if (activeClip === clip) picoTalk(Math.min(15000, (clip.duration || 4) * 1000));
+    };
+    clip.onended = finish;
+    clip.onerror = fail;
+    try { clip.play().catch(fail); } catch { fail(); }
+  }
+
+  const previousRead = readQ;
+  readQ = function (...args) {
+    const question = sess?.q;
+    const audio = question?.sid === 'sci' && !question.story && !question.vis &&
+      !question.say && !question.ftts && clips()?.questions;
+    const fallback = () => {
+      if (sess?.q === question && screen === 'quiz') previousRead.apply(this, args);
+    };
+    if (!audio || !Object.prototype.hasOwnProperty.call(audio, question.q)) return previousRead.apply(this, args);
+    return play(audio[question.q], fallback);
+  };
+
+  const previousSpeak = speak;
+  speak = function (text, lang) {
+    const welcome = document.getElementById('wlov');
+    const audio = welcome && text === t('hello', {n: S.name}) + ' ' + t('wl_go') && clips()?.welcome;
+    if (!audio) return previousSpeak(text, lang);
+    return play(audio, () => {
+      if (document.getElementById('wlov') === welcome) previousSpeak(text, lang);
+    });
+  };
+
+  const previousClose = welcomeClose;
+  welcomeClose = function (...args) {
+    if (activeClip) stopSpeak();
+    return previousClose.apply(this, args);
+  };
+})();
+
+/* Primary grade 2: sort familiar objects by their material. */
+(() => {
+  const copy = {
+    it: ['Laboratorio dei materiali', 'Tocca il cesto del materiale giusto.', 'Carta', 'Legno', 'Metallo', 'Ascolta', 'Indizio', 'Riprova.', 'Esatto!', 'Continua', 'Hai ordinato tutti gli oggetti!', 'Gioca ancora', 'Pagina di quaderno', 'Cartolina', 'Ramoscello', 'Flauto di legno', 'Graffetta', 'Chiave', 'Si può piegare e strappare.', 'Viene da un albero e può avere venature.', 'È duro e spesso lucido.'],
+    ro: ['Laboratorul materialelor', 'Atinge coșul pentru materialul potrivit.', 'Hârtie', 'Lemn', 'Metal', 'Ascultă', 'Indiciu', 'Mai încearcă.', 'Corect!', 'Continuă', 'Ai sortat toate obiectele!', 'Joacă din nou', 'Pagină de caiet', 'Carte poștală', 'Crenguță', 'Fluier de lemn', 'Agrafă de birou', 'Cheie', 'Se poate îndoi și rupe.', 'Vine dintr-un copac și poate avea dungi naturale.', 'Este tare și adesea lucios.'],
+    en: ['Materials lab', 'Tap the basket for the right material.', 'Paper', 'Wood', 'Metal', 'Listen', 'Hint', 'Try again.', 'Correct!', 'Continue', 'You sorted every object!', 'Play again', 'Notebook page', 'Postcard', 'Twig', 'Wooden flute', 'Paper clip', 'Key', 'You can fold it and tear it.', 'It comes from a tree and can have a grain.', 'It is hard and often shiny.'],
+    es: ['Laboratorio de materiales', 'Toca la cesta del material correcto.', 'Papel', 'Madera', 'Metal', 'Escucha', 'Pista', 'Inténtalo otra vez.', '¡Correcto!', 'Continuar', '¡Has clasificado todos los objetos!', 'Jugar de nuevo', 'Hoja de cuaderno', 'Postal', 'Ramita', 'Flauta de madera', 'Clip', 'Llave', 'Se puede doblar y rasgar.', 'Viene de un árbol y puede tener vetas.', 'Es duro y suele brillar.'],
+    fr: ['Atelier des matériaux', 'Touche le panier du bon matériau.', 'Papier', 'Bois', 'Métal', 'Écouter', 'Indice', 'Réessaie.', 'Bravo !', 'Continuer', 'Tu as trié tous les objets !', 'Rejouer', 'Page de cahier', 'Carte postale', 'Brindille', 'Flûte en bois', 'Trombone', 'Clé', 'On peut le plier et le déchirer.', 'Il vient d’un arbre et peut avoir des veines.', 'Il est dur et souvent brillant.'],
+    de: ['Materiallabor', 'Tippe auf den Korb für das richtige Material.', 'Papier', 'Holz', 'Metall', 'Anhören', 'Tipp', 'Versuch es noch mal.', 'Richtig!', 'Weiter', 'Du hast alle Dinge sortiert!', 'Noch mal spielen', 'Heftseite', 'Postkarte', 'Zweig', 'Holzflöte', 'Büroklammer', 'Schlüssel', 'Man kann es falten und zerreißen.', 'Es kommt von einem Baum und kann eine Maserung haben.', 'Es ist hart und glänzt oft.'],
+    nb: ['Materiallaboratoriet', 'Trykk på kurven for det riktige materialet.', 'Papir', 'Tre', 'Metall', 'Lytt', 'Hint', 'Prøv igjen.', 'Riktig!', 'Fortsett', 'Du sorterte alle tingene!', 'Spill igjen', 'Side fra en skrivebok', 'Postkort', 'Kvist', 'Trefløyte', 'Binders', 'Nøkkel', 'Du kan brette og rive det.', 'Det kommer fra et tre og kan ha årringer.', 'Det er hardt og skinner ofte.'],
+    pl: ['Laboratorium materiałów', 'Dotknij kosza na właściwy materiał.', 'Papier', 'Drewno', 'Metal', 'Posłuchaj', 'Wskazówka', 'Spróbuj ponownie.', 'Brawo!', 'Dalej', 'Wszystkie przedmioty posortowane!', 'Zagraj ponownie', 'Kartka z zeszytu', 'Pocztówka', 'Gałązka', 'Drewniany flet', 'Spinacz biurowy', 'Klucz', 'Można go zgiąć i podrzeć.', 'Pochodzi z drzewa i może mieć widoczne słoje.', 'Jest twardy i często błyszczący.'],
+  };
+  const objects = [
+    {icon: '📄', material: 0}, {icon: '💌', material: 0},
+    {icon: '🪵', material: 1}, {icon: '🪈', material: 1},
+    {icon: '📎', material: 2}, {icon: '🔑', material: 2},
+  ];
+  const language = () => copy[LC] || copy.en;
+  function control(text, cls, action) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = cls;
+    b.textContent = text;
+    b.addEventListener('click', action);
+    return b;
+  }
+
+  globalThis.sgMaterialsLab = function () {
+    stopSpeak();
+    stopGame();
+    const [title, instructions, paper, wood, metal, listen, hint, retry, correct, next,
+      completed, replay, ...content] = language();
+    const materialNames = [paper, wood, metal];
+    const names = content.slice(0, 6);
+    const clues = content.slice(6);
+    const deck = shuffle(objects.map((object, index) => ({...object, name: names[index]})));
+    show(`${backBar(esc(title), 'sgSchoolOpen(2)')}<section class="card sg-materials">
+      <div class="sg-materials-task"></div><div class="sg-materials-baskets"></div>
+      <p class="sg-materials-feedback" role="status" aria-live="polite"></p>
+      <div class="sg-materials-tools"></div></section>`, 'sgmaterials');
+    const scene = app.querySelector('.sg-materials');
+    const task = scene.querySelector('.sg-materials-task');
+    const tools = scene.querySelector('.sg-materials-tools');
+    const baskets = scene.querySelector('.sg-materials-baskets');
+    const feedback = scene.querySelector('.sg-materials-feedback');
+    let step = 0;
+    let sorted = false;
+    const binTokens = [];
+
+    function render() {
+      const item = deck[step];
+      sorted = false;
+      feedback.textContent = '';
+      for (const bin of baskets.children) bin.disabled = !item;
+      task.replaceChildren();
+      tools.replaceChildren();
+      if (!item) {
+        const heading = document.createElement('h2');
+        heading.textContent = completed;
+        task.append(heading);
+        tools.append(control(replay, 'big pri', () => sgMaterialsLab()));
+        if (S.anim3d !== false && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) confetti(14);
+        tools.querySelector('button').focus();
+        return;
+      }
+      const label = document.createElement('p');
+      label.textContent = instructions;
+      const object = document.createElement('div');
+      object.className = 'sg-materials-object';
+      const icon = document.createElement('span');
+      icon.setAttribute('aria-hidden', 'true');
+      icon.textContent = item.icon;
+      const name = document.createElement('strong');
+      name.textContent = item.name;
+      object.append(icon, name);
+      const progress = document.createElement('progress');
+      progress.max = deck.length;
+      progress.value = step;
+      progress.setAttribute('aria-label', title);
+      const count = document.createElement('span');
+      count.textContent = `${step}/${deck.length}`;
+      task.append(label, object, progress, count);
+      tools.append(
+        control('🔊 ' + listen, 'big', () => speak(item.name + '. ' + instructions)),
+        control('💡 ' + hint, 'big', () => { feedback.textContent = clues[item.material]; }),
+      );
+    }
+
+    function choose(bin) {
+      if (sorted || step >= deck.length) return;
+      const item = deck[step];
+      if (item.material !== bin) {
+        sKo();
+        feedback.textContent = retry + ' ' + clues[item.material];
+        return;
+      }
+      sorted = true;
+      sOk();
+      feedback.textContent = correct + ' ' + item.name + ' → ' + materialNames[bin];
+      binTokens[bin].textContent += item.icon;
+      task.querySelector('progress').value = step + 1;
+      task.lastElementChild.textContent = `${step + 1}/${deck.length}`;
+      for (const button of baskets.children) button.disabled = true;
+      const nextButton = control(next, 'big pri', () => {
+        stopSpeak();
+        step++;
+        render();
+        if (step < deck.length) baskets.firstElementChild.focus();
+      });
+      tools.append(nextButton);
+      nextButton.focus();
+    }
+
+    materialNames.forEach((material, index) => {
+      const bin = control(material, 'sg-materials-basket', () => choose(index));
+      const tokens = document.createElement('span');
+      tokens.setAttribute('aria-hidden', 'true');
+      bin.append(tokens);
+      binTokens.push(tokens);
+      baskets.append(bin);
+    });
+    render();
+  };
+
+  const openSchool = sgSchoolOpen;
+  sgSchoolOpen = function (...args) {
+    openSchool.apply(this, args);
+    const section = app.querySelector('.sg-school-screen');
+    const active = section?.querySelector('.sg-school-grades [aria-pressed="true"]');
+    if (active?.textContent === '2') {
+      const entry = control('🧪 ' + language()[0], 'big pri sg-materials-entry', () => sgMaterialsLab());
+      section.querySelector('.sg-school-grades').after(entry);
+    }
+  };
+})();
