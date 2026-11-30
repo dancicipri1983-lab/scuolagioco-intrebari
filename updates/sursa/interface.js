@@ -945,3 +945,20 @@
   };
   if (screen === 'home') addPlayEntry();
 })();
+
+/* Pico: replica „atinge-mă, mă gâdil” înlocuită (nepotrivită). */
+(() => {
+  const fix = {
+    it: "Lo sai? Ogni errore ti rende più bravo! 🧠", ro: "Știai? Fiecare greșeală te face mai isteț! 🧠",
+    en: "Did you know? Every mistake makes you smarter! 🧠", es: "¿Sabías? ¡Cada error te hace más listo! 🧠",
+    fr: "Tu savais ? Chaque erreur te rend plus malin ! 🧠", de: "Wusstest du? Jeder Fehler macht dich schlauer! 🧠",
+    nb: "Visste du? Hver feil gjør deg smartere! 🧠", pl: "Wiesz co? Każdy błąd czyni cię mądrzejszym! 🧠",
+  };
+  const bad = /solletic|gâdil|tickle|cosquill|chatouill|kitzel|kiler|łaskocz/i;
+  try {
+    for (const l of Object.keys(fix)) {
+      const ui = typeof LP !== "undefined" && LP[l] && LP[l].ui;
+      if (ui && Array.isArray(ui.pico_hi)) ui.pico_hi = ui.pico_hi.map((x) => (bad.test(x) ? fix[l] : x));
+    }
+  } catch (e) {}
+})();
