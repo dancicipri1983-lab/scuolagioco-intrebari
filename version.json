@@ -1,16 +1,16 @@
 {
- "vc": 70,
- "vn": "12.5",
+ "vc": 71,
+ "vn": "12.6",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/ScuolaGioco.apk",
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "n": {
-  "ro": "Versiune nouă a aplicației: de acum noutățile vizuale (Pădurea Științelor, Programa școlară, Joacă-te cu Pico, Laboratorul materialelor) vin direct în joc, fără APK nou. Progresul și stelele rămân.",
-  "it": "Nuova versione dell’app: da ora le novità grafiche (Foresta delle Scienze, Programma scolastica, Gioca con Pico, Laboratorio dei materiali) arrivano direttamente nel gioco, senza un nuovo APK. Progressi e stelle restano.",
-  "en": "New app version: visual updates (Science Forest, school curriculum, Play with Pico, Materials lab) now arrive directly in the game, without a new APK. Progress and stars are kept.",
-  "es": "Nueva versión: las novedades visuales llegan directamente al juego, sin un APK nuevo. Se conservan el progreso y las estrellas.",
-  "fr": "Nouvelle version : les nouveautés visuelles arrivent directement dans le jeu, sans nouvel APK. La progression et les étoiles sont conservées.",
-  "de": "Neue Version: Neuerungen der Oberfläche kommen jetzt direkt ins Spiel, ohne neue APK. Fortschritt und Sterne bleiben erhalten.",
-  "nb": "Ny versjon: visuelle nyheter kommer nå rett inn i spillet, uten ny APK. Fremgang og stjerner beholdes.",
-  "pl": "Nowa wersja: nowości wizualne trafiają teraz prosto do gry, bez nowego APK. Postępy i gwiazdki zostają."
+  "ro": "Pictogramă nouă cu Pico. Apeluri audio și mesaje vocale între prieteni (le pornește părintele), cod de recuperare, blocare și raportare, mesaj de siguranță pe internet. Progresul și stelele rămân.",
+  "it": "Nuova icona con Pico. Chiamate audio e messaggi vocali tra amici (li accende il genitore), codice di recupero, blocco e segnalazione, promemoria sulla sicurezza in internet. Progressi e stelle restano.",
+  "en": "New Pico icon. Audio calls and voice messages between friends (switched on by a parent), recovery code, block and report, online safety reminder. Progress and stars are kept.",
+  "es": "Nuevo icono con Pico. Llamadas de audio y mensajes de voz entre amigos (los activa el padre o la madre), código de recuperación, bloquear y denunciar, aviso de seguridad en internet. Se conservan el progreso y las estrellas.",
+  "fr": "Nouvelle icône avec Pico. Appels audio et messages vocaux entre amis (activés par un parent), code de récupération, blocage et signalement, rappel de sécurité sur internet. La progression et les étoiles sont conservées.",
+  "de": "Neues Pico-Symbol. Audioanrufe und Sprachnachrichten unter Freunden (von den Eltern eingeschaltet), Wiederherstellungscode, Blockieren und Melden, Hinweis zur Sicherheit im Internet. Fortschritt und Sterne bleiben erhalten.",
+  "nb": "Nytt Pico-ikon. Lydsamtaler og talemeldinger mellom venner (slås på av en forelder), gjenopprettingskode, blokkering og rapportering, påminnelse om nettsikkerhet. Fremgang og stjerner beholdes.",
+  "pl": "Nowa ikona z Pico. Rozmowy głosowe i wiadomości głosowe między przyjaciółmi (włącza je rodzic), kod odzyskiwania, blokowanie i zgłaszanie, przypomnienie o bezpieczeństwie w internecie. Postępy i gwiazdki zostają."
  }
 }
