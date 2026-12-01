@@ -1,0 +1,287 @@
+{
+ "cc": "NO",
+ "flag": "🇳🇴",
+ "lang": "nb",
+ "cur": "kroner (NOK)",
+ "name": {
+  "it": "Norvegia",
+  "ro": "Norvegia",
+  "en": "Norway",
+  "es": "Noruega",
+  "fr": "Norvège",
+  "de": "Norwegen",
+  "nb": "Norge",
+  "pl": "Norwegia"
+ },
+ "school": "norsk skole (LK20)",
+ "surse": [
+  [
+   "Læreplanverket for Kunnskapsløftet 2020 (LK20) – Utdanningsdirektoratet",
+   "https://www.udir.no/laring-og-trivsel/lareplanverket/"
+  ],
+  [
+   "Læreplan i matematikk 1.–10. trinn (MAT01-06), gjelder fra 01.08.2026",
+   "https://www.udir.no/lk20/MAT01-06"
+  ],
+  [
+   "Læreplan i norsk (NOR01-07)",
+   "https://www.udir.no/lk20/nor01-07"
+  ],
+  [
+   "Rammeplan for barnehagen",
+   "https://www.udir.no/laring-og-trivsel/rammeplan/"
+  ]
+ ],
+ "note": "LK20 har kompetansemål etter 2., 4., 7. og 10. trinn (matematikk etter hvert trinn). Ny matematikkplan fra 1. august 2026. Vg1–Vg3: studieforberedende fellesfag.",
+ "subj": {
+  "mat": "Matematikk",
+  "lm": "Norsk",
+  "sci": "Naturfag",
+  "sto": "Historie (samfunnsfag)",
+  "geo": "Geografi (samfunnsfag)",
+  "ing": "Engelsk",
+  "inf": "Programmering / digital kompetanse",
+  "civ": "Samfunnskunnskap / KRLE"
+ },
+ "lm": null,
+ "grades": [
+  [
+   "bh",
+   "Barnehage (5 år)",
+   5,
+   0,
+   "Barnehage"
+  ],
+  [
+   "t1",
+   "1. trinn",
+   6,
+   1,
+   "Barnetrinn"
+  ],
+  [
+   "t2",
+   "2. trinn",
+   7,
+   2,
+   "Barnetrinn"
+  ],
+  [
+   "t3",
+   "3. trinn",
+   8,
+   3,
+   "Barnetrinn"
+  ],
+  [
+   "t4",
+   "4. trinn",
+   9,
+   4,
+   "Barnetrinn"
+  ],
+  [
+   "t5",
+   "5. trinn",
+   10,
+   5,
+   "Mellomtrinn"
+  ],
+  [
+   "t6",
+   "6. trinn",
+   11,
+   6,
+   "Mellomtrinn"
+  ],
+  [
+   "t7",
+   "7. trinn",
+   12,
+   7,
+   "Mellomtrinn"
+  ],
+  [
+   "t8",
+   "8. trinn",
+   13,
+   8,
+   "Ungdomstrinn"
+  ],
+  [
+   "t9",
+   "9. trinn",
+   14,
+   9,
+   "Ungdomstrinn"
+  ],
+  [
+   "t10",
+   "10. trinn",
+   15,
+   10,
+   "Ungdomstrinn"
+  ],
+  [
+   "vg1",
+   "Vg1",
+   16,
+   11,
+   "Videregående"
+  ],
+  [
+   "vg2",
+   "Vg2",
+   17,
+   12,
+   "Videregående"
+  ],
+  [
+   "vg3",
+   "Vg3",
+   18,
+   13,
+   "Videregående"
+  ]
+ ],
+ "t": {
+  "bh": {
+   "mat": "tall og telling, former, mønstre, sortering",
+   "lm": "rim og regler, bokstaver, fortellinger",
+   "sci": "natur, dyr, årstider",
+   "civ": "vennskap, følelser"
+  },
+  "t1": {
+   "mat": "telle, tall til 20, sortere, mønstre, addisjon og subtraksjon i lek, former",
+   "lm": "lyder og bokstaver, lese og skrive enkle ord, fortelle",
+   "sci": "naturen rundt oss, dyr og planter, årstider",
+   "sto": "familie og tid",
+   "geo": "nærmiljøet",
+   "ing": "enkle ord og fraser, sanger",
+   "inf": "algoritmer i lek",
+   "civ": "vennskap, regler"
+  },
+  "t2": {
+   "mat": "tall til 100, plassverdi, addisjon og subtraksjon, doble og halvere, måling, klokka, symmetri",
+   "lm": "lese enkle tekster, skrive setninger, stor forbokstav og punktum",
+   "sci": "kroppen, sanser, vær",
+   "sto": "før og nå",
+   "geo": "kart over skolen",
+   "ing": "farger, tall, dyr, familie",
+   "inf": "enkle instruksjoner",
+   "civ": "KRLE: høytider"
+  },
+  "t3": {
+   "mat": "tall til 1000, multiplikasjon (gangetabellen), divisjon, enkle brøker, penger, statistikk",
+   "lm": "lesestrategier, rettskriving, ordklasser (substantiv, verb, adjektiv), fortellinger",
+   "sci": "livssykluser, materialer, lys",
+   "sto": "steinalder, vikingtid (introduksjon)",
+   "geo": "Norge: fylker, landskap",
+   "ing": "dagligliv, hobbyer",
+   "inf": "programmering med blokker",
+   "civ": "samfunn og regler"
+  },
+  "t4": {
+   "mat": "desimaltall, brøk, multiplikasjon og divisjon, geometri, måling av areal",
+   "lm": "lese og skrive ulike tekster, sammensatte ord, dialekter, nynorsk og bokmål",
+   "sci": "økosystem, kretsløp, lyd, enkle elektriske kretser",
+   "sto": "vikingtiden, middelalder i Norge",
+   "geo": "Norges geografi, Norden",
+   "ing": "enkle tekster, presens",
+   "inf": "algoritmer og løkker",
+   "civ": "demokrati i klassen"
+  },
+  "t5": {
+   "mat": "brøk og prosent, negative tall, geometri, koordinatsystem, statistikk",
+   "lm": "skjønnlitteratur og fagtekster, setningsoppbygging, skriving",
+   "sci": "celler, menneskekroppen, energi",
+   "sto": "oldtiden, Egypt, Hellas, Roma",
+   "geo": "Europa, verdensdeler",
+   "ing": "beskrivelser, preteritum",
+   "inf": "programmering",
+   "civ": "rettigheter"
+  },
+  "t6": {
+   "mat": "desimaltall, prosent, algebra (uttrykk), vinkler, areal og omkrets, sannsynlighet",
+   "lm": "sakprosa, argumentasjon, grammatikk",
+   "sci": "stoffer og blandinger, elektrisitet, jorda og universet",
+   "sto": "middelalder, oppdagelser",
+   "geo": "klima og vegetasjonssoner",
+   "ing": "lese og skrive tekster",
+   "inf": "programmering, data",
+   "civ": "samisk kultur, minoriteter"
+  },
+  "t7": {
+   "mat": "forhold og proporsjonalitet, likninger, geometri, statistikk (kompetansemål etter 7. trinn)",
+   "lm": "litteratur, nynorsk sidemål, kildebruk",
+   "sci": "økologi, kropp og helse, krefter",
+   "sto": "1800-tallet, 1814 og grunnloven",
+   "geo": "befolkning og ressurser",
+   "ing": "engelskspråklig kultur",
+   "inf": "algoritmisk tenkning",
+   "civ": "demokrati og Stortinget"
+  },
+  "t8": {
+   "mat": "tallregning, algebra, likninger, funksjoner, geometri",
+   "lm": "novelle, språkhistorie, retorikk",
+   "sci": "kjemiske reaksjoner, celler, energi",
+   "sto": "revolusjoner, industrialisering",
+   "geo": "jordens kretsløp, klima",
+   "ing": "tekster fra den engelskspråklige verden",
+   "inf": "programmering (Python)",
+   "civ": "samfunnsfag: politikk"
+  },
+  "t9": {
+   "mat": "lineære funksjoner, likningssett, Pytagoras, formlikhet, sannsynlighet",
+   "lm": "roman, drama, sakprosa",
+   "sci": "genetikk, elektrisitet, bølger",
+   "sto": "første verdenskrig, mellomkrigstiden, andre verdenskrig og okkupasjonen av Norge",
+   "geo": "befolkning, urbanisering",
+   "ing": "argumenterende tekster",
+   "inf": "simuleringer",
+   "civ": "økonomi, privatøkonomi"
+  },
+  "t10": {
+   "mat": "funksjoner, økonomi og prosent, geometri og volum, statistikk (kompetansemål etter 10. trinn, eksamen)",
+   "lm": "litteraturhistorie, sammensatte tekster, eksamen",
+   "sci": "evolusjon, bærekraft, radioaktivitet, universet",
+   "sto": "etterkrigstiden, kald krig, Norge i dag",
+   "geo": "globalisering, bærekraftig utvikling",
+   "ing": "eksamen engelsk",
+   "inf": "programmering",
+   "civ": "menneskerettigheter, FN"
+  },
+  "vg1": {
+   "mat": "1T/1P: tall og algebra, funksjoner, geometri, sannsynlighet",
+   "lm": "norsk Vg1: språk og litteratur",
+   "sci": "naturfag Vg1",
+   "sto": "—",
+   "geo": "geografi (Vg1/Vg2)",
+   "ing": "engelsk fellesfag Vg1",
+   "inf": "IT-fag/programmering",
+   "civ": "samfunnskunnskap"
+  },
+  "vg2": {
+   "mat": "R1/S1/2P: funksjoner, derivasjon, vektorer",
+   "lm": "norsk Vg2: litteraturhistorie til 1870",
+   "sci": "programfag (biologi, kjemi, fysikk)",
+   "sto": "historie Vg2",
+   "geo": "—",
+   "ing": "programfag engelsk",
+   "inf": "IT",
+   "civ": "—"
+  },
+  "vg3": {
+   "mat": "R2/S2: integrasjon, følger og rekker, differensiallikninger",
+   "lm": "norsk Vg3: litteratur fra 1870 til i dag, eksamen",
+   "sci": "programfag",
+   "sto": "historie Vg3",
+   "geo": "—",
+   "ing": "—",
+   "inf": "IT",
+   "civ": "religion og etikk"
+  }
+ },
+ "v": 1,
+ "updated": "2026-12-01"
+}

@@ -1,0 +1,279 @@
+{
+ "cc": "PL",
+ "flag": "🇵🇱",
+ "lang": "pl",
+ "cur": "złote (PLN)",
+ "name": {
+  "it": "Polonia",
+  "ro": "Polonia",
+  "en": "Poland",
+  "es": "Polonia",
+  "fr": "Pologne",
+  "de": "Polen",
+  "nb": "Polen",
+  "pl": "Polska"
+ },
+ "school": "polska szkoła",
+ "surse": [
+  [
+   "Nowe podstawy programowe wychowania przedszkolnego i kształcenia ogólnego dla szkoły podstawowej (Reforma26. Kompas Jutra) – MEN",
+   "https://www.gov.pl/web/edukacja/nowe-podstawy-programowe-wychowania-przedszkolnego-i-ksztalcenia-ogolnego-dla-szkoly-podstawowej-wraz-ze-zmianami-w-ramowych-planach-nauczania-dla-publicznych-szkol-podstawowych--rozporzadzenia-podpisane"
+  ],
+  [
+   "Reforma26. Kompas Jutra – harmonogram",
+   "https://www.gov.pl/web/priorytety/p47"
+  ],
+  [
+   "Podstawa programowa kształcenia ogólnego dla liceum (podstawaprogramowa.pl / ORE)",
+   "https://podstawaprogramowa.pl/"
+  ]
+ ],
+ "note": "Nowa podstawa programowa od 1 września 2026 r. w przedszkolach oraz w klasach I i IV; kolejne klasy przechodzą stopniowo. Klasy I–III: edukacja wczesnoszkolna (zintegrowana). Liceum 4-letnie.",
+ "subj": {
+  "mat": "Matematyka",
+  "lm": "Język polski",
+  "sci": "Przyroda / Biologia, Fizyka, Chemia",
+  "sto": "Historia",
+  "geo": "Geografia",
+  "ing": "Język angielski",
+  "inf": "Informatyka",
+  "civ": "Edukacja obywatelska / zdrowotna"
+ },
+ "lm": null,
+ "grades": [
+  [
+   "p5",
+   "Przedszkole (5 lat)",
+   5,
+   0,
+   "Wychowanie przedszkolne"
+  ],
+  [
+   "zer",
+   "Zerówka (6 lat)",
+   6,
+   1,
+   "Wychowanie przedszkolne"
+  ],
+  [
+   "k1",
+   "Klasa 1",
+   7,
+   2,
+   "Edukacja wczesnoszkolna"
+  ],
+  [
+   "k2",
+   "Klasa 2",
+   8,
+   3,
+   "Edukacja wczesnoszkolna"
+  ],
+  [
+   "k3",
+   "Klasa 3",
+   9,
+   4,
+   "Edukacja wczesnoszkolna"
+  ],
+  [
+   "k4",
+   "Klasa 4",
+   10,
+   5,
+   "Szkoła podstawowa II etap"
+  ],
+  [
+   "k5",
+   "Klasa 5",
+   11,
+   6,
+   "Szkoła podstawowa II etap"
+  ],
+  [
+   "k6",
+   "Klasa 6",
+   12,
+   7,
+   "Szkoła podstawowa II etap"
+  ],
+  [
+   "k7",
+   "Klasa 7",
+   13,
+   8,
+   "Szkoła podstawowa II etap"
+  ],
+  [
+   "k8",
+   "Klasa 8",
+   14,
+   9,
+   "Szkoła podstawowa (egzamin ósmoklasisty)"
+  ],
+  [
+   "l1",
+   "Liceum – klasa 1",
+   15,
+   10,
+   "Liceum"
+  ],
+  [
+   "l2",
+   "Liceum – klasa 2",
+   16,
+   11,
+   "Liceum"
+  ],
+  [
+   "l3",
+   "Liceum – klasa 3",
+   17,
+   12,
+   "Liceum"
+  ],
+  [
+   "l4",
+   "Liceum – klasa 4",
+   18,
+   13,
+   "Liceum (matura)"
+  ]
+ ],
+ "t": {
+  "p5": {
+   "mat": "liczenie do 10, kształty, porównywanie",
+   "lm": "rymy, głoski, opowiadania",
+   "sci": "zwierzęta, rośliny, pory roku",
+   "civ": "emocje, zasady"
+  },
+  "zer": {
+   "mat": "liczenie, dodawanie i odejmowanie na konkretach, figury, mierzenie",
+   "lm": "gotowość do czytania i pisania, głoski i litery",
+   "sci": "przyroda w otoczeniu, pogoda",
+   "civ": "bezpieczeństwo, współpraca"
+  },
+  "k1": {
+   "mat": "liczby do 20 (100), dodawanie i odejmowanie, pieniądze, zegar, figury (nowa podstawa 2026)",
+   "lm": "czytanie i pisanie, litery, zdania, wiersze i opowiadania",
+   "sci": "edukacja przyrodnicza: rośliny i zwierzęta, pory roku, zdrowie",
+   "sto": "rodzina, symbole narodowe",
+   "geo": "orientacja w przestrzeni, najbliższa okolica",
+   "ing": "pierwsze słowa i zwroty",
+   "inf": "edukacja informatyczna: proste polecenia",
+   "civ": "zasady w grupie"
+  },
+  "k2": {
+   "mat": "liczby do 100, tabliczka mnożenia (początki), mierzenie długości i masy, kalendarz",
+   "lm": "części mowy (rzeczownik, czasownik, przymiotnik), ortografia (ó/u, rz/ż), teksty",
+   "sci": "ekosystemy w okolicy, woda",
+   "sto": "legendy polskie (Lech, Czech i Rus, Wars i Sawa), święta",
+   "geo": "mapa okolicy, Polska",
+   "ing": "rodzina, jedzenie, kolory",
+   "inf": "programowanie wizualne",
+   "civ": "prawa dziecka"
+  },
+  "k3": {
+   "mat": "liczby do 1000, mnożenie i dzielenie w zakresie 100, ułamki (połowa, ćwierć), obwód",
+   "lm": "zdanie, wypowiedź pisemna, lektury",
+   "sci": "krajobrazy Polski, zdrowie, bezpieczeństwo",
+   "sto": "historia Polski w legendach i postaciach (Mieszko I, Kopernik, Maria Skłodowska-Curie)",
+   "geo": "krainy Polski, Wisła, Bałtyk, Tatry",
+   "ing": "proste teksty",
+   "inf": "programowanie",
+   "civ": "społeczność lokalna"
+  },
+  "k4": {
+   "mat": "liczby naturalne, działania pisemne, ułamki zwykłe i dziesiętne, figury, kąty (nowa podstawa 2026)",
+   "lm": "lektury, części mowy, zdanie, opowiadanie, opis",
+   "sci": "przyroda (powrót przedmiotu od 2026): organizm człowieka, środowisko, mapa",
+   "sto": "historia: postacie i wydarzenia z dziejów Polski",
+   "geo": "—",
+   "ing": "A1",
+   "inf": "algorytmy, programowanie wizualne",
+   "civ": "edukacja zdrowotna"
+  },
+  "k5": {
+   "mat": "działania na ułamkach, liczby całkowite, pola figur, prostopadłościan",
+   "lm": "mity greckie, baśnie, legendy, części zdania",
+   "sci": "biologia: komórka, królestwa; geografia: mapa, krajobrazy Polski",
+   "sto": "starożytność: Egipt, Grecja, Rzym; początki średniowiecza",
+   "geo": "krajobrazy Polski, mapa",
+   "ing": "A1-A2",
+   "inf": "programowanie, bezpieczeństwo w sieci",
+   "civ": "—"
+  },
+  "k6": {
+   "mat": "liczby wymierne, wyrażenia algebraiczne, równania, procenty, bryły",
+   "lm": "literatura (np. Mały Książę, Kajko i Kokosz), zdanie złożone",
+   "sci": "biologia: zwierzęta; geografia: Ziemia, kontynenty",
+   "sto": "średniowiecze: Polska Piastów i Jagiellonów, odkrycia geograficzne",
+   "geo": "kontynenty, strefy klimatyczne",
+   "ing": "A2",
+   "inf": "algorytmy, arkusz kalkulacyjny",
+   "civ": "—"
+  },
+  "k7": {
+   "mat": "potęgi i pierwiastki, wyrażenia algebraiczne, równania, twierdzenie Pitagorasa, statystyka",
+   "lm": "Ballady (Mickiewicz), Dziady cz. II, Zemsta (Fredro), składnia",
+   "sci": "biologia (człowiek), fizyka (ruch, siły, energia), chemia (substancje, atomy)",
+   "sto": "XVIII–XIX w.: rozbiory Polski, powstania narodowe, rewolucja przemysłowa",
+   "geo": "Polska: środowisko, ludność, gospodarka",
+   "ing": "A2-B1",
+   "inf": "programowanie (Python)",
+   "civ": "—"
+  },
+  "k8": {
+   "mat": "funkcje (wstęp), układ współrzędnych, bryły, prawdopodobieństwo; egzamin ósmoklasisty",
+   "lm": "Pan Tadeusz, Kamienie na szaniec, Opowieść wigilijna, Mały Książę; egzamin ósmoklasisty",
+   "sci": "biologia (genetyka, ekologia), fizyka (prąd, optyka), chemia (kwasy, zasady, sole)",
+   "sto": "XX wiek: I wojna światowa, II RP, II wojna światowa, PRL, Solidarność, 1989",
+   "geo": "Europa i świat",
+   "ing": "egzamin ósmoklasisty (A2+)",
+   "inf": "projekty programistyczne",
+   "civ": "edukacja obywatelska"
+  },
+  "l1": {
+   "mat": "liczby rzeczywiste, wyrażenia algebraiczne, funkcje liniowe, równania i nierówności",
+   "lm": "starożytność, Biblia, średniowiecze (Bogurodzica), renesans (Kochanowski)",
+   "sci": "biologia, chemia, fizyka (zakres podstawowy)",
+   "sto": "starożytność i średniowiecze",
+   "geo": "geografia fizyczna",
+   "ing": "B1",
+   "inf": "algorytmy, programowanie",
+   "civ": "edukacja obywatelska"
+  },
+  "l2": {
+   "mat": "funkcja kwadratowa, wielomiany, trygonometria, ciągi",
+   "lm": "barok, oświecenie, romantyzm (Mickiewicz, Słowacki)",
+   "sci": "biologia, chemia, fizyka",
+   "sto": "nowożytność: Rzeczpospolita Obojga Narodów, oświecenie, rozbiory",
+   "geo": "geografia społeczno-ekonomiczna",
+   "ing": "B1-B2",
+   "inf": "bazy danych",
+   "civ": "edukacja obywatelska"
+  },
+  "l3": {
+   "mat": "funkcja wykładnicza i logarytmiczna, geometria analityczna, stereometria",
+   "lm": "pozytywizm (Prus, Sienkiewicz, Orzeszkowa), Młoda Polska (Wyspiański, Reymont)",
+   "sci": "przedmioty rozszerzone",
+   "sto": "XIX wiek i I wojna światowa",
+   "geo": "geografia Polski",
+   "ing": "B2",
+   "inf": "przedmiot rozszerzony",
+   "civ": "—"
+  },
+  "l4": {
+   "mat": "rachunek prawdopodobieństwa, statystyka, pochodne (rozszerzenie); matura",
+   "lm": "literatura XX i XXI wieku (Gombrowicz, Herbert, Szymborska, Miłosz, Borowski); matura",
+   "sci": "przedmioty rozszerzone",
+   "sto": "XX wiek: II wojna światowa, PRL, III RP; matura",
+   "geo": "—",
+   "ing": "matura B2",
+   "inf": "—",
+   "civ": "—"
+  }
+ },
+ "v": 1,
+ "updated": "2026-12-01"
+}

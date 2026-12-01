@@ -1,0 +1,279 @@
+{
+ "cc": "RO",
+ "flag": "🇷🇴",
+ "lang": "ro",
+ "cur": "lei (RON)",
+ "name": {
+  "it": "Romania",
+  "ro": "România",
+  "en": "Romania",
+  "es": "Rumanía",
+  "fr": "Roumanie",
+  "de": "Rumänien",
+  "nb": "Romania",
+  "pl": "Rumunia"
+ },
+ "school": "școala românească",
+ "surse": [
+  [
+   "Programe școlare în vigoare – Ministerul Educației și Cercetării",
+   "https://www.edu.ro/"
+  ],
+  [
+   "Programe pentru clasa pregătitoare–a IV-a (OMEN 3418/2013, 5003/2014)",
+   "https://www.edu.ro/"
+  ],
+  [
+   "Programe pentru gimnaziu (OMEN 3393/2017; LLR gimnaziu revizuită 2026)",
+   "https://www.edu.ro/"
+  ],
+  [
+   "Programe noi pentru liceu (OM 6930/2025, 3224/2026, 3716/2026) – de la clasa a IX-a în 2026-2027",
+   "https://www.edu.ro/node/8622"
+  ]
+ ],
+ "note": "Liceul are programe noi începând cu clasa a IX-a din 2026-2027; clasele X–XII urmează încă programele vechi. Pentru liceu: trunchiul comun (profil real/uman).",
+ "subj": {
+  "mat": "Matematică",
+  "lm": "Limba și literatura română",
+  "sci": "Științe (Științe ale naturii / Biologie, Fizică, Chimie)",
+  "sto": "Istorie",
+  "geo": "Geografie",
+  "ing": "Limba engleză",
+  "inf": "Informatică și TIC",
+  "civ": "Educație civică / socială"
+ },
+ "lm": "rom",
+ "grades": [
+  [
+   "gm",
+   "Grupa mare (5 ani)",
+   5,
+   0,
+   "preșcolar"
+  ],
+  [
+   "cp",
+   "Clasa pregătitoare",
+   6,
+   1,
+   "primar"
+  ],
+  [
+   "c1",
+   "Clasa I",
+   7,
+   2,
+   "primar"
+  ],
+  [
+   "c2",
+   "Clasa a II-a",
+   8,
+   3,
+   "primar"
+  ],
+  [
+   "c3",
+   "Clasa a III-a",
+   9,
+   4,
+   "primar"
+  ],
+  [
+   "c4",
+   "Clasa a IV-a",
+   10,
+   5,
+   "primar"
+  ],
+  [
+   "c5",
+   "Clasa a V-a",
+   11,
+   6,
+   "gimnaziu"
+  ],
+  [
+   "c6",
+   "Clasa a VI-a",
+   12,
+   7,
+   "gimnaziu"
+  ],
+  [
+   "c7",
+   "Clasa a VII-a",
+   13,
+   8,
+   "gimnaziu"
+  ],
+  [
+   "c8",
+   "Clasa a VIII-a",
+   14,
+   9,
+   "gimnaziu"
+  ],
+  [
+   "c9",
+   "Clasa a IX-a",
+   15,
+   10,
+   "liceu"
+  ],
+  [
+   "c10",
+   "Clasa a X-a",
+   16,
+   11,
+   "liceu"
+  ],
+  [
+   "c11",
+   "Clasa a XI-a",
+   17,
+   12,
+   "liceu"
+  ],
+  [
+   "c12",
+   "Clasa a XII-a",
+   18,
+   13,
+   "liceu"
+  ]
+ ],
+ "t": {
+  "gm": {
+   "mat": "numere 1-10, mulțimi, forme, mărimi, poziții",
+   "lm": "povești, cuvinte, silabe, sunetul inițial",
+   "sci": "anotimpuri, animale, plante, corpul",
+   "civ": "reguli, emoții, prieteni"
+  },
+  "cp": {
+   "mat": "numere 0-31, adunare și scădere 0-10 (0-31 fără trecere), forme geometrice, măsurări nonstandard, ceas, zilele săptămânii",
+   "lm": "comunicare orală, sunete și litere (toate literele de tipar), silabe, propoziții simple",
+   "sci": "MEM: plante, animale, corpul omenesc, anotimpuri, Pământul",
+   "civ": "Dezvoltare personală: eu și ceilalți, emoții",
+   "ing": "salutul, culori, numere 1-10, jucării",
+   "inf": "secvențe de instrucțiuni simple (în cadrul MEM)"
+  },
+  "c1": {
+   "mat": "numere 0-100, adunare și scădere 0-100 fără trecere, probleme, figuri și corpuri, lungime, capacitate, masă, ceas, bani (leu)",
+   "lm": "citire și scriere (litere de mână), cuvânt, propoziție, semne de punctuație, texte literare scurte",
+   "sci": "MEM: viețuitoare, nevoile plantelor și animalelor, lumina și umbra, magnetism simplu",
+   "civ": "Dezvoltare personală: familie, reguli",
+   "ing": "familie, animale, mâncare, numere 1-20",
+   "inf": "secvențe și algoritmi simpli"
+  },
+  "c2": {
+   "mat": "numere 0-1000, adunare și scădere cu trecere, înmulțirea și împărțirea 0-100 (tabla înmulțirii), probleme, unități de măsură, bani",
+   "lm": "textul literar și nonliterar, ortografie (s-a/sa, i-a/ia, s-au/sau), substantiv, adjectiv, verb (noțiuni), dialog",
+   "sci": "MEM: corpul uman, plante și animale din mediul apropiat, apa în natură, forțe simple",
+   "civ": "comportament civilizat, colegii",
+   "ing": "casa, hainele, vremea, zilele săptămânii",
+   "inf": "algoritmi, bucle simple (jocuri)"
+  },
+  "c3": {
+   "mat": "numere 0-10000, înmulțire și împărțire, fracții (jumătate, sfert), probleme cu mai multe operații, unghiuri, perimetru, măsurări",
+   "lm": "părți de vorbire (substantiv, adjectiv, pronume personal, numeral, verb), subiect și predicat, textul narativ, descrierea",
+   "sci": "Științe ale naturii: ciclul de viață, adaptări, sol, apă, aer, stări de agregare, forțe",
+   "civ": "Educație civică: persoana, relații, drepturi și îndatoriri ale copilului",
+   "ing": "rutina zilnică, școala, can/have got",
+   "inf": "jocuri de programare (blocuri)"
+  },
+  "c4": {
+   "mat": "numere 0-1.000.000, operații, fracții (comparare, adunare), probleme, figuri geometrice, arie (noțiuni), unități de măsură",
+   "lm": "textul literar (basm, poezie, fabulă), textul informativ, părți de vorbire, părți de propoziție, scrierea de texte",
+   "sci": "Științe: corpul uman, circuite simple, ecosisteme, sistemul solar",
+   "sto": "Istorie: trecutul, surse istorice, daci și romani, Burebista, Decebal, Traian, voievozi (Mircea cel Bătrân, Ștefan cel Mare, Mihai Viteazul), Unirea, personalități",
+   "geo": "Geografie: orizontul local, România (relief, ape, clima, vegetație, populație, orașe), Europa, Terra",
+   "civ": "Educație civică: grupuri, comunitate, valori",
+   "ing": "timp liber, present simple, mâncare, cumpărături",
+   "inf": "programare vizuală"
+  },
+  "c5": {
+   "mat": "numere naturale, puteri, divizibilitate, fracții ordinare și zecimale, elemente de geometrie (punct, dreaptă, unghi), unități de măsură",
+   "lm": "comunicare, textul narativ, descriptiv și dialogat, părțile de vorbire (verb, substantiv, articol, pronume), fonetică, vocabular",
+   "sci": "Biologie: lumea vie, plante, animale, ecosisteme",
+   "sto": "Istorie: preistorie, Orientul antic, Grecia și Roma antică, geto-dacii",
+   "geo": "Geografie: Universul, Pământul, relief, climă, ape, vegetație",
+   "ing": "A1-A2: present simple/continuous, past simple",
+   "inf": "Informatică și TIC: hardware, siguranță online, algoritmi, Scratch",
+   "civ": "Educație socială: gândire critică și drepturile copilului"
+  },
+  "c6": {
+   "mat": "mulțimi, divizibilitate, numere raționale pozitive, rapoarte și proporții, procente, numere întregi, triunghiuri, congruență",
+   "lm": "textul literar (basm, legendă, poezie), sintaxa propoziției, părți de propoziție, figuri de stil",
+   "sci": "Biologie: corpul plantelor și animalelor, funcții; Fizică: mărimi, mișcare, forțe, fenomene termice",
+   "sto": "Istorie: Evul Mediu (Imperiul Bizantin, Islamul, Carol cel Mare, cruciadele), statele medievale românești",
+   "geo": "Geografie: Europa (relief, climă, ape, populație, state)",
+   "ing": "A2: comparații, future, past continuous",
+   "inf": "algoritmi, Scratch/ Python de bază",
+   "civ": "Educație socială: educație interculturală"
+  },
+  "c7": {
+   "mat": "numere reale, radicali, ecuații, sisteme, patrulatere, cerc, asemănare, relații metrice (teorema lui Pitagora), statistică",
+   "lm": "textul liric, dramatic, epic (nuvelă, schiță), sintaxa frazei, propoziții subordonate",
+   "sci": "Biologie: anatomia omului (sisteme); Fizică: lucru mecanic, energie, presiune; Chimie: substanțe, atomi, legături, reacții",
+   "sto": "Istorie: Renașterea, Reforma, revoluțiile moderne, epoca modernă în spațiul românesc (Unirea din 1859, Independența 1877)",
+   "geo": "Geografie: continentele extraeuropene (Asia, Africa, America, Australia, Antarctica)",
+   "ing": "A2-B1: present perfect, modals",
+   "inf": "Python/ C++ de bază, structuri alternative și repetitive",
+   "civ": "Educație socială: educație economică"
+  },
+  "c8": {
+   "mat": "calcul algebric, funcții liniare, ecuații de gradul I și II (noțiuni), geometrie în spațiu (corpuri, arii, volume), Evaluarea Națională",
+   "lm": "textul literar (roman, nuvelă, poezie), morfologie și sintaxă recapitulare, figuri de stil, Evaluarea Națională",
+   "sci": "Biologie: genetică, evoluție, sănătate; Fizică: electricitate, optică; Chimie: acizi, baze, săruri",
+   "sto": "Istorie: Marea Unire (1918), România interbelică, al Doilea Război Mondial, comunismul, Revoluția din 1989, România în UE și NATO",
+   "geo": "Geografia României: relief, climă, ape, populație, economie, regiuni",
+   "ing": "B1: conditionals, passive voice",
+   "inf": "algoritmi, tablouri, aplicații",
+   "civ": "Educație socială: educație pentru cetățenie democratică"
+  },
+  "c9": {
+   "mat": "mulțimi și logică, funcții, funcția de gradul I și II, vectori, trigonometrie de bază (programă nouă 2026)",
+   "lm": "literatura română: texte reprezentative (epic, liric, dramatic), teoria literară, comunicare argumentativă (programă nouă 2026)",
+   "sci": "Biologie: celula, diversitatea lumii vii; Fizică: optică/mecanică; Chimie: structura atomului, tabelul periodic",
+   "sto": "Istorie: antichitate și ev mediu – spațiul românesc și european (programă nouă)",
+   "geo": "Geografie: planeta Pământ, mediul înconjurător",
+   "ing": "B1-B2",
+   "inf": "algoritmi, programare (C++/Python), date",
+   "civ": "Cultură civică / educație socială"
+  },
+  "c10": {
+   "mat": "numere reale și complexe, funcții exponențiale și logaritmice, combinatorică, probabilități, geometrie analitică",
+   "lm": "curente literare (pașoptism, junimism), Eminescu, Creangă, Caragiale, Slavici, romanul",
+   "sci": "Biologie: anatomia și fiziologia omului; Fizică: termodinamică, electricitate; Chimie: chimie organică (hidrocarburi)",
+   "sto": "Istorie: epoca modernă, statul român modern",
+   "geo": "Geografie: mediu și societate, geografie umană",
+   "ing": "B2",
+   "inf": "tablouri, subprograme, fișiere",
+   "civ": "educație antreprenorială"
+  },
+  "c11": {
+   "mat": "matrice, determinanți, sisteme liniare, limite de funcții, continuitate, derivate",
+   "lm": "interbelicul: Rebreanu, Camil Petrescu, Blaga, Arghezi, Barbu, Sadoveanu; modernism și tradiționalism",
+   "sci": "Biologie: genetică; Fizică: oscilații și unde; Chimie: chimie organică (compuși cu funcțiuni)",
+   "sto": "Istorie: secolul XX – războaie mondiale, totalitarisme",
+   "geo": "Geografie: probleme fundamentale ale lumii contemporane",
+   "ing": "B2",
+   "inf": "recursivitate, grafuri, baze de date",
+   "civ": "filosofie, logică"
+  },
+  "c12": {
+   "mat": "primitive, integrale, aplicații; algebră (grupuri, inele) – Bacalaureat",
+   "lm": "postbelicul: Marin Preda, Nichita Stănescu, Sorescu; recapitulare pentru Bacalaureat",
+   "sci": "Biologie: ecologie umană; Fizică: fizică modernă (relativitate, cuantică, nucleară); Chimie: biochimie",
+   "sto": "Istorie: România după 1945, comunism, 1989, integrare euro-atlantică – Bacalaureat",
+   "geo": "Geografie: Europa – România – Uniunea Europeană (Bacalaureat)",
+   "ing": "B2-C1",
+   "inf": "programare avansată, aplicații web",
+   "civ": "filosofie"
+  }
+ },
+ "v": 1,
+ "updated": "2026-12-01"
+}

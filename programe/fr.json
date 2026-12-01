@@ -1,0 +1,270 @@
+{
+ "cc": "FR",
+ "flag": "🇫🇷",
+ "lang": "fr",
+ "cur": "euros (€)",
+ "name": {
+  "it": "Francia",
+  "ro": "Franța",
+  "en": "France",
+  "es": "Francia",
+  "fr": "France",
+  "de": "Frankreich",
+  "nb": "Frankrike",
+  "pl": "Francja"
+ },
+ "school": "école française",
+ "surse": [
+  [
+   "Programmes de français et de mathématiques cycles 1 et 2 (arrêté du 22 octobre 2024, JO du 25/10/2024)",
+   "https://www.education.gouv.fr/de-nouveaux-programmes-de-francais-et-de-mathematiques-pour-les-eleves-de-la-maternelle-au-ce2-462321"
+  ],
+  [
+   "Programmes du cycle 3 – français et mathématiques (BO n°16 du 17 avril 2025)",
+   "https://eduscol.education.gouv.fr/4356/enseigner-au-cycle-3"
+  ],
+  [
+   "Calendrier de mise en œuvre des nouveaux programmes (Éduscol)",
+   "https://eduscol.education.gouv.fr/sites/default/files/document/calendriernouveauxprogrammes-129025.pdf"
+  ],
+  [
+   "Programmes du cycle 4 et du lycée (Bulletin officiel)",
+   "https://www.education.gouv.fr/programmes-scolaires-de-la-maternelle-au-lycee"
+  ]
+ ],
+ "note": "Nouveaux programmes appliqués progressivement de 2025 à 2028 (maternelle–CE2 en 2025, cycle 3 en 2025-2026). Lycée : tronc commun et spécialités.",
+ "subj": {
+  "mat": "Mathématiques",
+  "lm": "Français",
+  "sci": "Sciences et technologie / SVT, Physique-Chimie",
+  "sto": "Histoire",
+  "geo": "Géographie",
+  "ing": "Langue vivante (anglais)",
+  "inf": "Informatique / SNT",
+  "civ": "Enseignement moral et civique (EMC)"
+ },
+ "lm": null,
+ "grades": [
+  [
+   "gs",
+   "Grande section (maternelle)",
+   5,
+   0,
+   "Cycle 1"
+  ],
+  [
+   "cp",
+   "CP",
+   6,
+   1,
+   "Cycle 2"
+  ],
+  [
+   "ce1",
+   "CE1",
+   7,
+   2,
+   "Cycle 2"
+  ],
+  [
+   "ce2",
+   "CE2",
+   8,
+   3,
+   "Cycle 2"
+  ],
+  [
+   "cm1",
+   "CM1",
+   9,
+   4,
+   "Cycle 3"
+  ],
+  [
+   "cm2",
+   "CM2",
+   10,
+   5,
+   "Cycle 3"
+  ],
+  [
+   "6e",
+   "Sixième",
+   11,
+   6,
+   "Cycle 3"
+  ],
+  [
+   "5e",
+   "Cinquième",
+   12,
+   7,
+   "Cycle 4"
+  ],
+  [
+   "4e",
+   "Quatrième",
+   13,
+   8,
+   "Cycle 4"
+  ],
+  [
+   "3e",
+   "Troisième",
+   14,
+   9,
+   "Cycle 4 (brevet)"
+  ],
+  [
+   "2de",
+   "Seconde",
+   15,
+   10,
+   "Lycée"
+  ],
+  [
+   "1re",
+   "Première",
+   16,
+   11,
+   "Lycée"
+  ],
+  [
+   "tle",
+   "Terminale",
+   17,
+   12,
+   "Lycée (bac)"
+  ]
+ ],
+ "t": {
+  "gs": {
+   "mat": "nombres jusqu'à 10, décomposer, comparer, formes et solides, grandeurs, motifs organisés",
+   "lm": "langage oral, conscience phonologique, principe alphabétique, écrire son prénom",
+   "sci": "le vivant, la matière, les objets",
+   "civ": "vivre ensemble"
+  },
+  "cp": {
+   "mat": "nombres jusqu'à 100 (puis 1000 en progression), addition et soustraction, résolution de problèmes, calcul mental, formes, longueurs",
+   "lm": "décodage et correspondances graphèmes-phonèmes, lecture fluide, écriture cursive, phrase, majuscule et point",
+   "sci": "le vivant, la matière, les objets (Questionner le monde)",
+   "sto": "repères temporels : jour, semaine, mois, saisons",
+   "geo": "se repérer dans l'espace proche, l'école, le quartier",
+   "ing": "anglais : saluer, se présenter, nombres, couleurs",
+   "inf": "programmer des déplacements",
+   "civ": "EMC : règles, respect"
+  },
+  "ce1": {
+   "mat": "nombres jusqu'à 1000, techniques opératoires, tables de multiplication, monnaie, durées, masses, géométrie",
+   "lm": "lecture et compréhension, orthographe (accords dans le groupe nominal), conjugaison au présent, vocabulaire",
+   "sci": "cycles de vie, alimentation, états de l'eau",
+   "sto": "le temps long : générations, calendrier",
+   "geo": "paysages, cartes et plans",
+   "ing": "anglais : famille, corps, animaux",
+   "inf": "algorithmes simples",
+   "civ": "EMC"
+  },
+  "ce2": {
+   "mat": "nombres jusqu'à 10 000, multiplication posée, division (partage), fractions simples, périmètre, angle droit",
+   "lm": "passé composé, imparfait, futur, accord sujet-verbe, nature et fonction des mots, rédaction",
+   "sci": "le vivant, la matière, les objets techniques, l'énergie",
+   "sto": "repères historiques : Préhistoire, Antiquité, grandes périodes",
+   "geo": "la France, l'Europe, le monde : continents et océans",
+   "ing": "anglais : description, goûts",
+   "inf": "programmer des séquences",
+   "civ": "EMC"
+  },
+  "cm1": {
+   "mat": "grands nombres, fractions et nombres décimaux, multiplication et division, proportionnalité, aires, angles, données",
+   "lm": "lecture de textes littéraires, grammaire (classes et fonctions), conjugaison, orthographe grammaticale, écriture",
+   "sci": "Sciences et technologie : matière, mouvement, énergie, le vivant, la Terre",
+   "sto": "Et avant la France ? Gaulois, Romains, Clovis, Charlemagne ; le temps des rois",
+   "geo": "découvrir les lieux où j'habite, se loger, travailler, se cultiver",
+   "ing": "anglais A1",
+   "inf": "programmation par blocs",
+   "civ": "EMC : la République, ses symboles"
+  },
+  "cm2": {
+   "mat": "nombres décimaux, fractions, quatre opérations, proportionnalité et pourcentages, volumes, symétrie",
+   "lm": "textes littéraires et documentaires, propositions, compléments, conjugaison (passé simple), dictée",
+   "sci": "le vivant, énergie, électricité, la planète Terre",
+   "sto": "le temps de la Révolution et de l'Empire, le temps de la République, l'âge industriel, guerres mondiales",
+   "geo": "se déplacer, communiquer d'un bout à l'autre du monde, mieux habiter",
+   "ing": "anglais A1",
+   "inf": "algorithmes",
+   "civ": "EMC"
+  },
+  "6e": {
+   "mat": "nombres entiers et décimaux, fractions, calcul, proportionnalité, géométrie (droites, angles, triangles), aires et périmètres, automatismes (programme 2025)",
+   "lm": "récits d'aventure, contes, monstres et héros, textes de l'Antiquité (Iliade, Odyssée, Bible, Métamorphoses), grammaire",
+   "sci": "Sciences et technologie : matière, vivant, énergie, Terre",
+   "sto": "la longue histoire de l'humanité, Orient ancien, Grèce, Rome, christianisme",
+   "geo": "habiter une métropole, un espace rural, les littoraux",
+   "ing": "LV1 A1-A2",
+   "inf": "programmation (Scratch)",
+   "civ": "EMC"
+  },
+  "5e": {
+   "mat": "nombres relatifs, fractions, calcul littéral, proportionnalité, triangles, parallélogrammes, symétrie centrale, statistiques",
+   "lm": "le voyage et l'aventure, le Moyen Âge (Chrétien de Troyes), Molière, grammaire",
+   "sci": "SVT, Physique-Chimie, Technologie : respiration, nutrition, mélanges, circuits",
+   "sto": "Moyen Âge : Byzance, Islam, féodalité, Église, royaume de France",
+   "geo": "la question démographique, les ressources, le changement climatique",
+   "ing": "LV1 A2, LV2 débutant",
+   "inf": "algorithmique et programmation",
+   "civ": "EMC"
+  },
+  "4e": {
+   "mat": "puissances, calcul littéral, équations, théorème de Pythagore, Thalès (initiation), probabilités, fonctions",
+   "lm": "le récit au XIXe siècle (Maupassant, Hugo, Zola), théâtre, poésie, lettre",
+   "sci": "SVT (reproduction, géologie), Physique-Chimie (atomes, électricité), Technologie",
+   "sto": "XVIIIe siècle : Lumières, révolutions, XIXe siècle : industrialisation, colonisation",
+   "geo": "l'urbanisation du monde, les mobilités, la mondialisation",
+   "ing": "LV1 A2-B1",
+   "inf": "programmation, réseaux",
+   "civ": "EMC"
+  },
+  "3e": {
+   "mat": "théorème de Thalès, trigonométrie, fonctions linéaires et affines, équations, statistiques et probabilités (brevet)",
+   "lm": "se raconter, dénoncer les travers de la société, poésie engagée, argumentation (brevet)",
+   "sci": "SVT (génétique, évolution), Physique-Chimie (énergie, mouvement), Technologie (brevet)",
+   "sto": "XXe siècle : guerres mondiales, totalitarismes, guerre froide, Ve République",
+   "geo": "dynamiques territoriales de la France, l'Union européenne",
+   "ing": "LV1 B1",
+   "inf": "programmation",
+   "civ": "EMC"
+  },
+  "2de": {
+   "mat": "nombres et calculs, fonctions de référence, vecteurs, statistiques et probabilités, algorithmique (Python)",
+   "lm": "le roman et le récit, poésie du Moyen Âge au XVIIIe, théâtre",
+   "sci": "SVT, Physique-Chimie, SNT (Sciences numériques et technologie)",
+   "sto": "le monde méditerranéen antique et médiéval, Renaissance, Révolution",
+   "geo": "sociétés et environnement, territoires",
+   "ing": "LVA B1",
+   "inf": "SNT : internet, web, réseaux sociaux, données",
+   "civ": "EMC"
+  },
+  "1re": {
+   "mat": "spécialité : second degré, suites, dérivation, exponentielle, trigonométrie, probabilités conditionnelles",
+   "lm": "bac de français : roman, théâtre, poésie, littérature d'idées (œuvres au programme)",
+   "sci": "enseignement scientifique + spécialités",
+   "sto": "l'Europe et le monde 1789-1914",
+   "geo": "métropolisation, mondialisation",
+   "ing": "LVA B1-B2",
+   "inf": "spécialité NSI",
+   "civ": "EMC"
+  },
+  "tle": {
+   "mat": "spécialité : limites, continuité, logarithme, intégrales, géométrie dans l'espace, lois de probabilité",
+   "lm": "philosophie (tronc commun)",
+   "sci": "enseignement scientifique + spécialités",
+   "sto": "le XXe siècle et le monde actuel",
+   "geo": "mers et océans, dynamiques territoriales, France et Union européenne",
+   "ing": "LVA B2",
+   "inf": "NSI",
+   "civ": "EMC"
+  }
+ },
+ "v": 1,
+ "updated": "2026-12-01"
+}

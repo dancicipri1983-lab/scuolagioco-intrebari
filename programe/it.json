@@ -1,0 +1,283 @@
+{
+ "cc": "IT",
+ "flag": "🇮🇹",
+ "lang": "it",
+ "cur": "euro (€)",
+ "name": {
+  "it": "Italia",
+  "ro": "Italia",
+  "en": "Italy",
+  "es": "Italia",
+  "fr": "Italie",
+  "de": "Italien",
+  "nb": "Italia",
+  "pl": "Włochy"
+ },
+ "school": "scuola italiana",
+ "surse": [
+  [
+   "Indicazioni nazionali per il curricolo dell'infanzia e del primo ciclo (DM 9 dicembre 2025, n. 221) – in vigore dal 2026/27 dalle classi prime",
+   "https://www.mim.gov.it/"
+  ],
+  [
+   "Indicazioni nazionali 2012 (DM 254/2012) – ancora valide per le classi intermedie fino al 2028/29 (media) e 2030/31 (primaria)",
+   "https://www.mim.gov.it/"
+  ],
+  [
+   "Indicazioni nazionali per i licei (DI 211/2010) e Linee guida istituti tecnici e professionali",
+   "https://www.mim.gov.it/"
+  ]
+ ],
+ "note": "Dal 2026/27 le nuove Indicazioni valgono per le classi prime di primaria e media; le altre classi seguono ancora le Indicazioni 2012. Superiori: nucleo comune (licei e tecnici).",
+ "subj": {
+  "mat": "Matematica",
+  "lm": "Italiano",
+  "sci": "Scienze",
+  "sto": "Storia",
+  "geo": "Geografia",
+  "ing": "Inglese",
+  "inf": "Informatica / Tecnologia",
+  "civ": "Educazione civica"
+ },
+ "lm": "ita",
+ "grades": [
+  [
+   "inf5",
+   "Scuola dell'infanzia (5 anni)",
+   5,
+   0,
+   "infanzia"
+  ],
+  [
+   "p1",
+   "1ª primaria",
+   6,
+   1,
+   "primaria"
+  ],
+  [
+   "p2",
+   "2ª primaria",
+   7,
+   2,
+   "primaria"
+  ],
+  [
+   "p3",
+   "3ª primaria",
+   8,
+   3,
+   "primaria"
+  ],
+  [
+   "p4",
+   "4ª primaria",
+   9,
+   4,
+   "primaria"
+  ],
+  [
+   "p5",
+   "5ª primaria",
+   10,
+   5,
+   "primaria"
+  ],
+  [
+   "m1",
+   "1ª media",
+   11,
+   6,
+   "secondaria di I grado"
+  ],
+  [
+   "m2",
+   "2ª media",
+   12,
+   7,
+   "secondaria di I grado"
+  ],
+  [
+   "m3",
+   "3ª media",
+   13,
+   8,
+   "secondaria di I grado"
+  ],
+  [
+   "s1",
+   "1ª superiore",
+   14,
+   9,
+   "secondaria di II grado"
+  ],
+  [
+   "s2",
+   "2ª superiore",
+   15,
+   10,
+   "secondaria di II grado"
+  ],
+  [
+   "s3",
+   "3ª superiore",
+   16,
+   11,
+   "secondaria di II grado"
+  ],
+  [
+   "s4",
+   "4ª superiore",
+   17,
+   12,
+   "secondaria di II grado"
+  ],
+  [
+   "s5",
+   "5ª superiore",
+   18,
+   13,
+   "secondaria di II grado"
+  ]
+ ],
+ "t": {
+  "inf5": {
+   "mat": "contare fino a 10, quantità, forme, grande/piccolo, sopra/sotto, sequenze",
+   "lm": "ascolto di storie, suoni delle parole, rime, prime lettere",
+   "sci": "animali, piante, stagioni, il corpo, il tempo atmosferico",
+   "civ": "regole dello stare insieme, emozioni"
+  },
+  "p1": {
+   "mat": "numeri fino a 20 (poi 100), addizione e sottrazione, confronto <>=, figure piane, problemi semplici",
+   "lm": "lettura e scrittura (stampato e corsivo), sillabe, digrammi, frasi semplici, filastrocche e poesie a memoria",
+   "sci": "i cinque sensi, viventi e non viventi, materiali",
+   "sto": "prima/dopo, giorni, settimana, stagioni; semplici racconti della Bibbia e della tradizione (Indicazioni 2025)",
+   "geo": "concetti spaziali, ambienti di casa e scuola, percorsi",
+   "ing": "saluti, colori, numeri 1-10, animali, famiglia",
+   "inf": "coding con frecce, sequenze di istruzioni",
+   "civ": "regole della classe, rispetto, ambiente"
+  },
+  "p2": {
+   "mat": "numeri fino a 100, decine e unità, tabelline, moltiplicazione, misure non convenzionali, simmetria",
+   "lm": "ortografia (doppie, accento, apostrofo, c/q), nomi, articoli, verbi, testi narrativi brevi",
+   "sci": "piante e animali, ciclo vitale, acqua e suoi stati",
+   "sto": "mesi, calendario, linea del tempo, fonti, storia personale; racconti biblici e miti semplici",
+   "geo": "paesaggi (mare, montagna, collina, pianura), elementi naturali e antropici",
+   "ing": "cibo, giocattoli, parti del corpo, giorni della settimana",
+   "inf": "coding, cicli semplici",
+   "civ": "diritti dei bambini, raccolta differenziata"
+  },
+  "p3": {
+   "mat": "numeri fino a 1000, quattro operazioni, divisione, frazioni semplici, misure (metro, litro, chilo), euro, linee e angoli",
+   "lm": "analisi grammaticale di base (nome, articolo, aggettivo, verbo), soggetto e predicato, testo descrittivo, miti e favole",
+   "sci": "materia e stati, aria, acqua, suolo, piante e animali, catene alimentari",
+   "sto": "origine della Terra, fossili, Paleolitico, Neolitico, età dei metalli",
+   "geo": "orientamento, punti cardinali, carte e simboli, paesaggi",
+   "ing": "ora, tempo atmosferico, casa, abbigliamento, can/have got",
+   "inf": "algoritmi, cicli, numeri binari semplici",
+   "civ": "Costituzione per bambini, sicurezza stradale"
+  },
+  "p4": {
+   "mat": "numeri oltre il migliaio, decimali, frazioni, divisioni a due cifre, perimetro, angoli, triangoli e quadrilateri, problemi",
+   "lm": "verbi (modi e tempi), pronomi, preposizioni, complementi semplici, testo regolativo e informativo, poesia",
+   "sci": "cellula, regni dei viventi, piante, animali vertebrati e invertebrati, ecosistemi",
+   "sto": "civiltà dei fiumi (Sumeri, Babilonesi, Egizi), Indo, Cina, Ebrei, Fenici, Cretesi e Micenei",
+   "geo": "Italia fisica: monti, fiumi, laghi, mari, isole, pianure, climi",
+   "ing": "routine quotidiana, present simple, numeri fino a 100, negozi",
+   "inf": "cicli, condizioni, variabili",
+   "civ": "Comune, regole e cittadinanza, educazione finanziaria di base"
+  },
+  "p5": {
+   "mat": "grandi numeri, potenze, numeri relativi, percentuali, frazioni e decimali, aree, poligoni, cerchio, statistica e probabilità",
+   "lm": "analisi grammaticale completa, analisi logica di base, testo argomentativo, riassunto, figure retoriche semplici",
+   "sci": "corpo umano (apparati), energia, luce e suono, sistema solare",
+   "sto": "antica Grecia, popoli italici, Etruschi, Roma (monarchia, repubblica, impero), cristianesimo",
+   "geo": "regioni italiane e capoluoghi, Stato italiano, Unione Europea",
+   "ing": "present continuous, past simple di base, paesi e nazionalità",
+   "inf": "variabili, condizioni, cicli, parti del computer, sicurezza online",
+   "civ": "Costituzione italiana, istituzioni, Unione Europea"
+  },
+  "m1": {
+   "mat": "insiemi, numeri naturali, potenze, divisibilità, MCD e mcm, frazioni, geometria piana (enti, angoli, triangoli)",
+   "lm": "analisi grammaticale, fonologia e ortografia, epica (Iliade, Odissea, Eneide), fiaba e favola, mito; latino facoltativo (Indicazioni 2025)",
+   "sci": "metodo scientifico, materia, calore e temperatura, cellula, viventi, piante",
+   "sto": "caduta dell'Impero romano, barbari, Bizantini, Islam, Carlo Magno, feudalesimo, Comuni",
+   "geo": "orientamento, carte, climi e paesaggi d'Italia e d'Europa, popolazione",
+   "ing": "present simple/continuous, past simple, lessico quotidiano A1",
+   "inf": "hardware e software, programmazione a blocchi, Internet",
+   "civ": "Costituzione, diritti e doveri, cittadinanza digitale"
+  },
+  "m2": {
+   "mat": "numeri razionali, radici, rapporti e proporzioni, percentuali, Pitagora, aree dei poligoni",
+   "lm": "analisi logica, letteratura dalle origini al Settecento (Dante, Petrarca, Boccaccio), testo espositivo e lettera",
+   "sci": "chimica di base, corpo umano (apparati), moto e forze",
+   "sto": "Umanesimo, Rinascimento, scoperte geografiche, Riforma, Seicento, Illuminismo, rivoluzioni americana e francese",
+   "geo": "Europa: Stati e regioni, Unione Europea",
+   "ing": "future, comparativi e superlativi, past continuous, A1-A2",
+   "inf": "Python base, variabili, cicli, condizioni",
+   "civ": "Unione Europea, educazione finanziaria, ambiente"
+  },
+  "m3": {
+   "mat": "numeri relativi, calcolo letterale, equazioni di primo grado, piano cartesiano, funzioni, cerchio, solidi, probabilità e statistica",
+   "lm": "analisi del periodo, letteratura dell'Ottocento e Novecento (Foscolo, Leopardi, Manzoni, Verga, Pascoli, Ungaretti), testo argomentativo",
+   "sci": "elettricità e magnetismo, genetica, evoluzione, Terra e universo, sistema nervoso",
+   "sto": "Risorgimento, Unità d'Italia, Prima guerra mondiale, totalitarismi, Seconda guerra mondiale, Resistenza, Repubblica, Costituzione, guerra fredda",
+   "geo": "continenti extraeuropei, globalizzazione, sviluppo sostenibile",
+   "ing": "present perfect, modali, condizionale, A2 (prova INVALSI)",
+   "inf": "algoritmi, liste, dati, intelligenza artificiale",
+   "civ": "Costituzione, ONU, Agenda 2030, legalità"
+  },
+  "s1": {
+   "mat": "insiemi numerici, calcolo letterale, polinomi, scomposizioni, equazioni di primo grado, geometria euclidea",
+   "lm": "grammatica e analisi del testo, narrativa, epica (Omero, Virgilio), scrittura",
+   "sci": "chimica (materia, atomi), scienze della Terra, biologia di base; fisica: grandezze e misure",
+   "sto": "preistoria, civiltà antiche, Grecia, Roma repubblicana",
+   "geo": "geostoria: popolazione, ambiente, risorse",
+   "ing": "B1: tempi verbali, lessico, comprensione",
+   "inf": "algoritmi, Python, fogli di calcolo",
+   "civ": "Costituzione, cittadinanza digitale"
+  },
+  "s2": {
+   "mat": "disequazioni, sistemi lineari, radicali, retta nel piano cartesiano, probabilità, geometria (similitudine)",
+   "lm": "poesia e teatro, Promessi sposi, testo argomentativo",
+   "sci": "biologia (cellula, genetica di base), chimica (legami, reazioni); fisica: forze, equilibrio, moto",
+   "sto": "Roma imperiale, cristianesimo, alto Medioevo",
+   "geo": "geostoria: globalizzazione, Unione Europea",
+   "ing": "B1: condizionali, passivo, discorso indiretto",
+   "inf": "strutture dati, database di base, reti",
+   "civ": "istituzioni italiane ed europee"
+  },
+  "s3": {
+   "mat": "equazioni di secondo grado, parabola, circonferenza, coniche, funzioni, goniometria di base",
+   "lm": "letteratura: origini, Dante (Inferno), Petrarca, Boccaccio, Umanesimo",
+   "sci": "chimica (nomenclatura, stechiometria), biologia (anatomia); fisica: lavoro, energia, quantità di moto",
+   "sto": "basso Medioevo, Comuni, Rinascimento, scoperte geografiche, Riforma",
+   "geo": "—",
+   "ing": "B1-B2, letteratura inglese delle origini",
+   "inf": "programmazione a oggetti, algoritmi",
+   "civ": "lavoro, economia, sostenibilità"
+  },
+  "s4": {
+   "mat": "esponenziali e logaritmi, goniometria e trigonometria, successioni, statistica, calcolo combinatorio",
+   "lm": "letteratura: Ariosto, Tasso, Galileo, Seicento, Settecento, Goldoni, Parini, Alfieri, Foscolo; Dante (Purgatorio)",
+   "sci": "chimica organica, biologia (genetica, DNA); fisica: termodinamica, onde",
+   "sto": "Seicento, Illuminismo, rivoluzioni, Napoleone, Restaurazione, Risorgimento",
+   "geo": "—",
+   "ing": "B2, letteratura inglese (Shakespeare, romanzo)",
+   "inf": "database, web, sicurezza informatica",
+   "civ": "Costituzione, diritti umani"
+  },
+  "s5": {
+   "mat": "limiti, derivate, studio di funzione, integrali, probabilità (esame di Stato)",
+   "lm": "letteratura: Leopardi, Manzoni, Verga, Pascoli, D'Annunzio, Pirandello, Svevo, Ungaretti, Montale; Dante (Paradiso); tipologie della prima prova",
+   "sci": "biotecnologie, scienze della Terra (tettonica); fisica: elettromagnetismo, relatività, quanti",
+   "sto": "Novecento: guerre mondiali, totalitarismi, Repubblica, guerra fredda, Unione Europea, mondo contemporaneo",
+   "geo": "—",
+   "ing": "B2, letteratura dell'Ottocento e Novecento",
+   "inf": "intelligenza artificiale, reti, sistemi",
+   "civ": "Costituzione, ONU, cittadinanza globale"
+  }
+ },
+ "v": 1,
+ "updated": "2026-12-01"
+}

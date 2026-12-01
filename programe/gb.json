@@ -1,0 +1,289 @@
+{
+ "cc": "GB",
+ "flag": "🇬🇧",
+ "lang": "en",
+ "cur": "pounds (£)",
+ "name": {
+  "it": "Inghilterra (Regno Unito)",
+  "ro": "Anglia (Regatul Unit)",
+  "en": "England (UK)",
+  "es": "Inglaterra (Reino Unido)",
+  "fr": "Angleterre (Royaume-Uni)",
+  "de": "England (Vereinigtes Königreich)",
+  "nb": "England (Storbritannia)",
+  "pl": "Anglia (Wielka Brytania)"
+ },
+ "school": "school in England (National Curriculum)",
+ "surse": [
+  [
+   "National curriculum in England: framework for key stages 1 to 4 (DfE)",
+   "https://www.gov.uk/government/publications/national-curriculum-in-england-framework-for-key-stages-1-to-4"
+  ],
+  [
+   "National curriculum: primary curriculum (KS1–KS2)",
+   "https://www.gov.uk/government/publications/national-curriculum-in-england-primary-curriculum"
+  ],
+  [
+   "National curriculum: secondary curriculum (KS3–KS4)",
+   "https://www.gov.uk/government/publications/national-curriculum-in-england-secondary-curriculum"
+  ],
+  [
+   "Early years foundation stage (EYFS) statutory framework",
+   "https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2"
+  ],
+  [
+   "GCSE and A level subject content (DfE)",
+   "https://www.gov.uk/government/collections/gcse-subject-content"
+  ]
+ ],
+ "note": "Valid for England only (Scotland, Wales and Northern Ireland have their own curricula). Years 12–13: A level content (subjects chosen by the student).",
+ "subj": {
+  "mat": "Maths",
+  "lm": "English",
+  "sci": "Science",
+  "sto": "History",
+  "geo": "Geography",
+  "ing": "Languages (French/Spanish/German)",
+  "inf": "Computing",
+  "civ": "Citizenship / PSHE"
+ },
+ "lm": null,
+ "grades": [
+  [
+   "rec",
+   "Reception",
+   4,
+   0,
+   "EYFS"
+  ],
+  [
+   "y1",
+   "Year 1",
+   5,
+   1,
+   "Key Stage 1"
+  ],
+  [
+   "y2",
+   "Year 2",
+   6,
+   2,
+   "Key Stage 1"
+  ],
+  [
+   "y3",
+   "Year 3",
+   7,
+   3,
+   "Key Stage 2"
+  ],
+  [
+   "y4",
+   "Year 4",
+   8,
+   4,
+   "Key Stage 2"
+  ],
+  [
+   "y5",
+   "Year 5",
+   9,
+   5,
+   "Key Stage 2"
+  ],
+  [
+   "y6",
+   "Year 6",
+   10,
+   6,
+   "Key Stage 2"
+  ],
+  [
+   "y7",
+   "Year 7",
+   11,
+   7,
+   "Key Stage 3"
+  ],
+  [
+   "y8",
+   "Year 8",
+   12,
+   8,
+   "Key Stage 3"
+  ],
+  [
+   "y9",
+   "Year 9",
+   13,
+   9,
+   "Key Stage 3"
+  ],
+  [
+   "y10",
+   "Year 10",
+   14,
+   10,
+   "Key Stage 4 (GCSE)"
+  ],
+  [
+   "y11",
+   "Year 11",
+   15,
+   11,
+   "Key Stage 4 (GCSE)"
+  ],
+  [
+   "y12",
+   "Year 12",
+   16,
+   12,
+   "Sixth form (A level)"
+  ],
+  [
+   "y13",
+   "Year 13",
+   17,
+   13,
+   "Sixth form (A level)"
+  ]
+ ],
+ "t": {
+  "rec": {
+   "mat": "numbers to 10 and beyond, subitising, number bonds to 5 and 10, shapes, patterns",
+   "lm": "phonics, letter sounds, blending, simple words, stories and rhymes",
+   "sci": "Understanding the world: plants, animals, seasons, the natural world",
+   "civ": "PSED: feelings, friendships, rules"
+  },
+  "y1": {
+   "mat": "place value to 100, addition and subtraction within 20, multiplication and division with objects, halves and quarters, shapes, measures, time, money",
+   "lm": "phonics (Phonics screening check), common exception words, capital letters and full stops, sentences joined with 'and'",
+   "sci": "plants, animals including humans, everyday materials, seasonal changes",
+   "sto": "changes within living memory, significant people and events",
+   "geo": "UK countries and capitals, seas, weather, local area, compass directions",
+   "inf": "algorithms, simple programs, using technology safely",
+   "civ": "PSHE: health, relationships, keeping safe"
+  },
+  "y2": {
+   "mat": "place value to 100, adding and subtracting 2-digit numbers, 2, 5 and 10 times tables, fractions (1/3, 1/4, 2/4, 3/4), measures, time to 5 minutes, money",
+   "lm": "spelling rules, suffixes, apostrophes, past and present tense, noun phrases, KS1 reading",
+   "sci": "living things and their habitats, plants, animals including humans, uses of everyday materials",
+   "sto": "events beyond living memory (e.g. Great Fire of London), significant individuals",
+   "geo": "continents and oceans, a small area of a non-European country, hot and cold areas",
+   "inf": "algorithms, debugging, predicting program behaviour",
+   "civ": "PSHE"
+  },
+  "y3": {
+   "mat": "numbers to 1000, column addition and subtraction, 3, 4 and 8 times tables, fractions, length, mass, volume, perimeter, time, angles",
+   "lm": "prefixes and suffixes, paragraphs, conjunctions, prepositions, inverted commas",
+   "sci": "plants, animals including humans (skeletons, nutrition), rocks and fossils, light, forces and magnets",
+   "sto": "Stone Age to Iron Age Britain",
+   "geo": "locating countries of Europe, UK counties and cities, physical and human geography",
+   "ing": "KS2 languages: greetings, numbers, colours, simple sentences",
+   "inf": "programs with sequence, selection and repetition; networks and the internet",
+   "civ": "PSHE"
+  },
+  "y4": {
+   "mat": "numbers beyond 1000, times tables to 12×12 (multiplication tables check), decimals and fractions, area, Roman numerals, symmetry, coordinates, bar charts",
+   "lm": "fronted adverbials, possessive apostrophe, Standard English, paragraphs",
+   "sci": "living things and their habitats, digestive system and teeth, states of matter, sound, electricity",
+   "sto": "Roman Empire and its impact on Britain; Anglo-Saxons and Scots",
+   "geo": "rivers, mountains, the water cycle, settlements, land use",
+   "ing": "KS2 languages: family, food, verbs",
+   "inf": "decomposition, loops, variables, online safety",
+   "civ": "PSHE"
+  },
+  "y5": {
+   "mat": "numbers to 1,000,000, multiplication and division (long), prime numbers, square and cube numbers, fractions, decimals and percentages, angles, area and volume",
+   "lm": "relative clauses, modal verbs, parenthesis, commas, cohesion",
+   "sci": "life cycles, changes as humans develop, properties and changes of materials, Earth and space, forces",
+   "sto": "Viking and Anglo-Saxon struggle for England; Ancient Greece",
+   "geo": "North and South America, climate zones, biomes, latitude and longitude",
+   "ing": "KS2 languages: grammar (gender, verbs), short texts",
+   "inf": "programs with variables and inputs, search engines",
+   "civ": "PSHE"
+  },
+  "y6": {
+   "mat": "numbers to 10 million, order of operations, ratio and proportion, algebra, fractions, area of triangles, circles, statistics (pie charts); KS2 SATs",
+   "lm": "passive voice, subjunctive, semicolons and colons, formal and informal writing; KS2 SATs",
+   "sci": "classification of living things, circulatory system, evolution and inheritance, light, electricity",
+   "sto": "a non-European society (e.g. Maya, Baghdad c. AD 900, Benin), local history",
+   "geo": "world countries and regions, time zones, trade and economic activity",
+   "ing": "KS2 languages: describing people and places",
+   "inf": "selection, repetition, variables, evaluating programs",
+   "civ": "PSHE, democracy and the law"
+  },
+  "y7": {
+   "mat": "place value, negative numbers, fractions, algebraic notation, equations, angles, perimeter and area, probability",
+   "lm": "reading fiction and non-fiction, a Shakespeare play, poetry, grammar and vocabulary",
+   "sci": "cells, particles, forces, energy, reproduction, acids and alkalis",
+   "sto": "Medieval Britain: Norman Conquest, castles, the Church, Black Death",
+   "geo": "maps, weather and climate, rivers, population",
+   "ing": "French/Spanish/German: present tense, family, school, hobbies",
+   "inf": "computational thinking, Python basics, binary, e-safety",
+   "civ": "Citizenship: democracy, rights and responsibilities"
+  },
+  "y8": {
+   "mat": "ratio, percentages, linear equations, sequences, graphs, transformations, statistics",
+   "lm": "19th-century novel, poetry, writing to argue and persuade",
+   "sci": "ecosystems, the periodic table, electricity and magnetism, waves, Earth and atmosphere",
+   "sto": "Tudors and Stuarts, Reformation, Civil War, Glorious Revolution",
+   "geo": "tectonics, coasts, Asia, development",
+   "ing": "languages: past tense, holidays, food",
+   "inf": "algorithms, data representation, networks",
+   "civ": "Citizenship: the UK government, the law"
+  },
+  "y9": {
+   "mat": "powers and roots, standard form, Pythagoras, simultaneous equations, probability, compound measures",
+   "lm": "Shakespeare, modern drama, literary non-fiction",
+   "sci": "genetics, chemical reactions, energy, motion, light",
+   "sto": "Industrial Revolution, British Empire, slavery, First and Second World Wars, Holocaust",
+   "geo": "global issues, climate change, Africa, urbanisation",
+   "ing": "languages: future tense, opinions",
+   "inf": "programming projects, cyber security",
+   "civ": "Citizenship: human rights, the economy and money"
+  },
+  "y10": {
+   "mat": "GCSE: algebra, quadratics, trigonometry, vectors, probability, statistics",
+   "lm": "GCSE English Language and Literature: Shakespeare, 19th-century novel, modern text, poetry anthology",
+   "sci": "GCSE Combined Science: cell biology, atomic structure, energy, electricity, bonding",
+   "sto": "GCSE History options (e.g. Germany 1890–1945, medicine through time)",
+   "geo": "GCSE Geography: natural hazards, ecosystems, urban issues",
+   "ing": "GCSE modern foreign language",
+   "inf": "GCSE Computer Science: algorithms, programming, data, networks",
+   "civ": "PSHE / financial education"
+  },
+  "y11": {
+   "mat": "GCSE: functions, circle theorems, proof, quadratic graphs; exams",
+   "lm": "GCSE English exams: unseen texts, creative and transactional writing",
+   "sci": "GCSE: genetics, ecology, chemical analysis, forces, waves, magnetism",
+   "sto": "GCSE History exams",
+   "geo": "GCSE Geography exams, fieldwork",
+   "ing": "GCSE MFL exams",
+   "inf": "GCSE Computer Science exams",
+   "civ": "PSHE"
+  },
+  "y12": {
+   "mat": "A level Maths: proof, algebra and functions, coordinate geometry, calculus, statistics, mechanics",
+   "lm": "A level English Literature/Language",
+   "sci": "A level Biology, Chemistry, Physics (first year)",
+   "sto": "A level History",
+   "geo": "A level Geography",
+   "ing": "A level languages",
+   "inf": "A level Computer Science",
+   "civ": "—"
+  },
+  "y13": {
+   "mat": "A level Maths: integration, differential equations, numerical methods, hypothesis testing, mechanics",
+   "lm": "A level English",
+   "sci": "A level sciences (second year)",
+   "sto": "A level History",
+   "geo": "A level Geography",
+   "ing": "A level languages",
+   "inf": "A level Computer Science",
+   "civ": "—"
+  }
+ },
+ "v": 1,
+ "updated": "2026-12-01"
+}

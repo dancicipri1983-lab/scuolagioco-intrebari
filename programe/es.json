@@ -1,0 +1,270 @@
+{
+ "cc": "ES",
+ "flag": "🇪🇸",
+ "lang": "es",
+ "cur": "euros (€)",
+ "name": {
+  "it": "Spagna",
+  "ro": "Spania",
+  "en": "Spain",
+  "es": "España",
+  "fr": "Espagne",
+  "de": "Spanien",
+  "nb": "Spania",
+  "pl": "Hiszpania"
+ },
+ "school": "escuela española (LOMLOE)",
+ "surse": [
+  [
+   "Real Decreto 95/2022 – Educación Infantil (BOE)",
+   "https://www.boe.es/eli/es/rd/2022/02/01/95"
+  ],
+  [
+   "Real Decreto 157/2022 – enseñanzas mínimas de Educación Primaria (BOE)",
+   "https://www.boe.es/eli/es/rd/2022/03/01/157"
+  ],
+  [
+   "Real Decreto 217/2022 – enseñanzas mínimas de la ESO (BOE)",
+   "https://www.boe.es/eli/es/rd/2022/03/29/217"
+  ],
+  [
+   "Real Decreto 243/2022 – Bachillerato (BOE)",
+   "https://www.boe.es/eli/es/rd/2022/04/05/243"
+  ]
+ ],
+ "note": "El Estado fija las enseñanzas mínimas; cada comunidad autónoma completa el currículo (y puede tener lengua cooficial). Primaria por ciclos de dos cursos.",
+ "subj": {
+  "mat": "Matemáticas",
+  "lm": "Lengua Castellana y Literatura",
+  "sci": "Conocimiento del Medio / Biología, Física y Química",
+  "sto": "Historia (Ciencias Sociales)",
+  "geo": "Geografía (Ciencias Sociales)",
+  "ing": "Lengua Extranjera (Inglés)",
+  "inf": "Digitalización / Tecnología",
+  "civ": "Educación en Valores Cívicos y Éticos"
+ },
+ "lm": null,
+ "grades": [
+  [
+   "i5",
+   "Infantil (5 años)",
+   5,
+   0,
+   "Educación Infantil"
+  ],
+  [
+   "p1",
+   "1º de Primaria",
+   6,
+   1,
+   "Primaria – 1er ciclo"
+  ],
+  [
+   "p2",
+   "2º de Primaria",
+   7,
+   2,
+   "Primaria – 1er ciclo"
+  ],
+  [
+   "p3",
+   "3º de Primaria",
+   8,
+   3,
+   "Primaria – 2º ciclo"
+  ],
+  [
+   "p4",
+   "4º de Primaria",
+   9,
+   4,
+   "Primaria – 2º ciclo"
+  ],
+  [
+   "p5",
+   "5º de Primaria",
+   10,
+   5,
+   "Primaria – 3er ciclo"
+  ],
+  [
+   "p6",
+   "6º de Primaria",
+   11,
+   6,
+   "Primaria – 3er ciclo"
+  ],
+  [
+   "e1",
+   "1º de ESO",
+   12,
+   7,
+   "ESO"
+  ],
+  [
+   "e2",
+   "2º de ESO",
+   13,
+   8,
+   "ESO"
+  ],
+  [
+   "e3",
+   "3º de ESO",
+   14,
+   9,
+   "ESO"
+  ],
+  [
+   "e4",
+   "4º de ESO",
+   15,
+   10,
+   "ESO"
+  ],
+  [
+   "b1",
+   "1º de Bachillerato",
+   16,
+   11,
+   "Bachillerato"
+  ],
+  [
+   "b2",
+   "2º de Bachillerato",
+   17,
+   12,
+   "Bachillerato"
+  ]
+ ],
+ "t": {
+  "i5": {
+   "mat": "números hasta 10, cantidades, formas, series, orientación espacial",
+   "lm": "conciencia fonológica, primeras letras, cuentos y rimas",
+   "sci": "animales, plantas, estaciones, el cuerpo",
+   "civ": "emociones, normas de convivencia"
+  },
+  "p1": {
+   "mat": "números hasta 99, sumas y restas, decenas y unidades, figuras planas, medidas no convencionales, problemas sencillos",
+   "lm": "lectoescritura, sílabas, mayúsculas, oraciones sencillas, cuentos y poemas",
+   "sci": "el cuerpo y los sentidos, seres vivos, la familia y el colegio, materiales",
+   "sto": "el paso del tiempo, la historia personal y familiar",
+   "geo": "el entorno cercano, la calle, el barrio",
+   "ing": "saludos, colores, números, animales",
+   "inf": "pensamiento computacional: secuencias",
+   "civ": "respeto, convivencia"
+  },
+  "p2": {
+   "mat": "números hasta 999, sumas y restas llevando, iniciación a la multiplicación, reloj, euro, figuras y cuerpos",
+   "lm": "ortografía (c/qu, r/rr, mayúsculas), sustantivo y adjetivo, textos narrativos y descriptivos",
+   "sci": "plantas y animales, alimentación saludable, el agua, el tiempo atmosférico",
+   "sto": "cambios a lo largo del tiempo, fuentes, calendario",
+   "geo": "paisajes, el pueblo y la ciudad, orientación",
+   "ing": "familia, comida, ropa, días de la semana",
+   "inf": "secuencias y patrones, robótica sencilla",
+   "civ": "derechos de la infancia"
+  },
+  "p3": {
+   "mat": "números hasta 9.999, tablas de multiplicar, división sencilla, fracciones, medidas (longitud, masa, capacidad), ángulos",
+   "lm": "clases de palabras (nombre, adjetivo, verbo), sinónimos y antónimos, acentuación básica, textos",
+   "sci": "ecosistemas, el cuerpo humano, materia y energía, máquinas sencillas",
+   "sto": "la Prehistoria en la península ibérica, fuentes históricas",
+   "geo": "la Tierra, el relieve, ríos, el clima, mapas",
+   "ing": "rutinas, el colegio, la casa",
+   "inf": "programación por bloques",
+   "civ": "normas, el municipio"
+  },
+  "p4": {
+   "mat": "números de seis cifras, multiplicación y división, fracciones y decimales, perímetro, polígonos, estadística sencilla",
+   "lm": "tiempos verbales, determinantes, pronombres, acentuación (agudas, llanas, esdrújulas), textos expositivos",
+   "sci": "funciones vitales, aparatos del cuerpo, fuerzas, la luz",
+   "sto": "la Edad Antigua: íberos, celtas, romanos en Hispania",
+   "geo": "el relieve y los ríos de España, comunidades autónomas",
+   "ing": "tiempo libre, presente simple",
+   "inf": "programación, uso seguro de internet",
+   "civ": "la Constitución, ciudadanía"
+  },
+  "p5": {
+   "mat": "números grandes, potencias, divisibilidad, fracciones, decimales y porcentajes, área, probabilidad",
+   "lm": "análisis morfológico, sujeto y predicado, literatura (géneros), textos argumentativos",
+   "sci": "la célula, aparatos y sistemas, energía, electricidad",
+   "sto": "la Edad Media: visigodos, Al-Ándalus, reinos cristianos",
+   "geo": "España y Europa: clima, relieve, población",
+   "ing": "pasado simple, comparativos",
+   "inf": "algoritmos, robótica",
+   "civ": "Unión Europea"
+  },
+  "p6": {
+   "mat": "números enteros, proporcionalidad, porcentajes, área y volumen, estadística y probabilidad, resolución de problemas",
+   "lm": "oración simple, conjugación completa, literatura española, textos",
+   "sci": "reproducción, salud, materia y sus cambios, el universo",
+   "sto": "Edad Moderna y Contemporánea de España: Reyes Católicos, descubrimiento de América, Siglo de Oro, Constitución de 1978",
+   "geo": "organización territorial de España, Unión Europea, el mundo",
+   "ing": "futuro, presente perfecto básico",
+   "inf": "proyectos digitales",
+   "civ": "Educación en Valores Cívicos y Éticos"
+  },
+  "e1": {
+   "mat": "números enteros y racionales, potencias, proporcionalidad, álgebra inicial, geometría plana, estadística",
+   "lm": "la comunicación, tipologías textuales, categorías gramaticales, géneros literarios",
+   "sci": "Biología y Geología: seres vivos, la Tierra, ecosistemas",
+   "sto": "Prehistoria y Edad Antigua (Grecia, Roma, Hispania)",
+   "geo": "el medio físico: relieve, clima, paisajes",
+   "ing": "A1-A2",
+   "inf": "Tecnología y Digitalización",
+   "civ": "Educación en Valores Cívicos y Éticos"
+  },
+  "e2": {
+   "mat": "ecuaciones, sistemas, funciones, Teorema de Pitágoras, semejanza, cuerpos geométricos, probabilidad",
+   "lm": "sintaxis de la oración simple, literatura medieval",
+   "sci": "Física y Química: materia, cambios químicos, movimiento y fuerzas, energía",
+   "sto": "Edad Media: Al-Ándalus, reinos cristianos, Europa feudal",
+   "geo": "población y ciudades",
+   "ing": "A2",
+   "inf": "programación, robótica",
+   "civ": "—"
+  },
+  "e3": {
+   "mat": "polinomios, ecuaciones de segundo grado, sucesiones, funciones lineales y cuadráticas, estadística",
+   "lm": "oración compuesta, literatura del Renacimiento y Barroco (Lazarillo, Cervantes, Lope, Quevedo)",
+   "sci": "Biología: el cuerpo humano y la salud; Física y Química: átomo, reacciones",
+   "sto": "Edad Moderna: Reyes Católicos, Imperio hispánico, Siglo de Oro",
+   "geo": "geografía económica, sectores productivos",
+   "ing": "A2-B1",
+   "inf": "Tecnología: electricidad, programación",
+   "civ": "—"
+  },
+  "e4": {
+   "mat": "números reales, inecuaciones, funciones, trigonometría, geometría analítica, probabilidad",
+   "lm": "textos, literatura de los siglos XVIII al XX (Romanticismo, Realismo, Generación del 27)",
+   "sci": "Biología (genética, evolución), Física y Química (cinemática, dinámica, química orgánica)",
+   "sto": "Edad Contemporánea: revoluciones, guerras mundiales, Guerra Civil española, franquismo, Transición, democracia",
+   "geo": "globalización, desarrollo sostenible",
+   "ing": "B1",
+   "inf": "Digitalización, programación",
+   "civ": "—"
+  },
+  "b1": {
+   "mat": "números reales y complejos, trigonometría, vectores, funciones, límites, derivadas, estadística",
+   "lm": "literatura española hasta el siglo XIX, comentario de texto",
+   "sci": "Física y Química, Biología y Geología (modalidad)",
+   "sto": "Historia del Mundo Contemporáneo",
+   "geo": "—",
+   "ing": "B1-B2",
+   "inf": "Tecnología e Ingeniería",
+   "civ": "Filosofía"
+  },
+  "b2": {
+   "mat": "matrices, determinantes, sistemas, análisis (derivadas, integrales), geometría en el espacio, probabilidad (PAU/EBAU)",
+   "lm": "literatura española del siglo XX y actual, comentario crítico (PAU)",
+   "sci": "Biología, Química, Física (modalidad)",
+   "sto": "Historia de España",
+   "geo": "Geografía de España",
+   "ing": "B2 (PAU)",
+   "inf": "—",
+   "civ": "Historia de la Filosofía"
+  }
+ },
+ "v": 1,
+ "updated": "2026-12-01"
+}

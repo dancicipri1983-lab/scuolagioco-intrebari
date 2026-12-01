@@ -1,0 +1,285 @@
+{
+ "cc": "DE",
+ "flag": "🇩🇪",
+ "lang": "de",
+ "cur": "Euro (€)",
+ "name": {
+  "it": "Germania",
+  "ro": "Germania",
+  "en": "Germany",
+  "es": "Alemania",
+  "fr": "Allemagne",
+  "de": "Deutschland",
+  "nb": "Tyskland",
+  "pl": "Niemcy"
+ },
+ "school": "Schule in Deutschland",
+ "surse": [
+  [
+   "KMK: Bildungsstandards für den Primarbereich Deutsch und Mathematik (2004, i.d.F. 2022)",
+   "https://www.kmk.org/bildungsministerkonferenz/vertiefende-bildungsinhalte/bildungswege-und-schulabschluesse/grundschule-primarbereich.html"
+  ],
+  [
+   "KMK: Bildungsstandards Sekundarstufe I und Allgemeine Hochschulreife",
+   "https://www.kmk.org/themen/qualitaetssicherung-in-schulen/bildungsstandards.html"
+  ],
+  [
+   "Eurydice: Lehren und Lernen im Primarbereich (Deutschland)",
+   "https://eurydice.eacea.ec.europa.eu/de/national-education-systems/germany/lehren-und-lernen-im-primarbereich"
+  ],
+  [
+   "Beispiel Landeslehrplan: LehrplanPLUS Bayern",
+   "https://www.lehrplanplus.bayern.de/"
+  ]
+ ],
+ "note": "Bildung ist Ländersache: jedes Bundesland hat eigene Lehrpläne; gemeinsame Grundlage sind die KMK-Bildungsstandards. Grundschule meist 4 Jahre (Berlin/Brandenburg 6). Klassen 11–13: Gymnasium (G9).",
+ "subj": {
+  "mat": "Mathematik",
+  "lm": "Deutsch",
+  "sci": "Sachunterricht / Biologie, Physik, Chemie",
+  "sto": "Geschichte",
+  "geo": "Erdkunde / Geographie",
+  "ing": "Englisch",
+  "inf": "Informatik / Medienbildung",
+  "civ": "Politik / Sozialkunde"
+ },
+ "lm": null,
+ "grades": [
+  [
+   "vs",
+   "Vorschule / Kita (5 Jahre)",
+   5,
+   0,
+   "Elementarbereich"
+  ],
+  [
+   "k1",
+   "Klasse 1",
+   6,
+   1,
+   "Grundschule"
+  ],
+  [
+   "k2",
+   "Klasse 2",
+   7,
+   2,
+   "Grundschule"
+  ],
+  [
+   "k3",
+   "Klasse 3",
+   8,
+   3,
+   "Grundschule"
+  ],
+  [
+   "k4",
+   "Klasse 4",
+   9,
+   4,
+   "Grundschule"
+  ],
+  [
+   "k5",
+   "Klasse 5",
+   10,
+   5,
+   "Sekundarstufe I"
+  ],
+  [
+   "k6",
+   "Klasse 6",
+   11,
+   6,
+   "Sekundarstufe I"
+  ],
+  [
+   "k7",
+   "Klasse 7",
+   12,
+   7,
+   "Sekundarstufe I"
+  ],
+  [
+   "k8",
+   "Klasse 8",
+   13,
+   8,
+   "Sekundarstufe I"
+  ],
+  [
+   "k9",
+   "Klasse 9",
+   14,
+   9,
+   "Sekundarstufe I"
+  ],
+  [
+   "k10",
+   "Klasse 10",
+   15,
+   10,
+   "Sekundarstufe I"
+  ],
+  [
+   "k11",
+   "Klasse 11 (Einführungsphase)",
+   16,
+   11,
+   "Gymnasiale Oberstufe"
+  ],
+  [
+   "k12",
+   "Klasse 12",
+   17,
+   12,
+   "Gymnasiale Oberstufe"
+  ],
+  [
+   "k13",
+   "Klasse 13 (Abitur)",
+   18,
+   13,
+   "Gymnasiale Oberstufe"
+  ]
+ ],
+ "t": {
+  "vs": {
+   "mat": "Zahlen bis 10, Mengen, Formen, Muster",
+   "lm": "Reime, Silben, Anlaute, Geschichten",
+   "sci": "Tiere, Pflanzen, Jahreszeiten, Körper",
+   "civ": "Regeln, Gefühle"
+  },
+  "k1": {
+   "mat": "Zahlen bis 20, Plus und Minus, Zahlzerlegung, Formen, Geld (Euro, Cent)",
+   "lm": "Buchstaben und Laute, Lesen lernen, Schreiben, Anlauttabelle, einfache Sätze",
+   "sci": "Sachunterricht: Körper und Sinne, Schulweg, Jahreszeiten, Tiere",
+   "sto": "Zeit: Tag, Woche, Monate",
+   "geo": "Schulweg, Klassenzimmer, Orientierung",
+   "inf": "Medienbildung: sicher im Netz",
+   "civ": "Klassenregeln"
+  },
+  "k2": {
+   "mat": "Zahlen bis 100, Einmaleins, Addition und Subtraktion mit Übergang, Längen (m, cm), Uhrzeit, Geld",
+   "lm": "Nomen, Verben, Adjektive, Groß- und Kleinschreibung, Satzarten, Texte schreiben",
+   "sci": "Sachunterricht: Wasser, Pflanzen, Haustiere, Gesundheit",
+   "sto": "früher und heute",
+   "geo": "Wohnort, Pläne",
+   "inf": "einfache Algorithmen",
+   "civ": "Zusammenleben"
+  },
+  "k3": {
+   "mat": "Zahlen bis 1000, schriftliche Addition und Subtraktion, Multiplikation und Division, Gewichte, Zeitspannen, Körper",
+   "lm": "Zeitformen (Präsens, Präteritum, Perfekt), Satzglieder, Rechtschreibstrategien, Erzählen und Berichten",
+   "sci": "Sachunterricht: Wald, Feuer, Luft, Magnetismus, Strom (einfach)",
+   "sto": "Leben früher (Steinzeit, Ritter)",
+   "geo": "Heimatort, Karten, Himmelsrichtungen",
+   "ing": "Englisch: Begrüßung, Zahlen, Farben, Familie",
+   "inf": "Programmieren mit Blöcken",
+   "civ": "Gemeinde"
+  },
+  "k4": {
+   "mat": "Zahlen bis 1 Million, schriftliche Multiplikation und Division, Brüche (Anfänge), Flächen, Maßstab, Daten und Zufall (KMK-Standards)",
+   "lm": "Wortarten, Satzglieder, wörtliche Rede, Kommasetzung, Lesekompetenz (KMK-Standards, VERA)",
+   "sci": "Sachunterricht: Körper und Gesundheit, Elektrizität, Energie, Wasserkreislauf",
+   "sto": "Geschichte des Heimatortes, Römer und Germanen",
+   "geo": "Bundesland, Deutschland: Bundesländer und Hauptstädte",
+   "ing": "Englisch: Alltag, Hobbys, Kleidung",
+   "inf": "Medien, Algorithmen",
+   "civ": "Demokratie in der Schule"
+  },
+  "k5": {
+   "mat": "natürliche Zahlen, Teilbarkeit, Größen, Geometrie (Strecken, Winkel), Brüche",
+   "lm": "Erzählen, Märchen und Sagen, Wortarten, Satzglieder, Rechtschreibung",
+   "sci": "Biologie: Säugetiere, Pflanzen; Naturwissenschaften",
+   "sto": "Ur- und Frühgeschichte, Ägypten",
+   "geo": "Orientierung, Deutschland: Landschaften",
+   "ing": "Englisch A1",
+   "inf": "Informatik: Daten, Algorithmen",
+   "civ": "Politik: Schule, Familie"
+  },
+  "k6": {
+   "mat": "Brüche und Dezimalzahlen, Prozent, Flächen und Volumen, Symmetrie",
+   "lm": "Beschreiben, Fabeln, Gedichte, Satzbau, Kommasetzung",
+   "sci": "Biologie (Wirbeltiere, Ökosysteme), Physik (Licht, Schall, Temperatur)",
+   "sto": "Antike: Griechenland und Rom",
+   "geo": "Europa",
+   "ing": "Englisch A1-A2",
+   "inf": "Programmieren",
+   "civ": "Kinderrechte"
+  },
+  "k7": {
+   "mat": "rationale Zahlen, Terme und Gleichungen, Zuordnungen, Prozentrechnung, Dreiecke",
+   "lm": "Berichten, Jugendbuch, Balladen, Aktiv und Passiv, Konjunktiv (Anfänge)",
+   "sci": "Physik (Mechanik, Elektrik), Chemie (Stoffe), Biologie",
+   "sto": "Mittelalter: Franken, Lehnswesen, Kirche, Städte",
+   "geo": "Klimazonen, Afrika",
+   "ing": "Englisch A2",
+   "inf": "Algorithmen, Daten",
+   "civ": "Demokratie, Grundgesetz"
+  },
+  "k8": {
+   "mat": "lineare Funktionen, Gleichungssysteme, Kreis, Prismen und Zylinder, Wahrscheinlichkeit",
+   "lm": "Argumentieren, Kurzgeschichten, Drama, Grammatik",
+   "sci": "Chemie (Atome, Reaktionen), Physik (Energie), Biologie (Mensch)",
+   "sto": "Frühe Neuzeit: Reformation, Entdeckungen, Absolutismus, Französische Revolution",
+   "geo": "Asien, Amerika",
+   "ing": "Englisch A2-B1",
+   "inf": "Programmieren, Netzwerke",
+   "civ": "Politik: Bundestag, Wahlen"
+  },
+  "k9": {
+   "mat": "quadratische Funktionen und Gleichungen, Satz des Pythagoras, Potenzen und Wurzeln, Trigonometrie (Anfänge)",
+   "lm": "Erörterung, Roman, Lyrik, Sachtexte",
+   "sci": "Biologie (Genetik), Chemie (Säuren, Basen), Physik (Elektrizität)",
+   "sto": "19. Jh.: Industrialisierung, Reichsgründung, Imperialismus, Erster Weltkrieg",
+   "geo": "Globalisierung, Entwicklung",
+   "ing": "Englisch B1",
+   "inf": "Datenbanken",
+   "civ": "Wirtschaft, Rechtsstaat"
+  },
+  "k10": {
+   "mat": "Exponentialfunktionen, Trigonometrie, Körperberechnung, Stochastik (Mittlerer Schulabschluss)",
+   "lm": "Literatur und Sachtexte analysieren, Erörterung (MSA)",
+   "sci": "Biologie (Evolution, Ökologie), Chemie (organisch), Physik (Atom- und Kernphysik)",
+   "sto": "Weimarer Republik, Nationalsozialismus, Holocaust, Zweiter Weltkrieg, Teilung und Wiedervereinigung",
+   "geo": "Klimawandel, Ressourcen",
+   "ing": "Englisch B1",
+   "inf": "Programmierung, KI",
+   "civ": "Europäische Union"
+  },
+  "k11": {
+   "mat": "Funktionen, Ableitungen, Vektoren (Einführungsphase)",
+   "lm": "Epochen der deutschen Literatur (Aufklärung, Sturm und Drang, Klassik: Lessing, Goethe, Schiller)",
+   "sci": "Biologie, Chemie, Physik (Oberstufe)",
+   "sto": "Antike bis Frühe Neuzeit (Vertiefung)",
+   "geo": "Geographie Oberstufe",
+   "ing": "Englisch B2",
+   "inf": "Informatik Oberstufe",
+   "civ": "Politik und Wirtschaft"
+  },
+  "k12": {
+   "mat": "Analysis (Integralrechnung), analytische Geometrie, Stochastik",
+   "lm": "Romantik, Realismus, Moderne (Kafka, Brecht), Sprachreflexion",
+   "sci": "Leistungs- und Grundkurse Naturwissenschaften",
+   "sto": "19. und 20. Jahrhundert",
+   "geo": "Geographie Oberstufe",
+   "ing": "Englisch B2-C1",
+   "inf": "Informatik",
+   "civ": "Politik"
+  },
+  "k13": {
+   "mat": "Abitur: Analysis, Geometrie, Stochastik",
+   "lm": "Abitur Deutsch: Literatur nach 1945, Gegenwartsliteratur, Erörterung",
+   "sci": "Abitur Naturwissenschaften",
+   "sto": "Abitur Geschichte: Deutschland und Europa im 20. Jahrhundert",
+   "geo": "Geographie Abitur",
+   "ing": "Englisch Abitur",
+   "inf": "Informatik Abitur",
+   "civ": "Politik Abitur"
+  }
+ },
+ "v": 1,
+ "updated": "2026-12-01"
+}
