@@ -962,3 +962,81 @@
     }
   } catch (e) {}
 })();
+
+/* Filtru de cuvinte nepotrivite, actualizat automat din cenzura.json (depozitul public).
+   - lista scrisă de noi (toate limbile) + lista automată (_auto, doar limba copilului) pentru chat și porecle
+   - nu atinge întrebările (acolo rămâne doar lista scrisă de noi)
+   - prinde și scrieri ca „c4zz0”, „fuuuck” */
+(() => {
+  const CZ_URL = "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/cenzura.json";
+  const CZ_KEY = "sg_cz_v1";
+  const LEET = { "0": "o", "1": "i", "3": "e", "4": "a", "5": "s", "7": "t", "@": "a", "$": "s", "!": "i" };
+  const norm = (s) => String(s || "").toLowerCase().replace(/ß/g, "ss").replace(/ł/g, "l").replace(/ø/g, "o").replace(/æ/g, "ae")
+    .normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const deleet = (s) => s.replace(/[013457@$!]/g, (c) => LEET[c] || c);
+  const squeeze2 = (s) => s.replace(/(.)\1{2,}/g, "$1$1");
+  const squeeze1 = (s) => s.replace(/(.)\1+/g, "$1");
+  const CZX = { core: { ex: new Set(), st: [] }, auto: {}, ok: [], v: 0 };
+  function load(j) {
+    try {
+      if (!j || typeof j !== "object") return;
+      const core = { ex: new Set(), st: [] }, auto = {};
+      const permis = j._permis || {};
+      for (const l of ["it", "ro", "en", "es", "fr", "de", "nb", "pl"]) {
+        const pm = new Set((permis[l] || []).map(norm));
+        for (const w0 of j[l] || []) { const w = norm(w0); if (!w || pm.has(w)) continue; w.endsWith("*") ? core.st.push(w.slice(0, -1)) : core.ex.add(w); }
+        const a = { ex: new Set(), ph: [] };
+        for (const w0 of (j._auto || {})[l] || []) { const w = norm(w0); if (!w || pm.has(w)) continue; w.includes(" ") ? a.ph.push(w) : a.ex.add(w); }
+        auto[l] = a;
+      }
+      CZX.core = core; CZX.auto = auto; CZX.ok = (j._ok || []).map(norm); CZX.v = j._v || 0;
+    } catch (e) { }
+  }
+  try { const c = JSON.parse(localStorage.getItem(CZ_KEY) || "null"); if (c && c.j) load(c.j); } catch (e) { }
+  function refresh() {
+    let c = null; try { c = JSON.parse(localStorage.getItem(CZ_KEY) || "null"); } catch (e) { }
+    if (c && Date.now() - (c.t || 0) < 12 * 3600e3) return;
+    fetch(CZ_URL + "?t=" + Math.floor(Date.now() / 36e5), { cache: "no-store" }).then((r) => r.ok ? r.json() : null).then((j) => {
+      if (!j || typeof j !== "object" || !Array.isArray(j.ro)) return;
+      load(j); try { localStorage.setItem(CZ_KEY, JSON.stringify({ t: Date.now(), j })); } catch (e) { }
+    }).catch(() => { });
+  }
+  setTimeout(refresh, 4000);
+  const myLang = () => { try { return (S && S.lang) || LC || "it"; } catch (e) { return "it"; } };
+  function badTok(t, a) {
+    for (const v of new Set([t, deleet(t), squeeze2(deleet(t)), squeeze1(deleet(t))])) {
+      if (v.length < 2) continue;
+      if (CZX.core.ex.has(v) || CZX.core.st.some((s) => v.startsWith(s))) return true;
+      if (a && a.ex.has(v)) return true;
+    }
+    return false;
+  }
+  function star(text) {
+    const s = String(text || ""); const a = CZX.auto[myLang()];
+    const parts = s.split(/([\p{L}\p{N}@$!]+)/u);
+    const toks = []; for (let i = 1; i < parts.length; i += 2) toks.push(i);
+    let hit = false;
+    for (const i of toks) { const n = norm(parts[i]); if (badTok(n, a)) { parts[i] = "*".repeat(parts[i].length); hit = true; } }
+    if (a && a.ph.length) {
+      for (let k = 0; k + 1 < toks.length; k++) {
+        const pair = norm(parts[toks[k]]) + " " + norm(parts[toks[k + 1]]);
+        if (a.ph.includes(pair)) { parts[toks[k]] = "*".repeat(parts[toks[k]].length); parts[toks[k + 1]] = "*".repeat(parts[toks[k + 1]].length); hit = true; }
+      }
+    }
+    return hit ? parts.join("") : s;
+  }
+  window.sgCzStar = star;
+  window.sgCzHas = (t) => star(t) !== String(t || "");
+  try {
+    if (typeof _mdClean === "function" && typeof BADW2 !== "undefined") {
+      /* 12.6: „love/amore/iubit” erau filtrate prea strict (ex. „îmi iubesc câinele”) */
+      const B3 = new RegExp(BADW2.source.replace("|amore|iubit\\w*|love|", "|"), "giu");
+      chatClean = function (x) { return star(_mdClean(x).replace(B3, (m) => "*".repeat(m.length))); };
+    } else if (typeof chatClean === "function") { const _c = chatClean; chatClean = function (x) { return star(_c(x)); }; }
+  } catch (e) { }
+  try { if (typeof mdBad === "function") { const _b = mdBad; mdBad = function (s) { return _b(s) || window.sgCzHas(s); }; } } catch (e) { }
+})();
+/* atribuire CC BY 4.0 pentru lista LDNOOBW (Zona părinților) */
+(() => { try { const _p = parents; parents = function (m) { _p(m); try { const cards = document.querySelectorAll(".card"); const last = cards[cards.length - 1];
+  if (last && !document.getElementById("czcred")) last.insertAdjacentHTML("beforeend", '<div id="czcred" class="note" style="margin-top:8px;font-size:12px;opacity:.75">🧹 Filtru: LDNOOBW (Shutterstock, CC BY 4.0) · censor-text/profanity-list (public domain)</div>');
+} catch (e) { } }; } catch (e) { } })();
