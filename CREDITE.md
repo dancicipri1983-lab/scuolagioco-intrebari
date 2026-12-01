@@ -16,3 +16,8 @@ Pronunția a fost generată cu [Piper](https://github.com/OHF-Voice/piper1-gpl) 
 | pl | pl_PL-gosia-medium | CC0 |
 
 Fișierele se regenerează cu `python3 tools/gen_lx_audio.py`.
+
+## Filtru de cuvinte nepotrivite (cenzura.json → `_auto`)
+- List of Dirty, Naughty, Obscene, and Otherwise Bad Words — Shutterstock (LDNOOBW), licență CC BY 4.0: https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words
+- censor-text/profanity-list — domeniu public (Unlicense): https://github.com/censor-text/profanity-list
+- Actualizare automată: `python3 tools/cenzura_sync.py` (sare cuvintele din `_permis` și pe cele folosite deja în pack.json). Lista de sus, scrisă de noi, rămâne singura care blochează publicarea întrebărilor.
