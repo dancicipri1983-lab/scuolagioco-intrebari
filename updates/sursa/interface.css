@@ -430,3 +430,59 @@
   from { opacity: .45; transform: rotate(-45deg) scale(.55); }
   to { opacity: 1; transform: rotate(-45deg) scale(1); }
 }
+
+/* Cuvântul secret: distinguish the answer area from the letter tray. */
+[data-screen="game"] #slots {
+  gap: 5px;
+  padding: 9px 5px;
+  border-radius: 18px;
+  background: #f0e9ff;
+}
+[data-screen="game"] #slots .slot {
+  box-sizing: border-box;
+  width: clamp(28px, 9vw, 43px);
+  height: clamp(40px, 12vw, 52px);
+  border: 2px dashed #8c75ba;
+  color: #342454;
+  font-size: clamp(18px, 5.5vw, 25px);
+}
+[data-screen="game"] #slots .slot.f {
+  border-style: solid;
+  border-color: #7051b2;
+  box-shadow: 0 2px 0 #c4adea;
+}
+[data-screen="game"] #slots.ok .slot {
+  border-color: #247554;
+  background: #d6f7e4;
+}
+[data-screen="game"] #slots.shake .slot {
+  border-color: #a3405a;
+  background: #ffebf0;
+}
+[data-screen="game"] #slots + .tiles {
+  gap: 8px;
+  padding: 8px 4px 12px;
+}
+[data-screen="game"] #slots + .tiles .tile {
+  width: clamp(44px, 13vw, 52px);
+  height: 52px;
+  color: #382410;
+  border: 1px solid #cea054;
+  background: linear-gradient(155deg, #fff2b9, #ffc963);
+  box-shadow: 0 4px 0 #b77a2d;
+}
+[data-screen="game"] #slots + .tiles .tile:disabled {
+  opacity: 1;
+  color: #635874;
+  border-color: #d6cce3;
+  background: #f0eaf7;
+  box-shadow: none;
+}
+[data-screen="game"] #slots + .tiles .tile:focus-visible {
+  outline: 3px solid #47218f;
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-screen="game"] #slots.shake,
+  [data-screen="game"] #slots .slot.f { animation: none; }
+}
