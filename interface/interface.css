@@ -486,3 +486,49 @@
   [data-screen="game"] #slots.shake,
   [data-screen="game"] #slots .slot.f { animation: none; }
 }
+
+/* Adevărat sau fals: a readable statement and two distinct choices. */
+[data-screen="game"] #tfc {
+  border: 2px solid #cbb9ef;
+  border-radius: 24px;
+  background: linear-gradient(155deg, #fff 30%, #f0e8ff);
+  box-shadow: 0 4px 0 #ded0f3;
+  overflow-wrap: anywhere;
+}
+[data-screen="game"] #tfc .qt { color: #30264e; }
+[data-screen="game"] #tfc .tfshown {
+  border-radius: 14px;
+  padding: 8px 10px;
+  background: #fff;
+  color: #46277a;
+  font-size: clamp(19px, 6vw, 30px);
+}
+[data-screen="game"] #tfc.flash-ok { border-color: #24865c; }
+[data-screen="game"] #tfc.flash-ko { border-color: #bb4162; }
+[data-screen="game"] #tfc + .tfb {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+[data-screen="game"] #tfc + .tfb button {
+  min-height: 60px;
+  padding: 12px 5px;
+  font-size: clamp(16px, 5vw, 22px);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+[data-screen="game"] #tfc + .tfb .f { background: #9a3151; box-shadow: 0 5px 0 #692038; }
+[data-screen="game"] #tfc + .tfb .v { background: #1c704f; box-shadow: 0 5px 0 #104932; }
+[data-screen="game"] #tfc + .tfb button:focus-visible {
+  outline: 3px solid #40267c;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-screen="game"] #tfc {
+    animation: none;
+    transition: none;
+  }
+  [data-screen="game"] #tfc:is(.outl, .outr) {
+    opacity: 1;
+    transform: none;
+  }
+}
