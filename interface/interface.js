@@ -1211,3 +1211,20 @@
     return g0.apply(this, arguments);
   };
 } catch (e) { } })();
+
+/* Rapoarte + întrebări pentru Pico: pe serverul propriu (nu pe canalul public ntfy), cu date personale șterse înainte de trimitere */
+(function(){
+ const OLD='https://ntfy.sh/sgr-7f3a91c2e5b84d06',NEW='https://scuolagioco-turn.scuolagioco.workers.dev/r';
+ const scrub=function(s){return String(s)
+  .replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g,'[email]')
+  .replace(/(https?:\/\/|www\.)\S+/gi,'[link]')
+  .replace(/(\+|00)?\d[\d\s.\/-]{6,}\d/g,function(m){return m.replace(/\D/g,'').length>=9?'[nr]':m})
+  .replace(/\b(via|viale|v\.le|piazza|p\.za|corso|vicolo|largo|strada|str\.|stradela|bulevardul|bd\.|calea|aleea|street|st\.|road|rd\.|avenue|ave\.|rue|calle|avenida|ulica|ul\.|straße|strasse)\s+[^\d,;\n]{2,40}\s*\d+[a-z]?\b/gi,'[adresa]')};
+ const deep=function(o){if(typeof o==='string')return scrub(o);if(Array.isArray(o))return o.map(deep);if(o&&typeof o==='object'){const r={};for(const k in o)r[k]=deep(o[k]);return r}return o};
+ const _hp=httpPost;
+ httpPost=function(url,headers,body){
+  if(String(url).indexOf(OLD)===0){let b=body;try{b=JSON.stringify(deep(JSON.parse(body)))}catch(e){b=scrub(body)}
+   return _hp(NEW,Object.assign({},headers||{},{'X-SG-App':'scuolagioco','Content-Type':'application/json'}),b)}
+  return _hp(url,headers,body)};
+ window.__sgScrub=scrub;
+})();
