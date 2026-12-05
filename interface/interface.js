@@ -1372,3 +1372,49 @@
   anchor.insertAdjacentHTML('afterend',`<button class="worldbtn vfbtn" onclick="vfHome()"><span class="wbic">🧪</span><span><div class="nm">${esc(vt('t'))}</div><div class="lv">${esc(vt('sub'))}</div></span><span class="wbarrow">➜</span></button>`)}catch(e){}};
  const _ob=window.onBack;window.onBack=function(){if(screen==='vf'){vfHome();return true}if(screen==='vfh'){home();return true}return _ob?_ob():false};
 }catch(e){}})();
+
+/* Claude 2026-12-05 – Învățare adaptivă P1 (local, offline, fără date trimise nicăieri):
+   - stăpânire estimată pe materie (+ incertitudine) din răspunsurile recente, cu „uitare” treptată;
+   - dificultatea urmează copilul spre ~75% reușită (nu se folosește viteza; fără etichete puse copilului);
+   - repetare spațiată mai lungă pentru greșeli: 1 → 3 → 7 zile;
+   - tipuri de greșeli la matematică (cu 1 mai mult/puțin, cifre inversate, altă operație);
+   - în Zona părinților: „Cum exersează”, pe materii, fără diagnostic. */
+(function(){try{
+ if(typeof answer!=='function'||typeof S==='undefined')return;
+ const DECAY=0.97;
+ const A=()=>{S.ad=S.ad||{};return S.ad};
+ function rec(sid,ok){const a=A();const m=a[sid]||(a[sid]={a:1,b:1,n:0,t:0,e:{}});m.a=1+(m.a-1)*DECAY+(ok?1:0);m.b=1+(m.b-1)*DECAY+(ok?0:1);m.n++;m.t=Date.now();return m}
+ const mean=m=>m.a/(m.a+m.b);
+ const sd=m=>{const s=m.a+m.b;return Math.sqrt(m.a*m.b/(s*s*(s+1)))};
+ function errType(q,given){const a=parseFloat(String(q.a).replace(',','.')),g=parseFloat(String(given).replace(',','.'));if(isNaN(a)||isNaN(g)||!/^-?[\d.,]+$/.test(String(given).trim()))return null;
+  if(Math.abs(a-g)===1)return 'p1';const sa=String(q.a),sg=String(given);if(sa.length>1&&sa.split('').reverse().join('')===sg)return 'rev';
+  const m=String(q.q+' '+(q.vis||'')).match(/(\d+)\s*([+\-−×x:÷])\s*(\d+)/);if(m){const x=+m[1],y=+m[3];const alt=[x+y,x-y,x*y,y?x/y:NaN];if(alt.includes(g))return 'op'}return 'oth'}
+ /* nivelul: spre ~75% reușită, doar când avem destule răspunsuri (incertitudine mică) */
+ function steer(sid,m){try{if(typeof fixLvl==='function'&&fixLvl(sid)!=null)return;if(typeof lk!=='function'||!S.lvl)return;const k=lk(sid);if(S.lvl[k]==null)return;
+  if(m.n<8||sd(m)>0.12)return;const p=mean(m);if(p>0.85)S.lvl[k]=Math.min(2,S.lvl[k]+0.1);else if(p<0.6)S.lvl[k]=Math.max(0,S.lvl[k]-0.1)}catch(e){}}
+ const _ans=answer;
+ answer=function(i){const was=sess&&sess.done;const q=sess&&sess.q;const kind=sess&&sess.kind;_ans.apply(this,arguments);
+  try{if(was||!q||!sess||!sess.done||!q.sid||['duel','story','adv'].includes(kind))return;const given=i>=0?q.opts[i]:'';const ok=given===q.a;
+   const m=rec(q.sid,ok);if(!ok&&q.sid==='mat'){const e=errType(q,given);if(e)m.e[e]=(m.e[e]||0)+1}steer(q.sid,m);save()}catch(e){}};
+ /* repetare spațiată: 1 → 3 → 7 zile (înainte: ieșea după 2 reușite) */
+ if(typeof misRecord==='function'){const _mr=misRecord;misRecord=function(q,ok,kind){
+  if(ok&&kind==='rev'&&q){try{const k=q.rk||misKey(q);const m=(S.mis||[]).find(x=>x.k===k);if(m){m.c=(m.c||0)+1;if(m.c>=3)S.mis=S.mis.filter(x=>x!==m);else m.due=Date.now()+(m.c===1?3:7)*864e5;save();return}}catch(e){}}
+  return _mr.apply(this,arguments)}}
+ /* Zona părinților */
+ const TX={ro:{t:'Cum exersează',few:'încă puține răspunsuri',good:'merge bine',mid:'exersează',more:'mai are nevoie de exercițiu',e:{p1:'greșește cu 1',rev:'inversează cifrele',op:'confundă operația',oth:'alte greșeli'},note:'Estimare din răspunsurile recente, păstrată doar pe acest telefon. Nu e o notă și nu e un diagnostic.'},
+  it:{t:'Come si esercita',few:'ancora poche risposte',good:'va bene',mid:'si sta esercitando',more:'ha bisogno di più esercizio',e:{p1:'sbaglia di 1',rev:'inverte le cifre',op:'confonde l’operazione',oth:'altri errori'},note:'Stima dalle risposte recenti, salvata solo su questo telefono. Non è un voto né una diagnosi.'},
+  en:{t:'How practice is going',few:'few answers yet',good:'going well',mid:'practising',more:'needs more practice',e:{p1:'off by 1',rev:'swaps digits',op:'mixes up the operation',oth:'other mistakes'},note:'Estimate from recent answers, stored only on this phone. Not a grade and not a diagnosis.'},
+  es:{t:'Cómo practica',few:'aún pocas respuestas',good:'va bien',mid:'practicando',more:'necesita más práctica',e:{p1:'se equivoca por 1',rev:'invierte las cifras',op:'confunde la operación',oth:'otros errores'},note:'Estimación de las respuestas recientes, guardada solo en este teléfono. No es una nota ni un diagnóstico.'},
+  fr:{t:'Comment il s’entraîne',few:'encore peu de réponses',good:'ça va bien',mid:'s’entraîne',more:'a besoin de plus d’entraînement',e:{p1:'se trompe de 1',rev:'inverse les chiffres',op:'confond l’opération',oth:'autres erreurs'},note:'Estimation à partir des réponses récentes, gardée seulement sur ce téléphone. Ce n’est ni une note ni un diagnostic.'},
+  de:{t:'Wie geübt wird',few:'noch wenige Antworten',good:'läuft gut',mid:'übt',more:'braucht mehr Übung',e:{p1:'liegt um 1 daneben',rev:'vertauscht Ziffern',op:'verwechselt die Rechenart',oth:'andere Fehler'},note:'Schätzung aus den letzten Antworten, nur auf diesem Telefon gespeichert. Keine Note und keine Diagnose.'},
+  nb:{t:'Hvordan øvingen går',few:'få svar ennå',good:'går bra',mid:'øver',more:'trenger mer øving',e:{p1:'bommer med 1',rev:'bytter om sifre',op:'blander regneartene',oth:'andre feil'},note:'Anslag ut fra nylige svar, lagret bare på denne telefonen. Ikke en karakter og ikke en diagnose.'},
+  pl:{t:'Jak idą ćwiczenia',few:'jeszcze mało odpowiedzi',good:'idzie dobrze',mid:'ćwiczy',more:'potrzebuje więcej ćwiczeń',e:{p1:'myli się o 1',rev:'zamienia cyfry',op:'myli działanie',oth:'inne błędy'},note:'Szacunek z ostatnich odpowiedzi, zapisany tylko w tym telefonie. To nie ocena ani diagnoza.'}};
+ const tx=k=>(TX[LC]||TX.en)[k];
+ window.sgAdapt={mean,sd,errType,rec};
+ const _par=parents;parents=function(m){_par.apply(this,arguments);try{const a=S.ad||{};const ids=(SUBJ||[]).map(s=>s.id).filter(id=>a[id]&&a[id].n>0);if(!ids.length)return;
+  const anchor=[...document.querySelectorAll('.card.mt')].pop();if(!anchor)return;
+  const row=id=>{const m=a[id];const p=mean(m),u=sd(m);const lab=m.n<8||u>0.12?tx('few'):p>=0.8?tx('good'):p>=0.6?tx('mid'):tx('more');const s=(SUBJ.find(x=>x.id===id)||{}).ic||'';let nm=id;try{nm=t('sub_'+id)}catch(e){}
+   const er=id==='mat'&&m.e?Object.keys(m.e).filter(k=>m.e[k]>=2).sort((x,y)=>m.e[y]-m.e[x]).slice(0,2).map(k=>tx('e')[k]).join(', '):'';
+   return `<div style="padding:6px 0;border-bottom:1px solid #eee"><div style="display:flex;justify-content:space-between"><b>${s} ${esc(nm)}</b><span class="note" style="margin:0">${esc(lab)}</span></div><div style="height:8px;background:#eee;border-radius:6px;margin-top:4px;overflow:hidden"><div style="height:100%;width:${Math.round(p*100)}%;background:${p>=0.8?'#06d6a0':p>=0.6?'#ffb703':'#fb8500'};opacity:${m.n<8?0.45:1}"></div></div>${er?`<div class="note" style="margin:2px 0 0">✏️ ${esc(er)}</div>`:''}</div>`};
+  anchor.insertAdjacentHTML('afterend',`<div class="card mt"><h2 style="margin:0 0 6px">📈 ${esc(tx('t'))}</h2>${ids.map(row).join('')}<div class="note">${esc(tx('note'))}</div></div>`)}catch(e){}};
+}catch(e){}})();
