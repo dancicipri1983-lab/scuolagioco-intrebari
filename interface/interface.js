@@ -1052,3 +1052,55 @@
     return (typeof SM !== "undefined" && SM.log) ? "log" : "mat";
   };
 } catch (e) { } })();
+
+
+/* Claude 2026-12-05 – memoria telefonului (localStorage, ~5 milioane de caractere) se umpluse cu pachetul în toate cele 8 limbi:
+   „Verifica non riuscita” la actualizarea interfeței și risc ca progresul să nu se mai salveze.
+   Acum: în memorie rămân doar limba copilului + italiană + engleză; explicațiile „De ce?” vin separat, doar pentru limba copilului (xq/<limbă>.json). */
+(function () { try {
+  if (typeof packClean !== "function") return;
+  var XU = "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/xq/";
+  function keep() { var k = [S.lang || LC, LC, "it", "en"]; return k; }
+  function slim(o) {
+    ["b", "bx", "wq", "xq"].forEach(function (f) {
+      if (o && o[f] && typeof o[f] === "object") for (var l in o[f]) if (keep().indexOf(l) < 0) delete o[f][l];
+    });
+    return o;
+  }
+  function xqStored(l) { try { var d = JSON.parse(localStorage.getItem("sg_xq_" + l) || "null"); return d && d.lang === l && d.xq ? d : null; } catch (e) { return null; } }
+  var XQ = { l: "", m: null };
+  function xqMem() { var l = S.lang || LC; if (XQ.l !== l) { var d = xqStored(l); XQ = { l: l, m: d ? d.xq : null }; } return XQ.m; }
+  if (typeof xLookup === "function" && typeof xKey === "function") {
+    var _xl = xLookup;
+    xLookup = function (q) { try { var m = xqMem(); var v = m && m[xKey(q)]; if (v) return v; } catch (e) { } return _xl(q); };
+  }
+  var _pc = packClean;
+  packClean = function (j) { var o = _pc(j); if (!o) return o; try { slim(o); delete o.xq; } catch (e) { } return o; };
+  function xqFetch(force) {
+    var l = S.lang || LC, have = xqStored(l), at = +localStorage.getItem("sg_xq_at_" + l) || 0;
+    if (!force && have && Date.now() - at < 3 * 864e5) return;
+    try { localStorage.setItem("sg_xq_at_" + l, String(Date.now())); } catch (e) { }
+    httpGet(XU + l + ".json").then(function (x) {
+      var d = JSON.parse(x); if (!d || d.lang !== l || typeof d.xq !== "object") return;
+      var m = {}, n = 0; for (var k in d.xq) { if (n++ > 20000) break; var v = String(d.xq[k] || "").replace(/[<>`]/g, "").slice(0, 600); if (v && k.length < 400) m[k] = v; }
+      var rec = { v: +d.v || 1, lang: l, xq: m };
+      try { localStorage.setItem("sg_xq_" + l, JSON.stringify(rec)); } catch (e) { }
+      XQ = { l: l, m: m };
+    }).catch(function () { });
+  }
+  /* eliberează imediat memoria: pachetul deja salvat se rescrie fără celelalte limbi */
+  try {
+    if (typeof PACK !== "undefined" && PACK && PACK.b && Object.keys(PACK.b).length > keep().length) {
+      slim(PACK);
+      var old = PACK.xq; delete PACK.xq;
+      var s2 = JSON.stringify(PACK); localStorage.setItem("sg_pack", s2);
+      if (old) PACK.xq = old; /* explicațiile vechi rămân în memoria de lucru până vin cele noi */
+    }
+  } catch (e) { }
+  /* la schimbarea limbii: descarcă din nou pachetul (pentru limba nouă) și explicațiile ei */
+  if (typeof applyLang === "function") {
+    var _al = applyLang;
+    applyLang = function () { var r = _al.apply(this, arguments); try { var l = S.lang || LC; if (!PACK || !PACK.b || !PACK.b[l]) { if (typeof packCheck === "function") packCheck(true); } xqFetch(true); } catch (e) { } return r; };
+  }
+  setTimeout(function () { xqFetch(false); }, 6000);
+} catch (e) { } })();
