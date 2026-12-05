@@ -1,16 +1,16 @@
 {
- "vc": 60,
- "vn": "11.0",
+ "vc": 61,
+ "vn": "11.1",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
  "date": "2026-12-05",
  "n": {
-  "ro": "Buton nou „Verifică actualizări”: de acum PicoFamily se actualizează direct din aplicație. Traducere în 8 limbi.",
-  "it": "Nuovo pulsante «Controlla aggiornamenti»: da ora PicoFamily si aggiorna direttamente dall’app. Tradotta in 8 lingue.",
-  "en": "New “Check for updates” button: PicoFamily now updates right from the app. Translated into 8 languages.",
-  "es": "Nuevo botón «Buscar actualizaciones»: ahora PicoFamily se actualiza desde la propia app. Traducida a 8 idiomas.",
-  "fr": "Nouveau bouton « Rechercher des mises à jour » : PicoFamily se met désormais à jour depuis l’appli. Traduite en 8 langues.",
-  "de": "Neue Schaltfläche „Nach Updates suchen“: PicoFamily aktualisiert sich jetzt direkt in der App. In 8 Sprachen übersetzt.",
-  "nb": "Ny knapp «Se etter oppdateringer»: PicoFamily oppdateres nå rett fra appen. Oversatt til 8 språk.",
-  "pl": "Nowy przycisk „Sprawdź aktualizacje”: PicoFamily aktualizuje się teraz prosto z aplikacji. Przetłumaczona na 8 języków."
+  "ro": "Nou: „Schimbă PIN-ul” pe telefonul părintelui (dacă ai uitat PIN-ul); noul PIN ajunge singur pe telefonul copilului.",
+  "it": "Novità: «Cambia il PIN» sul telefono del genitore (se hai dimenticato il PIN); il nuovo PIN arriva da solo sul telefono del bambino.",
+  "en": "New: “Change the PIN” on the parent’s phone (if you forgot it); the new PIN reaches the child’s phone automatically.",
+  "es": "Novedad: «Cambiar el PIN» en el teléfono del padre o la madre (si lo has olvidado); el nuevo PIN llega solo al teléfono del niño.",
+  "fr": "Nouveau : « Changer le PIN » sur le téléphone du parent (si tu l’as oublié) ; le nouveau PIN arrive tout seul sur le téléphone de l’enfant.",
+  "de": "Neu: „PIN ändern“ auf dem Telefon der Eltern (falls vergessen); die neue PIN kommt automatisch auf das Telefon des Kindes.",
+  "nb": "Nytt: «Endre PIN-en» på forelderens telefon (hvis du har glemt den); den nye PIN-en kommer automatisk til barnets telefon.",
+  "pl": "Nowość: „Zmień PIN” na telefonie rodzica (jeśli go zapomniałeś); nowy PIN sam dotrze do telefonu dziecka."
  }
 }
