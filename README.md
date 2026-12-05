@@ -1,6 +1,6 @@
 # ScuolaGioco + Scutul – versiune de test / versione di prova / test version
 
-ScuolaGioco 12.6-test8 · Scutul 10.6 (părinte / genitore / parent)
+ScuolaGioco 12.6-test9 · Scutul 10.7 (8 limbi / 8 lingue / 8 languages) (părinte / genitore / parent)
 
 ## 🇷🇴 Română
 
@@ -30,7 +30,7 @@ ScuolaGioco 12.6-test8 · Scutul 10.6 (părinte / genitore / parent)
 
 **Installazione (15 minuti):**
 1. **Sul tuo telefono** apri: https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/test-apk/Scutul-parinte.apk → Installa. Se compare Play Protect: «Altri dettagli» → «Installa comunque».
-2. Apri Scutul → «Telefono del genitore» (in rumeno: «Telefonul părintelui») → scegli un PIN → ti mostra un **codice di 16 caratteri**.
+2. Apri Scutul → «Telefono del genitore»  → scegli un PIN → ti mostra un **codice di 16 caratteri**.
 3. **Sul telefono del bambino** apri: https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/test-apk/ScuolaGioco-test.apk → Installa. Se Play Protect blocca: Play Store → foto del profilo → Play Protect → ⚙️ → disattiva «Scansiona app» → installa → **riattivalo**.
 4. Apri il gioco → Area genitori → «Protezione Scutul» → collega al telefono del genitore → inserisci il codice del passo 2.
 5. Segui i passi sullo schermo: **Accessibilità** (Scutul legge lo schermo solo nelle app scelte da te), **Amministratore dispositivo** (il bambino non può disinstallarlo), notifiche.
@@ -50,7 +50,7 @@ ScuolaGioco 12.6-test8 · Scutul 10.6 (părinte / genitore / parent)
 
 **Setup (15 minutes):**
 1. **On your phone** open: https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/test-apk/Scutul-parinte.apk → Install. If Play Protect appears: "More details" → "Install anyway".
-2. Open Scutul → "Parent's phone" (in Romanian: "Telefonul părintelui") → choose a PIN → it shows a **16-character code**.
+2. Open Scutul → "Parent's phone"  → choose a PIN → it shows a **16-character code**.
 3. **On the child's phone** open: https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/test-apk/ScuolaGioco-test.apk → Install. If Play Protect blocks it: Play Store → profile picture → Play Protect → ⚙️ → turn off "Scan apps" → install → **turn it back on**.
 4. Open the game → Parents' area → "Scutul protection" → link to the parent's phone → enter the code from step 2.
 5. Follow the on-screen steps: **Accessibility** (Scutul reads the screen only in the apps you choose), **Device administrator** (the child can't uninstall it), notifications.
