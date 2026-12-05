@@ -1461,3 +1461,12 @@
   anchor.insertAdjacentHTML('afterend',`<button class="worldbtn tbbtn" onclick="tbHome()"><span class="wbic">🔢</span><span><div class="nm">${esc(tx('t'))}</div><div class="lv">${esc(tx('sub'))}</div></span><span class="wbarrow">➜</span></button>`)}catch(e){}};
  const _ob=window.onBack;window.onBack=function(){if(screen==='tb'){tbHome();return true}if(screen==='tbh'){home();return true}return _ob?_ob():false};
 }catch(e){}})();
+
+/* Claude 2026-12-05 – nume nou: jocul = PicoFamilyKids, aplicația părintelui = PicoFamily (doar textele afișate; codurile interne rămân). */
+(function(){try{
+ const fix=s=>typeof s==='string'?s.replace(/Scuola ?Gioco(?!\|)/g,'PicoFamilyKids').replace(/\bScutul\b/g,'PicoFamily'):s;
+ if(typeof LP==='object')for(const l in LP){const u=LP[l]&&LP[l].ui;if(u)for(const k in u)u[k]=fix(u[k])}
+ document.title='PicoFamilyKids';
+ const ob=new MutationObserver(()=>{document.querySelectorAll('.verfoot').forEach(e=>{if(/Scuola ?Gioco/.test(e.textContent))e.textContent=fix(e.textContent)})});
+ ob.observe(document.body,{childList:true,subtree:true});
+}catch(e){}})();
