@@ -1228,3 +1228,32 @@
   return _hp(url,headers,body)};
  window.__sgScrub=scrub;
 })();
+
+/* Pauză la citirea explicației: cât timp copilul ține degetul pe explicație, avansul automat și bara stau pe loc;
+   la ridicarea degetului continuă exact de unde au rămas. */
+(function(){
+ const H={ro:'✋ Ține degetul pe explicație ca s-o citești în liniște',it:'✋ Tieni il dito sulla spiegazione per leggerla con calma',en:'✋ Hold your finger on the explanation to read it calmly',es:'✋ Mantén el dedo sobre la explicación para leerla con calma',fr:'✋ Garde le doigt sur l’explication pour la lire tranquillement',de:'✋ Halte den Finger auf die Erklärung, um sie in Ruhe zu lesen',nb:'✋ Hold fingeren på forklaringen for å lese den i ro',pl:'✋ Przytrzymaj palec na wyjaśnieniu, żeby spokojnie je przeczytać'};
+ const P={ro:'⏸ Pauză',it:'⏸ In pausa',en:'⏸ Paused',es:'⏸ En pausa',fr:'⏸ En pause',de:'⏸ Pause',nb:'⏸ Pause',pl:'⏸ Pauza'};
+ const tx=o=>o[LC]||o.en;
+ try{const st=document.createElement('style');st.textContent='.xbox.xpaused{outline:3px dashed #ffb703;outline-offset:2px}.xhint{font-size:13px;opacity:.75;margin:6px 2px 0;text-align:center}.xpz{display:none;font-weight:700;color:#e85d04;text-align:center;margin-top:4px}.xbox.xpaused~.xpz{display:block}';document.head.appendChild(st)}catch(e){}
+ const _ans=answer;
+ answer=function(i){const was=sess&&sess.done;_ans.apply(this,arguments);
+  try{if(was||!sess||!sess.hold||!sess.holdT)return;const fb=document.getElementById('fb');const box=fb&&fb.querySelector('.xbox');const bar=fb&&fb.querySelector('.xgo i');if(!box||!bar)return;
+   const me=sess;const ms=parseFloat(bar.style.animationDuration)||8000;
+   clearTimeout(me.holdT);let rem=ms,t0=Date.now(),paused=false,done=false;
+   const fire=()=>{if(done||sess!==me||!me.hold)return;done=true;cleanup();xGo()};
+   const run=()=>{clearTimeout(me.holdT);t0=Date.now();me.holdT=setTimeout(fire,Math.max(0,rem))};
+   const pause=()=>{if(paused||done||sess!==me||!me.hold)return;paused=true;clearTimeout(me.holdT);rem-=Date.now()-t0;bar.style.animationPlayState='paused';box.classList.add('xpaused')};
+   const resume=()=>{if(!paused||done)return;paused=false;bar.style.animationPlayState='running';box.classList.remove('xpaused');if(sess===me&&me.hold)run()};
+   const vis=()=>{if(document.hidden)pause();else resume()};
+   function cleanup(){document.removeEventListener('visibilitychange',vis);['pointerup','pointercancel'].forEach(e=>window.removeEventListener(e,resume))}
+   box.style.touchAction='pan-y';box.style.userSelect='none';
+   box.addEventListener('pointerdown',e=>{pause();try{box.setPointerCapture(e.pointerId)}catch(x){}});
+   ['pointerup','pointercancel','lostpointercapture','pointerleave'].forEach(e=>box.addEventListener(e,resume));
+   ['pointerup','pointercancel'].forEach(e=>window.addEventListener(e,resume));
+   box.addEventListener('contextmenu',e=>e.preventDefault());
+   document.addEventListener('visibilitychange',vis);
+   box.insertAdjacentHTML('afterend',`<div class="xpz">${tx(P)}</div><div class="xhint">${tx(H)}</div>`);
+   run();
+  }catch(e){}};
+})();
