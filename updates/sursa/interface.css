@@ -486,3 +486,73 @@
   [data-screen="game"] #slots.shake,
   [data-screen="game"] #slots .slot.f { animation: none; }
 }
+
+/* Adevărat sau fals: a readable statement and two distinct choices. */
+[data-screen="game"] #tfc {
+  border: 2px solid #cbb9ef;
+  border-radius: 24px;
+  background: linear-gradient(155deg, #fff 30%, #f0e8ff);
+  box-shadow: 0 4px 0 #ded0f3;
+  overflow-wrap: anywhere;
+}
+[data-screen="game"] #tfc .qt { color: #30264e; }
+[data-screen="game"] #tfc .tfshown {
+  border-radius: 14px;
+  padding: 8px 10px;
+  background: #fff;
+  color: #46277a;
+  font-size: clamp(19px, 6vw, 30px);
+}
+[data-screen="game"] #tfc.flash-ok { border-color: #24865c; }
+[data-screen="game"] #tfc.flash-ko { border-color: #bb4162; }
+[data-screen="game"] #tfc + .tfb {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+[data-screen="game"] #tfc + .tfb button {
+  min-height: 60px;
+  padding: 12px 5px;
+  font-size: clamp(16px, 5vw, 22px);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+[data-screen="game"] #tfc + .tfb .f { background: #9a3151; box-shadow: 0 5px 0 #692038; }
+[data-screen="game"] #tfc + .tfb .v { background: #1c704f; box-shadow: 0 5px 0 #104932; }
+[data-screen="game"] #tfc + .tfb button:focus-visible {
+  outline: 3px solid #40267c;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-screen="game"] #tfc {
+    animation: none;
+    transition: none;
+  }
+  [data-screen="game"] #tfc:is(.outl, .outr) {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Feed game: separate the answer tray from the drop target. */
+[data-screen="game"] .foods:has(+ .monwrap #mon) {
+  padding: 9px;
+  border: 1px solid #e4d0ab;
+  border-radius: 20px;
+  background: #fff1d8;
+}
+[data-screen="game"] .foods:has(+ .monwrap #mon) .food {
+  border: 2px solid #b98753;
+  background: #fffaf0;
+  color: #432d31;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+[data-screen="game"] .foods:has(+ .monwrap #mon) .food.hint {
+  border-color: #23764f;
+  outline: 3px solid #23764f;
+  outline-offset: 2px;
+}
+[data-screen="game"] .monwrap:has(#mon) {
+  border-radius: 24px;
+  background: radial-gradient(ellipse at 50% 95%, #b5e6ce, transparent 68%), #edf8ff;
+}
