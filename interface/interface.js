@@ -1257,3 +1257,47 @@
    run();
   }catch(e){}};
 })();
+
+/* /* Claude 2026-12-05 – revizuire pedagogică grădiniță (matematică): fără calcule abstracte cu „+”.
+   Numărare, comparații (mai multe / mai puține / tot atâtea), adunare doar ca „grupuri puse împreună” cu imagini,
+   numărarea formelor dintr-un amestec, recunoașterea cifrelor. Totul se poate face doar privind imaginile. */
+(function () { try {
+  if (typeof gKidMath !== "function") return;
+  var K = {
+    ro: { less: "Unde sunt mai puține?", same: "Unde sunt tot atâtea?", total: "Câte sunt în total?", only: "Numără doar {x}" },
+    it: { less: "Dove ce ne sono di meno?", same: "Dove ce ne sono altrettanti?", total: "Quanti sono in tutto?", only: "Conta solo {x}" },
+    en: { less: "Where are there fewer?", same: "Where are there just as many?", total: "How many are there altogether?", only: "Count only {x}" },
+    es: { less: "¿Dónde hay menos?", same: "¿Dónde hay los mismos?", total: "¿Cuántos hay en total?", only: "Cuenta solo {x}" },
+    fr: { less: "Où y en a-t-il le moins ?", same: "Où y en a-t-il autant ?", total: "Combien y en a-t-il en tout ?", only: "Compte seulement {x}" },
+    de: { less: "Wo sind es weniger?", same: "Wo sind es gleich viele?", total: "Wie viele sind es zusammen?", only: "Zähle nur {x}" },
+    nb: { less: "Hvor er det færrest?", same: "Hvor er det like mange?", total: "Hvor mange er det til sammen?", only: "Tell bare {x}" },
+    pl: { less: "Gdzie jest mniej?", same: "Gdzie jest tyle samo?", total: "Ile jest razem?", only: "Policz tylko {x}" }
+  };
+  var k = function (n) { return (K[LC] || K.en)[n]; };
+  var grp = function (e, n) { var s = ""; for (var i = 0; i < n; i++) s += e + (i % 5 === 4 && i < n - 1 ? " " : ""); return s; };
+  var old = gKidMath;
+  gKidMath = function (l) {
+    l = l || 0;
+    var tp = pick(["count", "count", "count", "more", "less", "same", "total", "only", "digit"]);
+    try {
+      if (tp === "less") { var e = pick(EMO); var ns = shuffle([1, 2, 3, 4, 5, 6].slice(0, [4, 5, 6][l])).slice(0, 3); var mn = Math.min.apply(null, ns);
+        return Q(k("less"), grp(e, mn), ns.filter(function (x) { return x !== mn; }).map(function (x) { return grp(e, x); }), { say: k("less") }); }
+      if (tp === "same") { var ee = shuffle(EMO.slice()); var a = ee[0], b = ee[1]; var n = R(1, [4, 5, 6][l]);
+        var others = shuffle([1, 2, 3, 4, 5, 6].filter(function (x) { return x !== n; })).slice(0, 3);
+        return Q(k("same"), grp(b, n), others.map(function (x) { return grp(b, x); }), { vis: grp(a, n), visc: "emo", say: k("same") }); }
+      if (tp === "total") { var e2 = pick(EMO); var x = R(1, 3), y = R(1, [2, 3, 4][l]);
+        return Q(k("total"), x + y, nw(x + y, { min: 1 }), { vis: grp(e2, x) + "    " + grp(e2, y), visc: "emo", say: k("total") }); }
+      if (tp === "only") { var sh = shuffle(VSHAPE.slice()); var tg = sh[0][0]; var cnt = R(1, [3, 4, 5][l]); var arr = [];
+        for (var i = 0; i < cnt; i++) arr.push(tg);
+        var extra = R(2, [3, 4, 5][l]); for (var j = 0; j < extra; j++) arr.push(sh[1 + (j % Math.min(3, sh.length - 1))][0]);
+        var q = k("only").replace("{x}", tg);
+        return Q(q, cnt, nw(cnt, { min: 1 }), { vis: shuffle(arr).join(""), visc: "emo", say: q.replace(tg, "") + " " + (typeof vw === "function" ? vw(sh[0], LC) : "") }); }
+      if (tp === "more" || tp === "count" || tp === "digit") {
+        var r = old(l); var guard = 0;
+        while (r && /\+/.test(String(r.vis || "")) && guard++ < 6) r = old(l); /* fără „+” */
+        return r;
+      }
+    } catch (err) { }
+    return old(l);
+  };
+} catch (e) { } })();
