@@ -1922,3 +1922,21 @@
   a.insertAdjacentHTML('afterend',`<div class="card mt"><h2 style="margin:0 0 6px">${esc(tx(0))}</h2><div class="chips"><button class="chip ${!rec?'on':''}" onclick="svSet(false);parents()">${esc(tx(1))}</button><button class="chip ${rec?'on':''}" onclick="svSet(true);parents()">${esc(tx(2))}</button></div>
   ${typeof voiceScr==='function'?`<div class="bar"><button class="big" onclick="voiceScr()">🗣️ ${esc(tx(3))}</button></div>`:''}<div class="note">${esc(tx(4))}</div></div>`)}catch(e){}};
 }catch(e){}})();
+
+/* Claude 2026-12-05 – Când apelurile nu pornesc după o reinstalare fără cod de salvare: buton care pornește apelurile
+   cu o identitate nouă (serverul nu permite preluarea identității vechi, ca nimeni să nu se poată da drept copil).
+   Stelele și progresul rămân; prietenii trebuie adăugați din nou. */
+(function(){try{
+ if(typeof invParents!=='function')return;
+ const TX={ro:['🔄 Pornește apelurile din nou (identitate nouă)','Dacă ai un 💾 cod de salvare sau un cod de recuperare, importă-l mai bine pe acela: revin și prietenii. Altfel: stelele și progresul rămân, dar prietenii trebuie adăugați din nou cu codul de invitație. Continui?'],
+  it:['🔄 Riattiva le chiamate (nuova identità)','Se hai un 💾 codice di salvataggio o un codice di recupero, importa piuttosto quello: tornano anche gli amici. Altrimenti stelle e progressi restano, ma gli amici vanno aggiunti di nuovo con il codice di invito. Continuare?'],
+  en:['🔄 Turn calls on again (new identity)','If you have a 💾 save code or a recovery code, import that instead: friends come back too. Otherwise stars and progress stay, but friends must be added again with the invite code. Continue?'],
+  es:['🔄 Reactivar las llamadas (identidad nueva)','Si tienes un 💾 código de guardado o de recuperación, mejor impórtalo: vuelven también los amigos. Si no, las estrellas y el progreso se quedan, pero hay que volver a añadir a los amigos con el código de invitación. ¿Continuar?'],
+  fr:['🔄 Réactiver les appels (nouvelle identité)','Si tu as un 💾 code de sauvegarde ou de récupération, importe-le plutôt : les amis reviennent aussi. Sinon, les étoiles et la progression restent, mais il faut rajouter les amis avec le code d’invitation. Continuer ?'],
+  de:['🔄 Anrufe wieder einschalten (neue Identität)','Wenn du einen 💾 Speichercode oder Wiederherstellungscode hast, importiere lieber diesen: dann kommen auch die Freunde zurück. Sonst bleiben Sterne und Fortschritt, aber Freunde müssen mit dem Einladungscode neu hinzugefügt werden. Weiter?'],
+  nb:['🔄 Slå på samtaler igjen (ny identitet)','Har du en 💾 lagringskode eller gjenopprettingskode, importer heller den: da kommer vennene også tilbake. Ellers beholdes stjerner og fremgang, men venner må legges til på nytt med invitasjonskoden. Fortsette?'],
+  pl:['🔄 Włącz rozmowy ponownie (nowa tożsamość)','Jeśli masz 💾 kod zapisu albo kod odzyskiwania, lepiej go zaimportuj: wrócą też znajomi. W przeciwnym razie gwiazdki i postępy zostaną, ale znajomych trzeba dodać ponownie kodem zaproszenia. Kontynuować?']};
+ const tx=i=>(TX[S.lang||LC]||TX[LC]||TX.en)[i];
+ window.vcReset=function(){if(!confirm(tx(1)))return;try{const c=(S.vc=S.vc||{});delete c.taken;delete c.tok;S.pid=null;try{myPid()}catch(e){}save();try{toast('✅')}catch(e){}setTimeout(()=>location.reload(),600)}catch(e){}};
+ const _ip=invParents;invParents=function(){let h=_ip.apply(this,arguments);try{const c=S.vc||{};if(c.taken&&!c.tok)h+=`<div class="bar"><button class="big pri" onclick="vcReset()">${esc(tx(0))}</button></div>`}catch(e){}return h};
+}catch(e){}})();
