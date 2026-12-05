@@ -124,15 +124,24 @@ for ui,u in enumerate((j.get('lx') or {}).get('u',[])):
         for l in L:
             v=x.get(l)
             if not isinstance(v,str) or not v.strip() or len(v)>160 or any(c in v for c in '<>`|\n'): err.append(f'lx.{uid}.s[{si}].{l} invalid (max 160, fără < > ` |)')
-# explicații pentru întrebările din aplicație: xq.<limbă> = {"<cheie din tools/explicatii_lipsa.json>": "explicație"}
-for l,m in (j.get('xq') or {}).items():
+# explicații pentru întrebările din aplicație: fișierele xq/<limbă>.json = {"v":N,"lang":"ro","xq":{"<cheie din tools/explicatii_lipsa.json>": "explicație"}}
+# (NU în pack.json: pachetul se păstrează în memoria telefonului, care e limitată; din 2026-12-05 explicațiile sunt separate pe limbi)
+if 'xq' in j: err.append('xq nu mai stă în pack.json: pune explicațiile în xq/<limbă>.json (vezi xq/README.md)')
+_xq={}
+for _l in L:
+    _f=os.path.join(os.path.dirname(os.path.abspath(__file__)),'xq',_l+'.json')
+    if os.path.exists(_f):
+        _d=json.load(open(_f,encoding='utf-8'))
+        if _d.get('lang')!=_l or not isinstance(_d.get('v'),int) or not isinstance(_d.get('xq'),dict): err.append(f'xq/{_l}.json: format greșit (v, lang, xq)')
+        else: _xq[_l]=_d['xq']
+for l,m in _xq.items():
     if l not in L or not isinstance(m,dict): err.append(f'xq: limbă necunoscută sau format greșit ({l})');continue
     for k,v in m.items():
         if not isinstance(v,str) or not v.strip() or len(v)>600 or any(c in v for c in '<>`'): err.append(f'xq.{l}[{k[:40]}]: explicație invalidă (text, max 600, fără < > `)')
 # cuvinte obscene / jignitoare (lista în cenzura.json) — orice potrivire blochează publicarea
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import cenzura
-for p_,l_,w_ in cenzura.scan(j): err.append(f'{p_}: cuvânt interzis pentru copii („{w_}”, {l_}) — reformulează textul')
+for p_,l_,w_ in list(cenzura.scan(j))+list(cenzura.scan({'xq':_xq})): err.append(f'{p_}: cuvânt interzis pentru copii („{w_}”, {l_}) — reformulează textul')
 if len(err)>_n0: print('\n'.join(err[_n0:_n0+50]))
 else: print('OK cuvinte: niciun cuvânt obscen')
 if not (err or e2):
