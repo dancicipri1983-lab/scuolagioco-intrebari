@@ -1418,3 +1418,46 @@
    return `<div style="padding:6px 0;border-bottom:1px solid #eee"><div style="display:flex;justify-content:space-between"><b>${s} ${esc(nm)}</b><span class="note" style="margin:0">${esc(lab)}</span></div><div style="height:8px;background:#eee;border-radius:6px;margin-top:4px;overflow:hidden"><div style="height:100%;width:${Math.round(p*100)}%;background:${p>=0.8?'#06d6a0':p>=0.6?'#ffb703':'#fb8500'};opacity:${m.n<8?0.45:1}"></div></div>${er?`<div class="note" style="margin:2px 0 0">✏️ ${esc(er)}</div>`:''}</div>`};
   anchor.insertAdjacentHTML('afterend',`<div class="card mt"><h2 style="margin:0 0 6px">📈 ${esc(tx('t'))}</h2>${ids.map(row).join('')}<div class="note">${esc(tx('note'))}</div></div>`)}catch(e){}};
 }catch(e){}})();
+
+/* Claude 2026-12-05 – „Tabelline”: tabla adunării, scăderii, înmulțirii și împărțirii până la 10.
+   Alegi operația și numărul: „Învață” arată tabla, „Exersează” pune 10 întrebări (ordine amestecată), la final scor și greșelile. */
+(function(){try{
+ if(typeof show!=='function'||typeof backBar!=='function')return;
+ const TX={
+  ro:{t:'Tabele de calcul',sub:'+ − × : până la 10',op:'Alege operația',num:'Alege tabla',all:'Toate',learn:'📖 Învață',prac:'✏️ Exersează',of:'din',res:'Rezultat',again:'🔁 Încă o dată',err:'🔁 Exersează greșelile',ok:'Corect',home:'Tabele',tbl:'Tabla lui'},
+  it:{t:'Tabelline',sub:'+ − × : fino a 10',op:'Scegli l’operazione',num:'Scegli la tabellina',all:'Tutte',learn:'📖 Impara',prac:'✏️ Esercitati',of:'su',res:'Risultato',again:'🔁 Ancora',err:'🔁 Ripassa gli errori',ok:'Giusto',home:'Tabelline',tbl:'Tabellina del'},
+  en:{t:'Times tables',sub:'+ − × ÷ up to 10',op:'Choose the operation',num:'Choose the table',all:'All',learn:'📖 Learn',prac:'✏️ Practise',of:'of',res:'Result',again:'🔁 Again',err:'🔁 Practise mistakes',ok:'Correct',home:'Tables',tbl:'Table of'},
+  es:{t:'Tablas',sub:'+ − × : hasta 10',op:'Elige la operación',num:'Elige la tabla',all:'Todas',learn:'📖 Aprende',prac:'✏️ Practica',of:'de',res:'Resultado',again:'🔁 Otra vez',err:'🔁 Repasa los errores',ok:'Correcto',home:'Tablas',tbl:'Tabla del'},
+  fr:{t:'Tables',sub:'+ − × : jusqu’à 10',op:'Choisis l’opération',num:'Choisis la table',all:'Toutes',learn:'📖 Apprends',prac:'✏️ Entraîne-toi',of:'sur',res:'Résultat',again:'🔁 Encore',err:'🔁 Revois les erreurs',ok:'Juste',home:'Tables',tbl:'Table de'},
+  de:{t:'Einmaleins & Co.',sub:'+ − × : bis 10',op:'Wähle die Rechenart',num:'Wähle die Reihe',all:'Alle',learn:'📖 Lernen',prac:'✏️ Üben',of:'von',res:'Ergebnis',again:'🔁 Noch einmal',err:'🔁 Fehler üben',ok:'Richtig',home:'Reihen',tbl:'Reihe der'},
+  nb:{t:'Regnetabeller',sub:'+ − × : opp til 10',op:'Velg regneart',num:'Velg tabell',all:'Alle',learn:'📖 Lær',prac:'✏️ Øv',of:'av',res:'Resultat',again:'🔁 En gang til',err:'🔁 Øv på feilene',ok:'Riktig',home:'Tabeller',tbl:'Tabellen til'},
+  pl:{t:'Tabliczki',sub:'+ − × : do 10',op:'Wybierz działanie',num:'Wybierz tabliczkę',all:'Wszystkie',learn:'📖 Ucz się',prac:'✏️ Ćwicz',of:'z',res:'Wynik',again:'🔁 Jeszcze raz',err:'🔁 Ćwicz błędy',ok:'Dobrze',home:'Tabliczki',tbl:'Tabliczka'}};
+ const tx=k=>(TX[LC]||TX.en)[k];
+ const OPS=[['+','➕'],['−','➖'],['×','✖️'],[':','➗']];
+ let TB={op:'×',n:2,qs:[],i:0,sc:0,bad:[]};
+ /* fapt: pentru tabla lui n, al k-lea rând (k=1..10) */
+ function fact(op,n,k){if(op==='+')return{a:n,b:k,r:n+k};if(op==='−')return{a:n+k,b:n,r:k};if(op==='×')return{a:n,b:k,r:n*k};return{a:n*k,b:n,r:k}}
+ const txt=(op,f)=>`${f.a} ${op} ${f.b}`;
+ function opts(r){const s=new Set([r]);const c=[r-1,r+1,r-2,r+2,r+10,r-10,r*2,Math.round(r/2)].filter(x=>x>=0&&x!==r);for(const x of shuffle(c)){if(s.size>=4)break;s.add(x)}while(s.size<4)s.add(R(0,r+12));return shuffle([...s])}
+ window.tbHome=function(){let h=backBar('🔢 '+tx('t'),'home()')+`<div class="card"><div class="lbl" style="margin-top:0">${esc(tx('op'))}</div><div class="grid2" style="grid-template-columns:repeat(4,1fr)">`+
+  OPS.map(([o,e])=>`<button class="big ${TB.op===o?'pri':''}" style="font-size:26px" onclick="tbOp('${o}')">${e}</button>`).join('')+`</div><div class="lbl">${esc(tx('num'))}</div><div class="grid2" style="grid-template-columns:repeat(5,1fr)">`+
+  [1,2,3,4,5,6,7,8,9,10].map(n=>`<button class="big ${TB.n===n?'pri':''}" style="font-size:22px" onclick="tbNum(${n})">${n}</button>`).join('')+`</div><button class="big ${TB.n===0?'pri':''}" style="width:100%;margin-top:6px" onclick="tbNum(0)">🎲 ${esc(tx('all'))}</button></div>`;
+  if(TB.n){h+=`<div class="card"><h2 style="margin:0 0 6px">${esc(tx('tbl'))} ${TB.n} (${TB.op})</h2><div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;font-size:20px;font-weight:700">`+
+   [1,2,3,4,5,6,7,8,9,10].map(k=>{const f=fact(TB.op,TB.n,k);return `<div>${txt(TB.op,f)} = <span style="color:var(--ok,#2a9d8f)">${f.r}</span></div>`}).join('')+'</div></div>'}
+  h+=`<div class="bar"><button class="big pri" onclick="tbStart()">${esc(tx('prac'))}</button></div>`;show(h,'tbh')};
+ window.tbOp=o=>{TB.op=o;tbHome()};window.tbNum=n=>{TB.n=n;tbHome()};
+ window.tbStart=function(list){TB.qs=list||shuffle([1,2,3,4,5,6,7,8,9,10]).map(k=>{const n=TB.n||R(1,10);const op=TB.op;const f=fact(op,n,TB.n?k:R(1,10));return{q:txt(op,f),a:f.r,o:opts(f.r)}});TB.i=0;TB.sc=0;TB.bad=[];tbQ()};
+ function tbQ(){const q=TB.qs[TB.i];if(!q){tbEnd();return}show(backBar('🔢 '+tx('t'),'tbHome()')+`<div class="note" style="text-align:center">${TB.i+1} / ${TB.qs.length}</div><div class="card" style="text-align:center"><div style="font-size:44px;font-weight:800;margin:14px 0">${esc(q.q)} = ?</div><div class="grid2">`+q.o.map(x=>`<button class="big" style="font-size:28px" onclick="tbAns(${x})">${x}</button>`).join('')+'</div></div>','tb');}
+ window.tbAns=function(x){const q=TB.qs[TB.i];const ok=x===q.a;if(ok){TB.sc++;try{tone([[660,.08],[880,.12]])}catch(e){}}else{TB.bad.push(q);try{tone([[300,.15]],'sawtooth')}catch(e){}}
+  const c=document.querySelector('.card');if(c)c.insertAdjacentHTML('beforeend',`<div style="font-size:26px;margin-top:10px;font-weight:700">${ok?'✅':'❌'} ${esc(q.q)} = ${q.a}</div>`);document.querySelectorAll('.card .big').forEach(b=>b.disabled=true);
+  try{misRecord({q:q.q+' = ?',a:String(q.a),opts:q.o.map(String),sid:'mat'},ok,'quiz')}catch(e){}
+  TB.i++;setTimeout(tbQ,ok?600:1400)};
+ function tbEnd(){const n=TB.qs.length;try{addStars(TB.sc)}catch(e){S.stars=(S.stars||0)+TB.sc;save()}if(TB.sc===n)try{confetti(24)}catch(e){}
+  let h=backBar('🔢 '+tx('t'),'tbHome()')+`<div class="card" style="text-align:center"><div class="lbl" style="margin-top:0">${esc(tx('res'))}</div><div style="font-size:44px;font-weight:800">${TB.sc} ${esc(tx('of'))} ${n}</div><div style="font-size:30px">${TB.sc===n?'🏆':TB.sc>=7?'🌟':'💪'}</div><div class="note">⭐ +${TB.sc}</div></div>`;
+  if(TB.bad.length)h+=`<div class="card">`+TB.bad.map(q=>`<div style="font-size:20px;padding:4px 0">❌ ${esc(q.q)} = <b>${q.a}</b></div>`).join('')+'</div>';
+  h+=`<div class="bar">${TB.bad.length?`<button class="big pri" onclick="tbRetry()">${esc(tx('err'))}</button>`:''}<button class="big ${TB.bad.length?'':'pri'}" onclick="tbStart()">${esc(tx('again'))}</button></div>`;show(h,'tb')}
+ window.tbRetry=()=>tbStart(shuffle(TB.bad.map(q=>Object.assign({},q,{o:opts(q.a)}))));
+ const _home=home;home=function(){_home.apply(this,arguments);try{if((S.cls|0)<1)return;const anchor=document.querySelector('.vfbtn')||document.querySelector('.revbtn')||document.querySelector('.worldbtn');if(!anchor||document.querySelector('.tbbtn'))return;
+  anchor.insertAdjacentHTML('afterend',`<button class="worldbtn tbbtn" onclick="tbHome()"><span class="wbic">🔢</span><span><div class="nm">${esc(tx('t'))}</div><div class="lv">${esc(tx('sub'))}</div></span><span class="wbarrow">➜</span></button>`)}catch(e){}};
+ const _ob=window.onBack;window.onBack=function(){if(screen==='tb'){tbHome();return true}if(screen==='tbh'){home();return true}return _ob?_ob():false};
+}catch(e){}})();
