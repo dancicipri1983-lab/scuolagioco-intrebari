@@ -24,7 +24,9 @@ for l in L:
         for i,ln in enumerate(lines):
             p=ln.split('|')
             if len(p)!=6: err.append(f'{l}.{k}[{i}] nu are 6 câmpuri: {ln}');continue
-            if not p[0].isdigit() or not 1<=int(p[0])<=13: err.append(f'{l}.{k}[{i}] clasă greșită')
+            if not p[0].isdigit() or not 0<=int(p[0])<=13: err.append(f'{l}.{k}[{i}] clasă greșită')
+            elif p[0]=='0' and (len(p[1].split('§')[0])>60 or any(_re.search(r'[A-Za-z0-9À-ɏЀ-ӿ]',x) or len(x.strip())>12 for x in p[2:])):
+                err.append(f'{l}.{k}[{i}] grădiniță (clasa 0): întrebare max 60 caractere, răspunsuri DOAR 1–3 emoji (vezi GRADINITA.md)')
             if p[0]!=j['b']['en'][k][i].split('|')[0]: err.append(f'{l}.{k}[{i}] clasa diferă de en')
             if len(set(x.strip().lower() for x in p[2:]))!=4 or any(not x.strip() for x in p): err.append(f'{l}.{k}[{i}] variante goale/duplicate')
             if any(c in ln for c in '<>`\n'): err.append(f'{l}.{k}[{i}] caractere interzise')
