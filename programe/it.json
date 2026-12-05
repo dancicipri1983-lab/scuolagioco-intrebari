@@ -26,9 +26,13 @@
   [
    "Indicazioni nazionali per i licei (DI 211/2010) e Linee guida istituti tecnici e professionali",
    "https://www.mim.gov.it/"
+  ],
+  [
+   "Nota MIM prot. n. 1312 del 12/03/2026 – attuazione graduale; storia in 3ª primaria dal 2027/28",
+   "https://www.gazzettaufficiale.it/eli/id/2026/01/27/26G00021/sg"
   ]
  ],
- "note": "Dal 2026/27 le nuove Indicazioni valgono per le classi prime di primaria e media; le altre classi seguono ancora le Indicazioni 2012. Superiori: nucleo comune (licei e tecnici).",
+ "note": "Dal 2026/27 le nuove Indicazioni (DM 221/2025) valgono per l'infanzia e per le classi prime di primaria e media; le classi iniziate prima seguono le Indicazioni 2012 fino a fine ciclo (eccezione: storia in 3ª primaria dal 2027/28). Trento, Bolzano e Valle d'Aosta hanno ordinamenti propri. Superiori: nucleo comune (licei e tecnici).",
  "subj": {
   "mat": "Matematica",
   "lm": "Italiano",
@@ -278,6 +282,84 @@
    "civ": "Costituzione, ONU, cittadinanza globale"
   }
  },
- "v": 1,
- "updated": "2026-12-01"
+ "v": 2,
+ "updated": "2026-12-05",
+ "vers": {
+  "start": 2026,
+  "new": "IT221",
+  "old": "IT254",
+  "stages": {
+   "primaria": [
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5"
+   ],
+   "secondaria di I grado": [
+    "m1",
+    "m2",
+    "m3"
+   ]
+  },
+  "all": {
+   "infanzia": "IT221",
+   "secondaria di II grado": "LIC"
+  },
+  "exc": [
+   {
+    "g": "p3",
+    "y": 2027,
+    "s": [
+     "sto"
+    ]
+   }
+  ],
+  "lab": {
+   "IT221": {
+    "it": "Indicazioni nazionali 2025 (DM 221/2025)",
+    "ro": "Indicațiile naționale 2025 (DM 221/2025)",
+    "en": "National Guidelines 2025 (DM 221/2025)"
+   },
+   "IT254": {
+    "it": "Indicazioni nazionali 2012 (DM 254/2012) – la classe è iniziata prima del 2026/27",
+    "ro": "Indicațiile naționale 2012 (DM 254/2012) – clasa a început înainte de 2026/27",
+    "en": "National Guidelines 2012 (DM 254/2012) – the class started before 2026/27"
+   },
+   "LIC": {
+    "it": "Indicazioni nazionali per i licei (DI 211/2010) e Linee guida tecnici/professionali",
+    "ro": "Indicațiile pentru licee (DI 211/2010) și ghidurile pentru tehnic/profesional",
+    "en": "Guidelines for licei (DI 211/2010) and technical/vocational guidelines"
+   }
+  },
+  "reg": {
+   "TN": {
+    "n": "Trentino",
+    "l": {
+     "it": "Provincia autonoma di Trento: valgono i Piani di studio provinciali; l'adeguamento alle Indicazioni 2025 è da verificare con la scuola.",
+     "ro": "Provincia autonomă Trento: se aplică Planurile de studiu provinciale; adaptarea la Indicațiile 2025 trebuie verificată cu școala.",
+     "en": "Autonomous Province of Trento: the provincial study plans apply; alignment with the 2025 Guidelines must be checked with the school."
+    }
+   },
+   "BZ": {
+    "n": "Alto Adige / Südtirol",
+    "l": {
+     "it": "Provincia autonoma di Bolzano: valgono le Indicazioni provinciali; da verificare con la scuola.",
+     "ro": "Provincia autonomă Bolzano: se aplică indicațiile provinciale; de verificat cu școala.",
+     "en": "Autonomous Province of Bolzano: provincial guidelines apply; check with the school."
+    }
+   },
+   "AO": {
+    "n": "Valle d'Aosta",
+    "l": {
+     "it": "Valle d'Aosta: adattamenti regionali (bilinguismo); da verificare con la scuola.",
+     "ro": "Valle d'Aosta: adaptări regionale (bilingvism); de verificat cu școala.",
+     "en": "Aosta Valley: regional adaptations (bilingualism); check with the school."
+    }
+   }
+  },
+  "tv": {
+   "IT254": {}
+  }
+ }
 }
