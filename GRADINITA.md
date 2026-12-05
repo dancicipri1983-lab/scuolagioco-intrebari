@@ -4,7 +4,7 @@ Se adaugă în pack.json ca orice întrebare (`b.<limbă>.<materie>`), cu **clas
 `0|întrebare scurtă§emoji|răspuns corect|greșit1|greșit2|greșit3`
 
 Reguli (verificate de validate.py):
-- **Întrebarea**: max 60 de caractere, o singură cerință, cu cuvinte simple. Aplicația o **citește cu voce** automat (copiii mici nu citesc), deci trebuie să sune natural spusă cu voce tare: „Care animal face miau?”, „Ce mâncăm când ne e sete?” → nu.
+- **Întrebarea**: max 60 de caractere, o singură cerință, cu cuvinte simple. Aplicația o **citește cu voce** automat (copiii mici nu citesc), deci trebuie să sune natural spusă cu voce tare: de exemplu „Care animal face miau?” sau „Ce purtăm când plouă?”.
 - **§emoji** (opțional): imaginea întrebării, 1–5 emoji (de ex. `§🐱`).
 - **Răspunsurile**: DOAR emoji (1–3 emoji fiecare, fără litere sau cifre), toate 4 diferite și ușor de deosebit vizual (nu două animale foarte asemănătoare).
 - O singură variantă corectă fără ambiguitate; fără frică, violență sau teme triste.
