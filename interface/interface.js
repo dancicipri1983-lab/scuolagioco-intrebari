@@ -1301,3 +1301,74 @@
     return old(l);
   };
 } catch (e) { } })();
+
+/* Claude 2026-12-05 – „Verifica”: test scurt cu exerciții de mai multe feluri (alegere, adevărat/fals, unește perechile,
+   pune în ordine, completează), scor la final și revederea greșelilor cu explicație. Modul original: folosește generatoarele
+   și întrebările existente ale clasei și ale țării alese (programa), funcționează offline. */
+(function(){try{
+ if(typeof SM==='undefined'||typeof show!=='function')return;
+ const TX={
+  ro:{t:'Verificare',sub:'Un test cu 10 exerciții de mai multe feluri',pick:'Alege materia',mix:'Toate materiile',tf:'Adevărat sau fals?',yes:'Adevărat',no:'Fals',match:'Unește fiecare întrebare cu răspunsul ei',ord:'Pune în ordine, de la cel mai mic la cel mai mare',fill:'Completează',chk:'Verifică',nx:'Mai departe',res:'Rezultat',rev:'De revăzut',again:'Încă un test',ok:'Răspuns corect',last:'Ultimele teste',reset:'Ia-o de la capăt',of:'din'},
+  it:{t:'Verifica',sub:'Una prova con 10 esercizi di tipi diversi',pick:'Scegli la materia',mix:'Tutte le materie',tf:'Vero o falso?',yes:'Vero',no:'Falso',match:'Collega ogni domanda alla sua risposta',ord:'Metti in ordine, dal più piccolo al più grande',fill:'Completa',chk:'Controlla',nx:'Avanti',res:'Risultato',rev:'Da ripassare',again:'Un’altra verifica',ok:'Risposta giusta',last:'Ultime verifiche',reset:'Ricomincia',of:'su'},
+  en:{t:'Quiz test',sub:'A test with 10 exercises of different kinds',pick:'Choose the subject',mix:'All subjects',tf:'True or false?',yes:'True',no:'False',match:'Match each question with its answer',ord:'Put in order, from smallest to largest',fill:'Fill in the gap',chk:'Check',nx:'Next',res:'Result',rev:'To review',again:'Another test',ok:'Correct answer',last:'Recent tests',reset:'Start over',of:'of'},
+  es:{t:'Examen',sub:'Una prueba con 10 ejercicios de distintos tipos',pick:'Elige la asignatura',mix:'Todas las asignaturas',tf:'¿Verdadero o falso?',yes:'Verdadero',no:'Falso',match:'Une cada pregunta con su respuesta',ord:'Ordena, de menor a mayor',fill:'Completa',chk:'Comprobar',nx:'Siguiente',res:'Resultado',rev:'Para repasar',again:'Otra prueba',ok:'Respuesta correcta',last:'Últimas pruebas',reset:'Empezar de nuevo',of:'de'},
+  fr:{t:'Contrôle',sub:'Un test de 10 exercices de types différents',pick:'Choisis la matière',mix:'Toutes les matières',tf:'Vrai ou faux ?',yes:'Vrai',no:'Faux',match:'Relie chaque question à sa réponse',ord:'Range dans l’ordre, du plus petit au plus grand',fill:'Complète',chk:'Vérifier',nx:'Suivant',res:'Résultat',rev:'À revoir',again:'Un autre contrôle',ok:'Bonne réponse',last:'Derniers contrôles',reset:'Recommencer',of:'sur'},
+  de:{t:'Test',sub:'Ein Test mit 10 Aufgaben verschiedener Art',pick:'Wähle das Fach',mix:'Alle Fächer',tf:'Richtig oder falsch?',yes:'Richtig',no:'Falsch',match:'Verbinde jede Frage mit ihrer Antwort',ord:'Ordne vom kleinsten zum größten',fill:'Ergänze',chk:'Prüfen',nx:'Weiter',res:'Ergebnis',rev:'Zum Wiederholen',again:'Noch ein Test',ok:'Richtige Antwort',last:'Letzte Tests',reset:'Neu anfangen',of:'von'},
+  nb:{t:'Prøve',sub:'En prøve med 10 oppgaver av ulike slag',pick:'Velg fag',mix:'Alle fag',tf:'Sant eller usant?',yes:'Sant',no:'Usant',match:'Koble hvert spørsmål til svaret',ord:'Sett i rekkefølge, fra minst til størst',fill:'Fyll inn',chk:'Sjekk',nx:'Neste',res:'Resultat',rev:'Å øve mer på',again:'En prøve til',ok:'Riktig svar',last:'Siste prøver',reset:'Begynn på nytt',of:'av'},
+  pl:{t:'Sprawdzian',sub:'Test z 10 zadaniami różnego rodzaju',pick:'Wybierz przedmiot',mix:'Wszystkie przedmioty',tf:'Prawda czy fałsz?',yes:'Prawda',no:'Fałsz',match:'Połącz każde pytanie z odpowiedzią',ord:'Ułóż po kolei, od najmniejszego do największego',fill:'Uzupełnij',chk:'Sprawdź',nx:'Dalej',res:'Wynik',rev:'Do powtórki',again:'Jeszcze jeden test',ok:'Poprawna odpowiedź',last:'Ostatnie testy',reset:'Od nowa',of:'z'}};
+ const vt=k=>(TX[LC]||TX.en)[k];
+ const subjName=id=>{try{return t('sub_'+id)}catch(e){return id}};
+ const okSubj=()=>SUBJ.filter(s=>SM[s.id]&&typeof SM[s.id].g==='function'&&!['rel','relo','relc'].includes(s.id));
+ let V=null;
+ function gen(sid){for(let k=0;k<12;k++){try{const q=SM[sid].g(S.cls,1+(k%2));if(q&&q.q&&q.opts&&q.opts.length>=2&&q.opts.includes(q.a)){q.sid=q.sid||sid;const key=q.q+'|'+q.a;if(!V.used.has(key)){V.used.add(key);return q}}}catch(e){}}return null}
+  const short=q=>String(q.a).length<=28&&String(q.q).length>=12&&String(q.q).length<=90&&!String(q.vis||'').trim();
+ function numRange(){const c=S.cls|0;return c<=0?10:c===1?20:c===2?100:c===3?1000:c===4?10000:100000}
+ function mkOrder(){const m=numRange();const s=new Set();while(s.size<4)s.add(R(0,m));const a=[...s];return{type:'ord',items:shuffle(a.map(String)),sol:a.sort((x,y)=>x-y).map(String)}}
+ function mkFill(){const c=S.cls|0;let a,b,op;if(c>=3&&Math.random()<.5){a=R(2,9);b=R(2,9);op='×'}else{const m=Math.min(numRange(),c<=1?20:100);a=R(1,Math.floor(m/2));b=R(1,Math.floor(m/2));op='+'}
+  const r=op==='×'?a*b:a+b;const ans=b;const w=nw(ans,{min:1});return{type:'fill',txt:`${a} ${op} ▢ = ${r}`,a:String(ans),opts:shuffle([String(ans)].concat(w.slice(0,3).map(String)))}}
+ function mkTF(sid){const q=gen(sid);if(!q)return null;const wr=q.opts.filter(o=>o!==q.a);const truth=Math.random()<.5||!wr.length;const shown=truth?q.a:pick(wr);return{type:'tf',q,shown,truth}}
+ function mkMatch(sid){const qs=[];for(let k=0;k<30&&qs.length<3;k++){const q=gen(sid);if(q&&short(q)&&!qs.some(x=>x.a===q.a||x.q===q.q))qs.push(q)}if(qs.length<3)return null;return{type:'match',qs,right:shuffle(qs.map(q=>q.a)),sel:null,pairs:{}}}
+ function build(sid){V={sid,used:new Set(),i:0,items:[],score:0,res:[]};const pickS=()=>sid==='mix'?pick(okSubj()).id:sid;const mat=sid==='mat'||sid==='mix';
+  const plan=['mc','tf','mc','match','mc',mat?'fill':'tf','mc',mat&&S.cls>=1?'ord':'mc','tf','mc'];
+  for(const p of plan){const s=p==='fill'||p==='ord'?'mat':pickS();let it=null;
+   if(p==='mc'){const q=gen(s);if(q)it={type:'mc',q}}else if(p==='tf')it=mkTF(s);else if(p==='match')it=mkMatch(s);else if(p==='fill')it=mkFill();else if(p==='ord')it=mkOrder();
+   if(!it){const q=gen(s);if(q)it={type:'mc',q}}if(it)V.items.push(it)}}
+ const head=()=>backBar('🧪 '+vt('t'),'vfHome()')+`<div class="note" style="text-align:center;margin:4px 0 8px">${V.i+1} / ${V.items.length}</div>`;
+ const vis=q=>q.vis&&!String(q.vis).startsWith('<')?`<div class="vis" style="font-size:30px;text-align:center;margin:6px 0">${esc(q.vis)}</div>`:'';
+ const btn=(lbl,on,cls)=>`<button class="big ${cls||''}" style="width:100%;margin:5px 0" onclick="${on}">${esc(lbl)}</button>`;
+ function render(){const it=V.items[V.i];if(!it){done();return}let h=head()+'<div class="card">';
+  if(it.type==='mc'){h+=`<h2 style="margin:0 0 6px">${esc(it.q.q)}</h2>${vis(it.q)}`+it.q.opts.map((o,i)=>btn(o,`vfAns(${i})`)).join('')}
+  else if(it.type==='tf'){h+=`<div class="lbl" style="margin-top:0">${esc(vt('tf'))}</div><h2 style="margin:4px 0">${esc(it.q.q)}</h2>${vis(it.q)}<div style="font-size:22px;font-weight:700;text-align:center;margin:8px 0">→ ${esc(it.shown)}</div><div class="grid2">${btn('✅ '+vt('yes'),'vfTF(true)')}${btn('❌ '+vt('no'),'vfTF(false)')}</div>`}
+  else if(it.type==='match'){h+=`<div class="lbl" style="margin-top:0">${esc(vt('match'))}</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">`;
+   h+='<div>'+it.qs.map((q,i)=>{const p=it.pairs[i];return `<button class="big ${it.sel===i?'pri':''}" style="width:100%;margin:4px 0;font-size:14px;${p!=null?'opacity:.55':''}" onclick="vfMsel(${i})">${esc(q.q)}${p!=null?' → '+esc(it.right[p]):''}</button>`}).join('')+'</div>';
+   h+='<div>'+it.right.map((a,j)=>{const used=Object.values(it.pairs).includes(j);return `<button class="big" style="width:100%;margin:4px 0;font-size:14px;${used?'opacity:.35':''}" ${used?'disabled':''} onclick="vfMto(${j})">${esc(a)}</button>`}).join('')+'</div></div>';
+   h+=`<div class="grid2">${btn(vt('reset'),'vfMreset()')}${Object.keys(it.pairs).length===it.qs.length?btn(vt('chk'),'vfMchk()','pri'):''}</div>`}
+  else if(it.type==='ord'){it.cur=it.cur||[];h+=`<div class="lbl" style="margin-top:0">${esc(vt('ord'))}</div><div style="min-height:52px;font-size:22px;font-weight:700;text-align:center;margin:8px 0">${it.cur.map(esc).join('  <  ')||'…'}</div><div class="grid2">`+it.items.map((x,i)=>it.cur.includes(x)?'':btn(x,`vfOadd(${i})`)).join('')+`</div><div class="grid2">${btn(vt('reset'),'vfOreset()')}${it.cur.length===it.items.length?btn(vt('chk'),'vfOchk()','pri'):''}</div>`}
+  else if(it.type==='fill'){h+=`<div class="lbl" style="margin-top:0">${esc(vt('fill'))}</div><div style="font-size:30px;font-weight:800;text-align:center;margin:10px 0">${esc(it.txt)}</div><div class="grid2">`+it.opts.map((o,i)=>btn(o,`vfFill(${i})`)).join('')+'</div>'}
+  h+='</div>';show(h,'vf')}
+ function mark(ok,item,detail){V.res.push({ok,item,detail});if(ok){V.score++;try{tone([[660,.08],[880,.12]])}catch(e){}}else{try{tone([[300,.15]],'sawtooth')}catch(e){}}
+  if(item.q){try{misRecord(item.q,ok,'quiz')}catch(e){}}V.i++;setTimeout(render,ok?350:700);flash(ok)}
+ function flash(ok){try{const d=document.createElement('div');d.textContent=ok?'✅':'❌';d.style.cssText='position:fixed;left:50%;top:40%;transform:translate(-50%,-50%);font-size:72px;z-index:99;pointer-events:none';document.body.appendChild(d);setTimeout(()=>d.remove(),600)}catch(e){}}
+ window.vfAns=i=>{const it=V.items[V.i];mark(it.q.opts[i]===it.q.a,it,it.q.opts[i])};
+ window.vfTF=v=>{const it=V.items[V.i];mark(v===it.truth,it,v?vt('yes'):vt('no'))};
+ window.vfMsel=i=>{const it=V.items[V.i];if(it.pairs[i]!=null)delete it.pairs[i];it.sel=i;render()};
+ window.vfMto=j=>{const it=V.items[V.i];if(it.sel==null)return;it.pairs[it.sel]=j;it.sel=null;render()};
+ window.vfMreset=()=>{const it=V.items[V.i];it.pairs={};it.sel=null;render()};
+ window.vfMchk=()=>{const it=V.items[V.i];const ok=it.qs.every((q,i)=>it.right[it.pairs[i]]===q.a);it.qs.forEach((q,i)=>{try{misRecord(q,it.right[it.pairs[i]]===q.a,'quiz')}catch(e){}});mark(ok,{type:'match',qs:it.qs},'')};
+ window.vfOadd=i=>{const it=V.items[V.i];it.cur.push(it.items[i]);render()};
+ window.vfOreset=()=>{V.items[V.i].cur=[];render()};
+ window.vfOchk=()=>{const it=V.items[V.i];mark(it.cur.join(',')===it.sol.join(','),it,it.cur.join(' < '))};
+ window.vfFill=i=>{const it=V.items[V.i];mark(it.opts[i]===it.a,it,it.opts[i])};
+ function solTxt(r){const it=r.item;if(it.type==='mc')return [it.q.q,it.q.a];if(it.type==='tf')return [it.q.q+' → '+it.shown,it.truth?vt('yes'):vt('no')+' ('+it.q.a+')'];if(it.type==='match')return [vt('match'),it.qs.map(q=>q.q+' → '+q.a).join(' · ')];if(it.type==='ord')return [vt('ord'),it.sol.join(' < ')];if(it.type==='fill')return [it.txt,it.a];return ['','']}
+ function done(){const n=V.items.length,sc=V.score;S.vf=(S.vf||[]).concat([{d:dayKey(),s:V.sid,c:S.cls,sc,n}]).slice(-30);try{addStars(sc)}catch(e){S.stars+=sc;save()}save();if(sc>=n*0.8)try{confetti(24)}catch(e){}
+  let h=backBar('🧪 '+vt('t'),'vfHome()')+`<div class="card" style="text-align:center"><div class="lbl" style="margin-top:0">${esc(vt('res'))}</div><div style="font-size:44px;font-weight:800">${sc} ${esc(vt('of'))} ${n}</div><div style="font-size:30px">${sc>=n*0.9?'🏆':sc>=n*0.7?'🌟':sc>=n*0.5?'👍':'💪'}</div><div class="note">⭐ +${sc}</div></div>`;
+  const bad=V.res.filter(r=>!r.ok);if(bad.length){h+=`<div class="card"><h2 style="margin:0 0 6px">${esc(vt('rev'))}</h2>`+bad.map(r=>{const s=solTxt(r);let x='';try{if(r.item.q){const e=xExplain(r.item.q);if(e)x=e.intro||''}}catch(e){}return `<div style="padding:8px 0;border-bottom:1px solid #eee"><div>${esc(s[0])}</div><div class="note" style="margin:2px 0 0">✅ ${esc(vt('ok'))}: <b>${esc(s[1])}</b></div>${x?`<div class="note" style="margin:2px 0 0">💡 ${esc(x)}</div>`:''}</div>`}).join('')+'</div>'}
+  h+=`<div class="bar"><button class="big pri" onclick="vfStart('${V.sid}')">🔁 ${esc(vt('again'))}</button></div>`;show(h,'vf')}
+ window.__vfState=()=>V;
+ window.vfStart=sid=>{build(sid);if(!V.items.length){vfHome();return}render()};
+ window.vfHome=()=>{let h=backBar('🧪 '+vt('t'),'home()')+`<div class="card"><div class="note" style="margin-top:0">${esc(vt('sub'))}</div><div class="lbl">${esc(vt('pick'))}</div><div class="grid2">`+okSubj().map(s=>`<button class="big" onclick="vfStart('${s.id}')">${s.ic} ${esc(subjName(s.id))}</button>`).join('')+`<button class="big pri" onclick="vfStart('mix')">🎲 ${esc(vt('mix'))}</button></div></div>`;
+  const L=(S.vf||[]).slice(-5).reverse();if(L.length)h+=`<div class="card"><div class="lbl" style="margin-top:0">${esc(vt('last'))}</div>`+L.map(x=>`<div class="note">${esc(x.d)} · ${esc(x.s==='mix'?vt('mix'):subjName(x.s))}: <b>${x.sc}/${x.n}</b></div>`).join('')+'</div>';show(h,'vfh')};
+ const _home=home;home=function(){_home.apply(this,arguments);try{if((S.cls|0)<1)return;const anchor=document.querySelector('.revbtn')||document.querySelector('.worldbtn');if(!anchor||document.querySelector('.vfbtn'))return;
+  anchor.insertAdjacentHTML('afterend',`<button class="worldbtn vfbtn" onclick="vfHome()"><span class="wbic">🧪</span><span><div class="nm">${esc(vt('t'))}</div><div class="lv">${esc(vt('sub'))}</div></span><span class="wbarrow">➜</span></button>`)}catch(e){}};
+ const _ob=window.onBack;window.onBack=function(){if(screen==='vf'){vfHome();return true}if(screen==='vfh'){home();return true}return _ob?_ob():false};
+}catch(e){}})();
