@@ -1896,3 +1896,29 @@
   const a=document.querySelector('.phero')||document.querySelector('.magic-top');if(!a)return;
   a.insertAdjacentHTML('afterend',`<div class="card klcard" style="padding:10px 14px"><b>${esc(tx('hw'))}</b>${todo.map(h=>`<div style="display:flex;align-items:center;gap:8px;margin-top:6px"><span style="flex:1">${esc(sname(h.sid))}${h.title?' · '+esc(h.title):''} · ${h.n}${h.due?` <span class="note">(${esc(tx('due'))} ${esc(h.due)})</span>`:''}</span><button class="chip on" onclick="klGo('${h.id}')">${esc(tx('go'))}</button></div>`).join('')}</div>`)}catch(e){}};
 }catch(e){}})();
+
+/* Claude 2026-12-05 – Vocea poveștilor: părintele (sau copilul, din player) alege între vocea înregistrată
+   și vocea telefonului (motorul de voce instalat pe telefon, de ex. Google). Implicit: vocea telefonului. */
+(function(){try{
+ if(typeof storyStop!=='function'&&typeof spBtns!=='function')return;
+ const TX={ro:['🎬 Vocea poveștilor','📱 Vocea telefonului','🎙️ Voce înregistrată','Alege vocea telefonului','Dacă vocea telefonului sună rău, alege altă voce sau instalează „Servicii de vorbire Google” din Magazin Play.'],
+  it:['🎬 La voce delle storie','📱 Voce del telefono','🎙️ Voce registrata','Scegli la voce del telefono','Se la voce del telefono suona male, scegline un’altra o installa «Servizi di sintesi vocale di Google» dal Play Store.'],
+  en:['🎬 Story voice','📱 Phone voice','🎙️ Recorded voice','Choose the phone voice','If the phone voice sounds bad, choose another voice or install “Speech Services by Google” from the Play Store.'],
+  es:['🎬 La voz de los cuentos','📱 Voz del teléfono','🎙️ Voz grabada','Elegir la voz del teléfono','Si la voz del teléfono suena mal, elige otra o instala «Servicios de voz de Google» desde Play Store.'],
+  fr:['🎬 La voix des histoires','📱 Voix du téléphone','🎙️ Voix enregistrée','Choisir la voix du téléphone','Si la voix du téléphone est mauvaise, choisis-en une autre ou installe « Services de reconnaissance vocale Google » depuis le Play Store.'],
+  de:['🎬 Stimme der Geschichten','📱 Stimme des Telefons','🎙️ Aufgenommene Stimme','Telefonstimme wählen','Wenn die Telefonstimme schlecht klingt, wähle eine andere oder installiere „Sprachdienste von Google“ aus dem Play Store.'],
+  nb:['🎬 Stemmen i historiene','📱 Telefonens stemme','🎙️ Innspilt stemme','Velg telefonens stemme','Hvis telefonstemmen høres dårlig ut, velg en annen eller installer «Talegjenkjenning og -syntese fra Google» fra Play Butikk.'],
+  pl:['🎬 Głos bajek','📱 Głos telefonu','🎙️ Nagrany głos','Wybierz głos telefonu','Jeśli głos telefonu brzmi źle, wybierz inny albo zainstaluj „Usługi mowy od Google” ze Sklepu Play.']};
+ const tx=i=>(TX[S.lang||LC]||TX[LC]||TX.en)[i];
+ /* implicit: vocea telefonului, până când părintele alege altfel */
+ if(S.sAudio===undefined){S.sAudio=false;try{save()}catch(e){}}
+ window.svSet=function(rec){S.sAudio=!!rec;save();try{toast(tx(rec?2:1))}catch(e){}};
+ /* buton în player: schimbă vocea și reia scena */
+ if(typeof spBtns==='function'){const _sb=spBtns;spBtns=function(){const r=_sb.apply(this,arguments);try{if(!SP||!SP.s||!SP.s.au)return r;const a=document.getElementById('spauto');if(a&&!document.getElementById('spvoice'))
+  a.insertAdjacentHTML('beforebegin',`<button class="pill" id="spvoice" onclick="svToggle()">${S.sAudio===false?'📱':'🎙️'}</button>`);else{const b=document.getElementById('spvoice');if(b)b.textContent=S.sAudio===false?'📱':'🎙️'}}catch(e){}return r}}
+ window.svToggle=function(){S.sAudio=S.sAudio===false;save();try{toast(tx(S.sAudio?2:1))}catch(e){}try{if(window.AndroidTTS)AndroidTTS.stop()}catch(e){}try{speechSynthesis.cancel()}catch(e){}try{spScene()}catch(e){try{spBtns()}catch(x){}}};
+ /* zona părinților */
+ const _par=parents;parents=function(){_par.apply(this,arguments);try{const a=[...document.querySelectorAll('.card.mt')].pop();if(!a)return;const rec=S.sAudio!==false;
+  a.insertAdjacentHTML('afterend',`<div class="card mt"><h2 style="margin:0 0 6px">${esc(tx(0))}</h2><div class="chips"><button class="chip ${!rec?'on':''}" onclick="svSet(false);parents()">${esc(tx(1))}</button><button class="chip ${rec?'on':''}" onclick="svSet(true);parents()">${esc(tx(2))}</button></div>
+  ${typeof voiceScr==='function'?`<div class="bar"><button class="big" onclick="voiceScr()">🗣️ ${esc(tx(3))}</button></div>`:''}<div class="note">${esc(tx(4))}</div></div>`)}catch(e){}};
+}catch(e){}})();
