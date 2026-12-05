@@ -532,3 +532,27 @@
     transform: none;
   }
 }
+
+/* Feed game: separate the answer tray from the drop target. */
+[data-screen="game"] .foods:has(+ .monwrap #mon) {
+  padding: 9px;
+  border: 1px solid #e4d0ab;
+  border-radius: 20px;
+  background: #fff1d8;
+}
+[data-screen="game"] .foods:has(+ .monwrap #mon) .food {
+  border: 2px solid #b98753;
+  background: #fffaf0;
+  color: #432d31;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+[data-screen="game"] .foods:has(+ .monwrap #mon) .food.hint {
+  border-color: #23764f;
+  outline: 3px solid #23764f;
+  outline-offset: 2px;
+}
+[data-screen="game"] .monwrap:has(#mon) {
+  border-radius: 24px;
+  background: radial-gradient(ellipse at 50% 95%, #b5e6ce, transparent 68%), #edf8ff;
+}
