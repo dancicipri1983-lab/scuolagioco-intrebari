@@ -10,9 +10,9 @@ ScuolaGioco 12.6-test8 · Scutul 10.6 (părinte / genitore / parent)
 
 **Instalare (15 minute):**
 1. **Pe telefonul tău** deschide: https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/test-apk/Scutul-parinte.apk → Instalează. Dacă apare Play Protect: „Mai multe detalii” → „Instalează oricum”.
-2. Deschide Scutul → „Sunt părintele” → alege un PIN → îți arată un **cod de 16 caractere**.
+2. Deschide Scutul → „Telefonul părintelui” → alege un PIN → îți arată un **cod de 16 caractere**.
 3. **Pe telefonul copilului** deschide: https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/test-apk/ScuolaGioco-test.apk → Instalează. Dacă Play Protect blochează: Magazin Play → poza de profil → Play Protect → ⚙️ → oprește „Scanează aplicațiile” → instalează → **pornește-l la loc**.
-4. Deschide jocul → Zona părinților → Scutul → scrie codul de la pasul 2.
+4. Deschide jocul → Zona părinților → „Protecție Scutul” → „Leagă de telefonul părintelui” → scrie codul de la pasul 2.
 5. Urmează pașii de pe ecran: **Accesibilitate** (Scutul citește ecranul doar în aplicațiile alese de tine), **Administrator dispozitiv** (copilul nu-l poate dezinstala), notificări.
 6. Pe telefonul tău, la „Reguli”, alege ce se blochează și ce se verifică → „Salvează și trimite copilului”.
 
@@ -30,9 +30,9 @@ ScuolaGioco 12.6-test8 · Scutul 10.6 (părinte / genitore / parent)
 
 **Installazione (15 minuti):**
 1. **Sul tuo telefono** apri: https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/test-apk/Scutul-parinte.apk → Installa. Se compare Play Protect: «Altri dettagli» → «Installa comunque».
-2. Apri Scutul → «Sono il genitore» → scegli un PIN → ti mostra un **codice di 16 caratteri**.
+2. Apri Scutul → «Telefono del genitore» (in rumeno: «Telefonul părintelui») → scegli un PIN → ti mostra un **codice di 16 caratteri**.
 3. **Sul telefono del bambino** apri: https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/test-apk/ScuolaGioco-test.apk → Installa. Se Play Protect blocca: Play Store → foto del profilo → Play Protect → ⚙️ → disattiva «Scansiona app» → installa → **riattivalo**.
-4. Apri il gioco → Area genitori → Scutul → inserisci il codice del passo 2.
+4. Apri il gioco → Area genitori → «Protezione Scutul» → collega al telefono del genitore → inserisci il codice del passo 2.
 5. Segui i passi sullo schermo: **Accessibilità** (Scutul legge lo schermo solo nelle app scelte da te), **Amministratore dispositivo** (il bambino non può disinstallarlo), notifiche.
 6. Sul tuo telefono, in «Regole», scegli cosa bloccare e cosa controllare → «Salva e invia».
 
@@ -50,9 +50,9 @@ ScuolaGioco 12.6-test8 · Scutul 10.6 (părinte / genitore / parent)
 
 **Setup (15 minutes):**
 1. **On your phone** open: https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/test-apk/Scutul-parinte.apk → Install. If Play Protect appears: "More details" → "Install anyway".
-2. Open Scutul → "I'm the parent" → choose a PIN → it shows a **16-character code**.
+2. Open Scutul → "Parent's phone" (in Romanian: "Telefonul părintelui") → choose a PIN → it shows a **16-character code**.
 3. **On the child's phone** open: https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/test-apk/ScuolaGioco-test.apk → Install. If Play Protect blocks it: Play Store → profile picture → Play Protect → ⚙️ → turn off "Scan apps" → install → **turn it back on**.
-4. Open the game → Parents' area → Scutul → enter the code from step 2.
+4. Open the game → Parents' area → "Scutul protection" → link to the parent's phone → enter the code from step 2.
 5. Follow the on-screen steps: **Accessibility** (Scutul reads the screen only in the apps you choose), **Device administrator** (the child can't uninstall it), notifications.
 6. On your phone, under "Rules", choose what to block and what to check → "Save and send".
 
