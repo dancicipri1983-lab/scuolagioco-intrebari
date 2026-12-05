@@ -1424,29 +1424,32 @@
 (function(){try{
  if(typeof show!=='function'||typeof backBar!=='function')return;
  const TX={
-  ro:{t:'Tabele de calcul',sub:'+ − × : până la 10',op:'Alege operația',num:'Alege tabla',all:'Toate',learn:'📖 Învață',prac:'✏️ Exersează',of:'din',res:'Rezultat',again:'🔁 Încă o dată',err:'🔁 Exersează greșelile',ok:'Corect',home:'Tabele',tbl:'Tabla lui'},
-  it:{t:'Tabelline',sub:'+ − × : fino a 10',op:'Scegli l’operazione',num:'Scegli la tabellina',all:'Tutte',learn:'📖 Impara',prac:'✏️ Esercitati',of:'su',res:'Risultato',again:'🔁 Ancora',err:'🔁 Ripassa gli errori',ok:'Giusto',home:'Tabelline',tbl:'Tabellina del'},
-  en:{t:'Times tables',sub:'+ − × ÷ up to 10',op:'Choose the operation',num:'Choose the table',all:'All',learn:'📖 Learn',prac:'✏️ Practise',of:'of',res:'Result',again:'🔁 Again',err:'🔁 Practise mistakes',ok:'Correct',home:'Tables',tbl:'Table of'},
-  es:{t:'Tablas',sub:'+ − × : hasta 10',op:'Elige la operación',num:'Elige la tabla',all:'Todas',learn:'📖 Aprende',prac:'✏️ Practica',of:'de',res:'Resultado',again:'🔁 Otra vez',err:'🔁 Repasa los errores',ok:'Correcto',home:'Tablas',tbl:'Tabla del'},
-  fr:{t:'Tables',sub:'+ − × : jusqu’à 10',op:'Choisis l’opération',num:'Choisis la table',all:'Toutes',learn:'📖 Apprends',prac:'✏️ Entraîne-toi',of:'sur',res:'Résultat',again:'🔁 Encore',err:'🔁 Revois les erreurs',ok:'Juste',home:'Tables',tbl:'Table de'},
-  de:{t:'Einmaleins & Co.',sub:'+ − × : bis 10',op:'Wähle die Rechenart',num:'Wähle die Reihe',all:'Alle',learn:'📖 Lernen',prac:'✏️ Üben',of:'von',res:'Ergebnis',again:'🔁 Noch einmal',err:'🔁 Fehler üben',ok:'Richtig',home:'Reihen',tbl:'Reihe der'},
-  nb:{t:'Regnetabeller',sub:'+ − × : opp til 10',op:'Velg regneart',num:'Velg tabell',all:'Alle',learn:'📖 Lær',prac:'✏️ Øv',of:'av',res:'Resultat',again:'🔁 En gang til',err:'🔁 Øv på feilene',ok:'Riktig',home:'Tabeller',tbl:'Tabellen til'},
-  pl:{t:'Tabliczki',sub:'+ − × : do 10',op:'Wybierz działanie',num:'Wybierz tabliczkę',all:'Wszystkie',learn:'📖 Ucz się',prac:'✏️ Ćwicz',of:'z',res:'Wynik',again:'🔁 Jeszcze raz',err:'🔁 Ćwicz błędy',ok:'Dobrze',home:'Tabliczki',tbl:'Tabliczka'}};
+  ro:{h100:'Până la 100',pyt:'Tabla înmulțirii',t:'Tabele de calcul',sub:'+ − × : până la 100',op:'Alege operația',num:'Alege tabla',all:'Toate',learn:'📖 Învață',prac:'✏️ Exersează',of:'din',res:'Rezultat',again:'🔁 Încă o dată',err:'🔁 Exersează greșelile',ok:'Corect',home:'Tabele',tbl:'Tabla lui'},
+  it:{h100:'Fino a 100',pyt:'Tavola pitagorica',t:'Tabelline',sub:'+ − × : fino a 100',op:'Scegli l’operazione',num:'Scegli la tabellina',all:'Tutte',learn:'📖 Impara',prac:'✏️ Esercitati',of:'su',res:'Risultato',again:'🔁 Ancora',err:'🔁 Ripassa gli errori',ok:'Giusto',home:'Tabelline',tbl:'Tabellina del'},
+  en:{h100:'Up to 100',pyt:'Multiplication square',t:'Times tables',sub:'+ − × ÷ up to 100',op:'Choose the operation',num:'Choose the table',all:'All',learn:'📖 Learn',prac:'✏️ Practise',of:'of',res:'Result',again:'🔁 Again',err:'🔁 Practise mistakes',ok:'Correct',home:'Tables',tbl:'Table of'},
+  es:{h100:'Hasta 100',pyt:'Tabla pitagórica',t:'Tablas',sub:'+ − × : hasta 100',op:'Elige la operación',num:'Elige la tabla',all:'Todas',learn:'📖 Aprende',prac:'✏️ Practica',of:'de',res:'Resultado',again:'🔁 Otra vez',err:'🔁 Repasa los errores',ok:'Correcto',home:'Tablas',tbl:'Tabla del'},
+  fr:{h100:'Jusqu’à 100',pyt:'Table de Pythagore',t:'Tables',sub:'+ − × : jusqu’à 100',op:'Choisis l’opération',num:'Choisis la table',all:'Toutes',learn:'📖 Apprends',prac:'✏️ Entraîne-toi',of:'sur',res:'Résultat',again:'🔁 Encore',err:'🔁 Revois les erreurs',ok:'Juste',home:'Tables',tbl:'Table de'},
+  de:{h100:'Bis 100',pyt:'Einmaleins-Tafel',t:'Einmaleins & Co.',sub:'+ − × : bis 100',op:'Wähle die Rechenart',num:'Wähle die Reihe',all:'Alle',learn:'📖 Lernen',prac:'✏️ Üben',of:'von',res:'Ergebnis',again:'🔁 Noch einmal',err:'🔁 Fehler üben',ok:'Richtig',home:'Reihen',tbl:'Reihe der'},
+  nb:{h100:'Opp til 100',pyt:'Gangetabellen',t:'Regnetabeller',sub:'+ − × : opp til 100',op:'Velg regneart',num:'Velg tabell',all:'Alle',learn:'📖 Lær',prac:'✏️ Øv',of:'av',res:'Resultat',again:'🔁 En gang til',err:'🔁 Øv på feilene',ok:'Riktig',home:'Tabeller',tbl:'Tabellen til'},
+  pl:{h100:'Do 100',pyt:'Tabliczka mnożenia',t:'Tabliczki',sub:'+ − × : do 100',op:'Wybierz działanie',num:'Wybierz tabliczkę',all:'Wszystkie',learn:'📖 Ucz się',prac:'✏️ Ćwicz',of:'z',res:'Wynik',again:'🔁 Jeszcze raz',err:'🔁 Ćwicz błędy',ok:'Dobrze',home:'Tabliczki',tbl:'Tabliczka'}};
  const tx=k=>(TX[LC]||TX.en)[k];
  const OPS=[['+','➕'],['−','➖'],['×','✖️'],[':','➗']];
  let TB={op:'×',n:2,qs:[],i:0,sc:0,bad:[]};
+ /* până la 100: + și − cu numere până la 100; × și : toată tabla 10×10 */
+ function f100(op){if(op==='+'){const a=R(1,99);const b=R(1,100-a);return{a,b,r:a+b}}if(op==='−'){const a=R(2,100);const b=R(1,a-1);return{a,b,r:a-b}}const x=R(1,10),y=R(1,10);if(op==='×')return{a:x,b:y,r:x*y};return{a:x*y,b:x,r:y}}
  /* fapt: pentru tabla lui n, al k-lea rând (k=1..10) */
  function fact(op,n,k){if(op==='+')return{a:n,b:k,r:n+k};if(op==='−')return{a:n+k,b:n,r:k};if(op==='×')return{a:n,b:k,r:n*k};return{a:n*k,b:n,r:k}}
  const txt=(op,f)=>`${f.a} ${op} ${f.b}`;
  function opts(r){const s=new Set([r]);const c=[r-1,r+1,r-2,r+2,r+10,r-10,r*2,Math.round(r/2)].filter(x=>x>=0&&x!==r);for(const x of shuffle(c)){if(s.size>=4)break;s.add(x)}while(s.size<4)s.add(R(0,r+12));return shuffle([...s])}
  window.tbHome=function(){let h=backBar('🔢 '+tx('t'),'home()')+`<div class="card"><div class="lbl" style="margin-top:0">${esc(tx('op'))}</div><div class="grid2" style="grid-template-columns:repeat(4,1fr)">`+
   OPS.map(([o,e])=>`<button class="big ${TB.op===o?'pri':''}" style="font-size:26px" onclick="tbOp('${o}')">${e}</button>`).join('')+`</div><div class="lbl">${esc(tx('num'))}</div><div class="grid2" style="grid-template-columns:repeat(5,1fr)">`+
-  [1,2,3,4,5,6,7,8,9,10].map(n=>`<button class="big ${TB.n===n?'pri':''}" style="font-size:22px" onclick="tbNum(${n})">${n}</button>`).join('')+`</div><button class="big ${TB.n===0?'pri':''}" style="width:100%;margin-top:6px" onclick="tbNum(0)">🎲 ${esc(tx('all'))}</button></div>`;
-  if(TB.n){h+=`<div class="card"><h2 style="margin:0 0 6px">${esc(tx('tbl'))} ${TB.n} (${TB.op})</h2><div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;font-size:20px;font-weight:700">`+
+  [1,2,3,4,5,6,7,8,9,10].map(n=>`<button class="big ${TB.n===n?'pri':''}" style="font-size:22px" onclick="tbNum(${n})">${n}</button>`).join('')+`</div><button class="big ${TB.n===0?'pri':''}" style="width:100%;margin-top:6px" onclick="tbNum(0)">🎲 ${esc(tx('all'))}</button><button class="big ${TB.n===100?'pri':''}" style="width:100%;margin-top:6px" onclick="tbNum(100)">💯 ${esc(tx('h100'))}</button></div>`;
+  if(TB.n===100){if(TB.op==='×'||TB.op===':')h+=`<div class="card"><h2 style="margin:0 0 6px">${esc(tx('pyt'))}</h2><div style="display:grid;grid-template-columns:repeat(11,1fr);gap:2px;font-size:13px;font-weight:700;text-align:center">`+[0,1,2,3,4,5,6,7,8,9,10].map(i=>[0,1,2,3,4,5,6,7,8,9,10].map(j=>{const v=i&&j?i*j:(i||j||'×');const hd=!i||!j;return `<div style="padding:3px 0;border-radius:4px;${hd?'background:var(--pri,#ffd166);':''}">${v}</div>`}).join('')).join('')+'</div></div>'}
+  else if(TB.n){h+=`<div class="card"><h2 style="margin:0 0 6px">${esc(tx('tbl'))} ${TB.n} (${TB.op})</h2><div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;font-size:20px;font-weight:700">`+
    [1,2,3,4,5,6,7,8,9,10].map(k=>{const f=fact(TB.op,TB.n,k);return `<div>${txt(TB.op,f)} = <span style="color:var(--ok,#2a9d8f)">${f.r}</span></div>`}).join('')+'</div></div>'}
   h+=`<div class="bar"><button class="big pri" onclick="tbStart()">${esc(tx('prac'))}</button></div>`;show(h,'tbh')};
  window.tbOp=o=>{TB.op=o;tbHome()};window.tbNum=n=>{TB.n=n;tbHome()};
- window.tbStart=function(list){TB.qs=list||shuffle([1,2,3,4,5,6,7,8,9,10]).map(k=>{const n=TB.n||R(1,10);const op=TB.op;const f=fact(op,n,TB.n?k:R(1,10));return{q:txt(op,f),a:f.r,o:opts(f.r)}});TB.i=0;TB.sc=0;TB.bad=[];tbQ()};
+ window.tbStart=function(list){TB.qs=list||shuffle([1,2,3,4,5,6,7,8,9,10]).map(k=>{const op=TB.op;if(TB.n===100){const f=f100(op);return{q:txt(op,f),a:f.r,o:opts(f.r)}}const n=TB.n||R(1,10);const f=fact(op,n,TB.n?k:R(1,10));return{q:txt(op,f),a:f.r,o:opts(f.r)}});TB.i=0;TB.sc=0;TB.bad=[];tbQ()};
  function tbQ(){const q=TB.qs[TB.i];if(!q){tbEnd();return}show(backBar('🔢 '+tx('t'),'tbHome()')+`<div class="note" style="text-align:center">${TB.i+1} / ${TB.qs.length}</div><div class="card" style="text-align:center"><div style="font-size:44px;font-weight:800;margin:14px 0">${esc(q.q)} = ?</div><div class="grid2">`+q.o.map(x=>`<button class="big" style="font-size:28px" onclick="tbAns(${x})">${x}</button>`).join('')+'</div></div>','tb');}
  window.tbAns=function(x){const q=TB.qs[TB.i];const ok=x===q.a;if(ok){TB.sc++;try{tone([[660,.08],[880,.12]])}catch(e){}}else{TB.bad.push(q);try{tone([[300,.15]],'sawtooth')}catch(e){}}
   const c=document.querySelector('.card');if(c)c.insertAdjacentHTML('beforeend',`<div style="font-size:26px;margin-top:10px;font-weight:700">${ok?'✅':'❌'} ${esc(q.q)} = ${q.a}</div>`);document.querySelectorAll('.card .big').forEach(b=>b.disabled=true);
@@ -1469,4 +1472,114 @@
  document.title='PicoFamilyKids';
  const ob=new MutationObserver(()=>{document.querySelectorAll('.verfoot').forEach(e=>{if(/Scuola ?Gioco/.test(e.textContent))e.textContent=fix(e.textContent)})});
  ob.observe(document.body,{childList:true,subtree:true});
+}catch(e){}})();
+
+/* Claude 2026-12-05 – Tutor Pico (ca „Tutor AI” din manualele digitale, dar FĂRĂ AI și fără date trimise):
+   după fiecare răspuns, la orice materie: 🪄 Mai simplu · ✏️ Încă 3 la fel · 🗺️ Harta lecției.
+   Matematica e explicată calculat pe loc (obiecte, zeci/unități, probă). La celelalte materii textele simple
+   vin din tu/<limbă>.json (doar limba copilului, pregătite dinainte); până există, se folosește explicația „De ce?”. */
+(function(){try{
+ if(typeof answer!=='function'||typeof genQ!=='function'||typeof Q!=='function')return;
+ const K=['simp','more','map','ans','short','added','none','count','cross','groups','share','tens','order','proof','zero','sum','dif','mul','div','rel','rep','par'];
+ const L={
+  ro:['🪄 Mai simplu','✏️ Încă 3 la fel','🗺️ Harta lecției','Răspunsul corect','Pe scurt','Pico a adăugat 3 întrebări asemănătoare','Nu am găsit întrebări asemănătoare.','Numărăm','Tăiem','{a} grupuri a câte {b}','Împărțim {a} în grupuri de câte {b}','Întâi zecile, apoi unitățile','Ordinea nu contează','Proba','Cu 0','Adunarea','Scăderea','Înmulțirea','Împărțirea','Legat de asta','Adunare repetată','Tutor Pico (Mai simplu · Încă 3 · Hartă)'],
+  it:['🪄 Più semplice','✏️ Altre 3 simili','🗺️ Mappa della lezione','La risposta giusta','In breve','Pico ha aggiunto 3 domande simili','Non ho trovato domande simili.','Contiamo','Togliamo','{a} gruppi da {b}','Dividiamo {a} in gruppi da {b}','Prima le decine, poi le unità','L’ordine non conta','Prova','Con lo 0','L’addizione','La sottrazione','La moltiplicazione','La divisione','Collegato a questo','Addizione ripetuta','Tutor Pico (Più semplice · Altre 3 · Mappa)'],
+  en:['🪄 Simpler','✏️ 3 more like this','🗺️ Lesson map','The right answer','In short','Pico added 3 similar questions','I found no similar questions.','Let’s count','We take away','{a} groups of {b}','We split {a} into groups of {b}','Tens first, then ones','Order doesn’t matter','Check','With 0','Addition','Subtraction','Multiplication','Division','Related to this','Repeated addition','Pico Tutor (Simpler · 3 more · Map)'],
+  es:['🪄 Más fácil','✏️ 3 más parecidas','🗺️ Mapa de la lección','La respuesta correcta','En breve','Pico ha añadido 3 preguntas parecidas','No encontré preguntas parecidas.','Contamos','Quitamos','{a} grupos de {b}','Repartimos {a} en grupos de {b}','Primero las decenas, luego las unidades','El orden no importa','Prueba','Con el 0','La suma','La resta','La multiplicación','La división','Relacionado con esto','Suma repetida','Tutor Pico (Más fácil · 3 más · Mapa)'],
+  fr:['🪄 Plus simple','✏️ 3 autres pareilles','🗺️ Carte de la leçon','La bonne réponse','En bref','Pico a ajouté 3 questions semblables','Je n’ai pas trouvé de questions semblables.','On compte','On enlève','{a} groupes de {b}','On partage {a} en groupes de {b}','D’abord les dizaines, puis les unités','L’ordre ne compte pas','Preuve','Avec 0','L’addition','La soustraction','La multiplication','La division','Lié à cela','Addition répétée','Tuteur Pico (Plus simple · 3 autres · Carte)'],
+  de:['🪄 Einfacher','✏️ 3 ähnliche dazu','🗺️ Lernkarte','Die richtige Antwort','Kurz gesagt','Pico hat 3 ähnliche Fragen hinzugefügt','Ich habe keine ähnlichen Fragen gefunden.','Wir zählen','Wir nehmen weg','{a} Gruppen mit je {b}','Wir teilen {a} in Gruppen mit je {b}','Erst die Zehner, dann die Einer','Die Reihenfolge ist egal','Probe','Mit 0','Die Addition','Die Subtraktion','Die Multiplikation','Die Division','Das gehört dazu','Wiederholte Addition','Pico-Tutor (Einfacher · 3 dazu · Karte)'],
+  nb:['🪄 Enklere','✏️ 3 til som denne','🗺️ Leksjonskart','Riktig svar','Kort sagt','Pico la til 3 lignende spørsmål','Jeg fant ingen lignende spørsmål.','Vi teller','Vi tar bort','{a} grupper med {b}','Vi deler {a} i grupper med {b}','Først tierne, så enerne','Rekkefølgen spiller ingen rolle','Prøve','Med 0','Addisjon','Subtraksjon','Multiplikasjon','Divisjon','Henger sammen med dette','Gjentatt addisjon','Pico-veileder (Enklere · 3 til · Kart)'],
+  pl:['🪄 Prościej','✏️ Jeszcze 3 podobne','🗺️ Mapa lekcji','Prawidłowa odpowiedź','W skrócie','Pico dodał 3 podobne pytania','Nie znalazłem podobnych pytań.','Liczymy','Zabieramy','{a} grupy po {b}','Dzielimy {a} na grupy po {b}','Najpierw dziesiątki, potem jedności','Kolejność nie ma znaczenia','Sprawdzenie','Z zerem','Dodawanie','Odejmowanie','Mnożenie','Dzielenie','Związane z tym','Dodawanie wielokrotne','Tutor Pico (Prościej · 3 podobne · Mapa)']};
+ const tx=(k,o)=>{const a=L[S.lang||LC]||L[LC]||L.en;let s=a[K.indexOf(k)]||L.en[K.indexOf(k)];if(o)for(const x in o)s=s.split('{'+x+'}').join(o[x]);return s};
+ const ALLOW=['quiz','daily','rev','theme','isl'];
+ try{const st=document.createElement('style');st.textContent=`.tubar{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:8px 0 2px}.tubar .chip{font-size:15px}
+.tupan{background:var(--card2,#fff8e6);border-radius:14px;padding:10px 12px;margin:8px 0;text-align:left;font-size:17px;line-height:1.45}.tupan .tul{margin:3px 0}.tupan .tuo{font-size:24px;letter-spacing:2px;word-break:break-all}
+.tmap{display:flex;flex-direction:column;align-items:center;gap:0}.tmc{background:var(--pri,#ffd166);border-radius:18px;padding:8px 14px;font-weight:800;font-size:18px;text-align:center}
+.tml{width:3px;height:12px;background:#bbb}.tmb{display:grid;grid-template-columns:1fr;gap:6px;width:100%}.tmn{border-left:5px solid var(--ok,#2a9d8f);background:rgba(0,0,0,.04);border-radius:10px;padding:6px 10px;font-size:15px}`;document.head.appendChild(st)}catch(e){}
+
+ /* --- texte pregătite: tu/<limbă>.json = {"v","lang","s":{întrebare:text simplu},"m":{întrebare:[noduri hartă]}} --- */
+ const TU_URL='https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/tu/';
+ let TU={l:'',d:null};
+ function tuStored(l){try{const d=JSON.parse(localStorage.getItem('sg_tu_'+l)||'null');return d&&d.lang===l?d:null}catch(e){return null}}
+ function tuData(){const l=S.lang||LC;if(TU.l!==l)TU={l,d:tuStored(l)};return TU.d}
+ function tuFetch(){const l=S.lang||LC;const at=+localStorage.getItem('sg_tu_at_'+l)||0;if(tuStored(l)&&Date.now()-at<2*864e5)return;
+  try{localStorage.setItem('sg_tu_at_'+l,String(Date.now()))}catch(e){}
+  httpGet(TU_URL+l+'.json?t='+Math.floor(Date.now()/36e5)).then(x=>{const d=JSON.parse(x);if(!d||d.lang!==l)return;const c=v=>String(v||'').replace(/[<>`]/g,'').slice(0,400);
+   const s={},m={};let n=0;for(const k in (d.s||{})){if(n++>30000)break;const v=c(d.s[k]);if(v&&k.length<400)s[k]=v}
+   n=0;for(const k in (d.m||{})){if(n++>30000)break;if(Array.isArray(d.m[k])&&k.length<400)m[k]=d.m[k].slice(0,5).map(c).filter(Boolean)}
+   const rec={v:+d.v||1,lang:l,s,m};TU={l,d:rec};const js=JSON.stringify(rec);if(js.length<900000)try{localStorage.setItem('sg_tu_'+l,js)}catch(e){}}).catch(()=>{})}
+ setTimeout(()=>{try{tuFetch()}catch(e){}},4000);
+ const key=q=>String(q&&q.q||'').split('§')[0].trim();
+
+ /* --- matematică --- */
+ const num=x=>/^-?\d+$/.test(String(x).trim())?+String(x).trim():null;
+ function mathOf(q){try{const src=(typeof XN==='function'?XN(q.vis||''):String(q.vis||''))+' '+String(q.q||'');const m=src.match(/(\d+)\s*([+\-−×x*:÷])\s*(\d+)/);if(!m)return null;
+  const a=+m[1],b=+m[3];let op=m[2];op=op==='-'?'−':op==='x'||op==='*'?'×':op==='÷'?':':op;const r=num(q.a);if(r==null)return null;
+  const v=op==='+'?a+b:op==='−'?a-b:op==='×'?a*b:(b&&a%b===0?a/b:NaN);if(v!==r)return null;return{a,b,op,r}}catch(e){return null}}
+ const obj=n=>'🍎'.repeat(n);
+ function mathSimple(M){const{a,b,op,r}=M;const L2=[];
+  if(op==='+'){if(r<=20){L2.push(tx('count')+':');L2.push(`<span class="tuo">${obj(a)}</span> + <span class="tuo">${obj(b)}</span>`);L2.push(`= <b>${r}</b>`)}
+   else{const at=a-a%10,bt=b-b%10;L2.push(tx('tens')+':');L2.push(`${at} + ${bt} = ${at+bt}`);L2.push(`${a%10} + ${b%10} = ${a%10+b%10}`);L2.push(`${at+bt} + ${a%10+b%10} = <b>${r}</b>`)}}
+  else if(op==='−'){if(a<=20){L2.push(tx('cross')+' '+b+':');L2.push(`<span class="tuo">${obj(r)}${'❌'.repeat(b)}</span>`);L2.push(`= <b>${r}</b>`)}
+   else{const bt=b-b%10,bu=b%10;L2.push(tx('tens')+':');L2.push(`${a} − ${bt} = ${a-bt}`);L2.push(`${a-bt} − ${bu} = <b>${r}</b>`)}}
+  else if(op==='×'){if(r<=30&&a<=10&&b<=10){L2.push(tx('groups',{a,b})+':');L2.push(Array.from({length:a},()=>`<span class="tuo">${obj(b)}</span>`).join(' | '));L2.push(`${Array(a).fill(b).join(' + ')} = <b>${r}</b>`)}
+   else if(b>5&&b<=10){const b1=5,b2=b-5;L2.push(`${a} × ${b} = ${a} × ${b1} + ${a} × ${b2}`);L2.push(`${a*b1} + ${a*b2} = <b>${r}</b>`)}
+   else{L2.push(tx('rep')+':');L2.push(`${Array(Math.min(b,12)).fill(a).join(' + ')} = <b>${r}</b>`)}}
+  else{if(a<=30){L2.push(tx('share',{a,b})+':');L2.push(Array.from({length:r},()=>`<span class="tuo">${obj(b)}</span>`).join(' | '));L2.push(`→ <b>${r}</b>`)}
+   else{L2.push(`${r} × ${b} = ${a}`);L2.push(`${a} : ${b} = <b>${r}</b>`)}}
+  return L2}
+ function mathMap(M){const{a,b,op,r}=M;const nm={'+':'sum','−':'dif','×':'mul',':':'div'}[op];let B=[];
+  if(op==='+')B=[`${a} + ${b} = ${r}`,`${tx('order')}: ${b} + ${a} = ${r}`,`${tx('proof')}: ${r} − ${b} = ${a}`,`${tx('zero')}: ${a} + 0 = ${a}`];
+  else if(op==='−')B=[`${a} − ${b} = ${r}`,`${tx('proof')}: ${r} + ${b} = ${a}`,`${tx('zero')}: ${a} − 0 = ${a}`,`${a} − ${a} = 0`];
+  else if(op==='×')B=[`${a} × ${b} = ${r}`,`${tx('order')}: ${b} × ${a} = ${r}`,`${tx('rep')}: ${Array(Math.min(b,6)).fill(a).join(' + ')}${b>6?' + …':''} = ${r}`,`${tx('proof')}: ${r} : ${b} = ${a}`];
+  else B=[`${a} : ${b} = ${r}`,`${tx('proof')}: ${r} × ${b} = ${a}`,`${a} : 1 = ${a}`,`${a} : ${a} = 1`];
+  return{c:{'+':'➕','−':'➖','×':'✖️',':':'➗'}[op]+' '+tx(nm),b:B}}
+ function mathMore(M,q){const cap=x=>x<=10?10:x<=20?20:x<=100?100:1000;const out=[];const seen=new Set([q.q]);
+  for(let t=0;t<40&&out.length<3;t++){let a,b,r;const op=M.op;
+   if(op==='+'){const S2=cap(M.r);a=R(1,S2-1);b=R(1,Math.max(1,S2-a));r=a+b}
+   else if(op==='−'){const A=cap(M.a);a=R(2,A);b=R(1,a-1);r=a-b}
+   else if(op==='×'){const m=Math.max(M.a,M.b)>10?12:10;a=R(2,m);b=R(2,10);r=a*b}
+   else{b=R(2,10);r=R(1,10);a=b*r}
+   const qq=`${a} ${op} ${b} = ?`;if(seen.has(qq))continue;seen.add(qq);
+   const w=[r+1,r-1,r+2,r+10,r-10,r-2].filter(x=>x>=0&&x!==r);out.push(Object.assign(Q(qq,r,shuffle(w)),{sid:q.sid||'mat'}))}
+  return out}
+
+ /* --- alte materii: întrebări înrudite din aceeași bancă --- */
+ const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'');
+ const words=s=>new Set((norm(s).match(/\p{L}{5,}/gu)||[]));
+ function expOf(q){try{const x=xExplain(q);return x?String(x.intro||''):''}catch(e){return ''}}
+ function related(q,n){try{const B=getBank(q.sid,LC);if(!B||!B.length)return[];const w=words(q.q+' '+q.a+' '+expOf(q));const g=S.cls|0;
+  return B.filter(x=>x.q!==key(q)&&Math.abs(x.g-g)<=2).map(x=>{let s=0;for(const y of words(x.q+' '+x.a))if(w.has(y))s++;return{x,s:s+Math.random()*.3}}).filter(o=>o.s>=1).sort((a,b)=>b.s-a.s).slice(0,n).map(o=>o.x)}catch(e){return[]}}
+ function bankMore(q){let rel=related(q,3);if(rel.length<3){try{const B=getBank(q.sid,LC)||[];const g=S.cls|0;const pool=shuffle(B.filter(x=>x.q!==key(q)&&Math.abs(x.g-g)<=1&&!rel.includes(x)));rel=rel.concat(pool.slice(0,3-rel.length))}catch(e){}}
+  return rel.map(it=>Object.assign(Q(it.q,it.a,it.w,{vis:it.vis,visc:it.vis?'emo':''}),{sid:q.sid}))}
+ function genMore(q){const out=[];const seen=new Set([q.q]);try{for(let t=0;t<30&&out.length<3;t++){const x=SM[q.sid].g(S.cls,Math.round(getLvl(q.sid)));if(x&&!seen.has(x.q+(x.vis||''))){seen.add(x.q+(x.vis||''));x.sid=x.sid||q.sid;out.push(x)}}}catch(e){}return out}
+
+ /* --- pe ecran --- */
+ const T={q:null,ok:false};
+ function pan(h){const fb=document.getElementById('fb');if(!fb)return;let p=fb.querySelector('.tupan');if(!p){const bar=fb.querySelector('.tubar');(bar||fb).insertAdjacentHTML(bar?'afterend':'beforeend','<div class="tupan pop"></div>');p=fb.querySelector('.tupan')}p.innerHTML=h;
+  setTimeout(()=>{try{p.scrollIntoView({block:'nearest',behavior:'smooth'})}catch(e){}},80)}
+ function stay(){/* răspuns corect: oprește trecerea automată, ca să poată citi */try{if(!T.ok||!sess||sess.hold)return;sess.hold=true;clearTimeout(sess.holdT);const fb=document.getElementById('fb');const x=fb&&fb.querySelector('.xgo');
+  if(x){const i=x.querySelector('i');if(i)i.remove()}else if(fb)fb.insertAdjacentHTML('beforeend',`<div class="bar"><button class="big pri xgo" onclick="xGo()">${t('next_btn')}</button></div>`)}catch(e){}}
+ window.tuSimp=function(){const q=T.q;if(!q)return;stay();const M=mathOf(q);let h;
+  if(M)h=mathSimple(M).map(l=>`<div class="tul">${l}</div>`).join('');
+  else{const d=tuData();const s=d&&d.s&&d.s[key(q)];const e=s||((expOf(q).match(/^[^.!?]{8,160}[.!?]/)||[expOf(q)])[0]||'').trim();
+   h=`<div class="tul">✅ ${esc(tx('ans'))}: <b>${esc(q.a)}</b></div>`+(e?`<div class="tul">💡 ${s?'':esc(tx('short'))+': '}${esc(e)}</div>`:'')}
+  pan(h);try{if(typeof speak==='function'&&!M){const d=tuData();const s=d&&d.s&&d.s[key(q)];if(s)speak(s)}}catch(e){}};
+ window.tuMap=function(){const q=T.q;if(!q)return;stay();const M=mathOf(q);let c,B;
+  if(M){const mm=mathMap(M);c=mm.c;B=mm.b}
+  else{const d=tuData();const pre=d&&d.m&&d.m[key(q)];const ic=(SM[q.sid]&&SM[q.sid].ic)||'💡';c=ic+' '+q.a;
+   B=pre&&pre.length?pre:[key(q)+' → '+q.a,expOf(q)].concat(related(q,4).map(x=>{const e=(typeof expFor==='function'&&expFor(x.q))||'';return e?(e.match(/^[^.!?]{8,140}[.!?]/)||[e.slice(0,140)])[0]:x.q+' → '+x.a})).filter(Boolean).slice(0,5)}
+  pan(`<div class="tmap"><div class="tmc">${esc(c)}</div><div class="tml"></div><div class="tmb">${B.map(b=>`<div class="tmn">${esc(b)}</div>`).join('')}</div></div>`)};
+ window.tuMore=function(){const q=T.q;if(!q||!sess)return;const M=mathOf(q);let qs=M?mathMore(M,q):(getBank(q.sid,LC)||[]).length?bankMore(q):genMore(q);
+  if(!qs.length){pan(`<div class="tul">${esc(tx('none'))}</div>`);return}
+  if(sess.list){const at=T.ok?sess.i:sess.i+1;sess.list.splice(at,0,...qs)}else{sess.tq=(sess.tq||[]).concat(qs)}sess.n+=qs.length;
+  const fb=document.getElementById('fb');const b=fb&&fb.querySelector('.tubar .tumore');if(b)b.disabled=true;pan(`<div class="tul">✏️ ${esc(tx('added'))} 👍</div>`);try{toast('✏️ +'+qs.length)}catch(e){}};
+ const _g=genQ;genQ=function(){try{if(sess&&!sess.list&&sess.tq&&sess.tq.length){const q=sess.tq.shift();sess.used&&sess.used.add(q.q+(q.vis||''));return q}}catch(e){}return _g.apply(this,arguments)};
+ const _ans=answer;answer=function(i){const was=sess&&sess.done;const q=sess&&sess.q;_ans.apply(this,arguments);
+  try{if(was||!q||!sess||!sess.done||S.tuOff||!ALLOW.includes(sess.kind))return;T.q=q;T.ok=i>=0&&q.opts&&q.opts[i]===q.a;const fb=document.getElementById('fb');if(!fb||fb.querySelector('.tubar'))return;
+   const h=`<div class="tubar"><button class="chip" onclick="tuSimp()">${esc(tx('simp'))}</button><button class="chip tumore" onclick="tuMore()">${esc(tx('more'))}</button><button class="chip" onclick="tuMap()">${esc(tx('map'))}</button></div>`;
+   const bar=fb.querySelector('.bar');if(bar)bar.insertAdjacentHTML('beforebegin',h);else fb.insertAdjacentHTML('beforeend',h)}catch(e){}};
+ /* comutator în Zona părinților */
+ const _par=parents;parents=function(m){_par.apply(this,arguments);try{const anchor=[...document.querySelectorAll('.card.mt')].pop();if(!anchor)return;
+  anchor.insertAdjacentHTML('afterend',`<div class="card mt"><h2 style="margin:0 0 6px">🦉 ${esc(tx('par'))}</h2><div class="chips"><button class="chip ${!S.tuOff?'on':''}" onclick="S.tuOff=false;save();parents()">✅</button><button class="chip ${S.tuOff?'on':''}" onclick="S.tuOff=true;save();parents()">⛔</button></div></div>`)}catch(e){}};
 }catch(e){}})();
