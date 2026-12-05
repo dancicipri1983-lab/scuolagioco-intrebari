@@ -1040,3 +1040,15 @@
 (() => { try { const _p = parents; parents = function (m) { _p(m); try { const cards = document.querySelectorAll(".card"); const last = cards[cards.length - 1];
   if (last && !document.getElementById("czcred")) last.insertAdjacentHTML("beforeend", '<div id="czcred" class="note" style="margin-top:8px;font-size:12px;opacity:.75">🧹 Filtru: LDNOOBW (Shutterstock, CC BY 4.0) · censor-text/profanity-list (public domain)</div>');
 } catch (e) { } }; } catch (e) { } })();
+
+/* Claude 2026-12-05 – raport Cipri: în poveștile interactive, provocarea „limbă” trebuie să fie în limba poveștii
+   (înainte, la română putea apărea o întrebare de italiană). it → italiană, ro → română, altele → logică (fără text străin). */
+(function () { try {
+  if (typeof langSid !== "function") return;
+  langSid = function () {
+    if (LC === "it") return "ita";
+    if (LC === "ro") return (typeof SM !== "undefined" && SM.rom) ? "rom" : "ita";
+    if (typeof SM !== "undefined" && SM.lmx && typeof SUBJ !== "undefined" && SUBJ.some(function (s) { return s.id === "lmx"; })) return "lmx";
+    return (typeof SM !== "undefined" && SM.log) ? "log" : "mat";
+  };
+} catch (e) { } })();
