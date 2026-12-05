@@ -1,6 +1,6 @@
 # ScuolaGioco + Scutul – versiune de test / versione di prova / test version
 
-ScuolaGioco 12.6-test9 · Scutul 10.7 (8 limbi / 8 lingue / 8 languages) (părinte / genitore / parent)
+ScuolaGioco 12.6-test9 · Scutul 10.8 (8 limbi / 8 lingue / 8 languages) (părinte / genitore / parent)
 
 ## 🇷🇴 Română
 
