@@ -1104,3 +1104,110 @@
   }
   setTimeout(function () { xqFetch(false); }, 6000);
 } catch (e) { } })();
+
+
+/* Claude 2026-12-05 – sunete potrivite vârstei (cerința lui Cipri, 02.12).
+   Automat după clasă: mici (grădiniță–clasa a 2-a) = blânde, fără bâzâit la greșeală, mai încete;
+   mijlocii (3–6) = ca până acum; mari (7–13) = discrete, scurte, muzică foarte încet.
+   Părintele poate alege și manual în Zona părinților. */
+(function () { try {
+  if (typeof tone !== "function") return;
+  var L = {
+    ro: ["Sunete", "Automat (după vârstă)", "Blânde", "Normale", "Discrete"],
+    it: ["Suoni", "Automatico (in base all’età)", "Delicati", "Normali", "Discreti"],
+    en: ["Sounds", "Automatic (by age)", "Gentle", "Normal", "Discreet"],
+    es: ["Sonidos", "Automático (según la edad)", "Suaves", "Normales", "Discretos"],
+    fr: ["Sons", "Automatique (selon l’âge)", "Doux", "Normaux", "Discrets"],
+    de: ["Töne", "Automatisch (nach Alter)", "Sanft", "Normal", "Dezent"],
+    nb: ["Lyder", "Automatisk (etter alder)", "Myke", "Vanlige", "Diskré"],
+    pl: ["Dźwięki", "Automatycznie (wg wieku)", "Łagodne", "Normalne", "Dyskretne"]
+  };
+  function w(i) { return (L[LC] || L.en)[i]; }
+  /* profil: g = volum, d = durată, soft = fără undă „square” (bâzâit), m = volum muzică, p = înălțime */
+  var P = {
+    soft: { g: 0.12, d: 1.15, soft: true, m: 0.026, p: 0.94 },
+    normal: { g: 0.18, d: 1, soft: false, m: 0.035, p: 1 },
+    discreet: { g: 0.09, d: 0.7, soft: true, m: 0.015, p: 1 }
+  };
+  function prof() {
+    var s = S.sndProf || "auto";
+    if (P[s]) return P[s];
+    var c = typeof S.cls === "number" ? S.cls : 3;
+    return c <= 2 ? P.soft : c >= 7 ? P.discreet : P.normal;
+  }
+  window.sgSndProf = prof;
+  tone = function (seq, type) {
+    if (!S.sound) return;
+    try {
+      AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+      var p = prof(), tt = AC.currentTime, ty = type || "triangle";
+      var harsh = ty === "square";
+      if (p.soft && harsh) ty = "sine";
+      for (var i = 0; i < seq.length; i++) {
+        var f = seq[i][0] * p.p, d = seq[i][1] * p.d;
+        /* la cei mici, sunetul de greșeală (tonuri joase) devine un „bum” moale, nu un bâzâit */
+        if (p === P.soft && f < 320) { f = f * 1.3; }
+        var o = AC.createOscillator(), g = AC.createGain();
+        o.type = ty; o.frequency.value = f;
+        var gain = p.g * (harsh && !p.soft ? 0.7 : 1);
+        g.gain.setValueAtTime(0.0001, tt);
+        g.gain.exponentialRampToValueAtTime(gain, tt + 0.012);
+        g.gain.exponentialRampToValueAtTime(0.001, tt + d);
+        o.connect(g); g.connect(AC.destination); o.start(tt); o.stop(tt + d + 0.02);
+        tt += d * 0.8;
+      }
+    } catch (e) { }
+  };
+  if (typeof musicStart === "function" && typeof MUS !== "undefined" && typeof MEL !== "undefined") {
+    musicStart = function () {
+      if (MUS.on || S.music === false) return;
+      try { AC = AC || new (window.AudioContext || window.webkitAudioContext)(); if (AC.state === "suspended") AC.resume(); } catch (e) { return; }
+      MUS.on = true; MUS.step = 0;
+      MUS.timer = setInterval(function () {
+        if (document.hidden || S.music === false) return;
+        var n = MEL[MUS.step % MEL.length]; MUS.step++; if (n < 0) return;
+        try {
+          var p = prof(), tt = AC.currentTime, f = 523.25 * Math.pow(2, n / 12) * p.p;
+          var o = AC.createOscillator(), g = AC.createGain(); o.type = "sine"; o.frequency.value = f;
+          g.gain.setValueAtTime(p.m, tt); g.gain.exponentialRampToValueAtTime(0.001, tt + 0.32);
+          o.connect(g); g.connect(AC.destination); o.start(tt); o.stop(tt + 0.34);
+          if (MUS.step % 2 === 1) {
+            var o2 = AC.createOscillator(), g2 = AC.createGain(); o2.type = "triangle"; o2.frequency.value = f / 4;
+            g2.gain.setValueAtTime(p.m * 0.85, tt); g2.gain.exponentialRampToValueAtTime(0.001, tt + 0.4);
+            o2.connect(g2); g2.connect(AC.destination); o2.start(tt); o2.stop(tt + 0.42);
+          }
+        } catch (e) { }
+      }, 280);
+    };
+  }
+  window.sgSnd = function (v) { S.sndProf = v; save(); try { tone([[660, 0.12], [880, 0.12], [1175, 0.2]]); } catch (e) { } parents(); };
+  if (typeof parents === "function") {
+    var _par = parents;
+    parents = function (m) {
+      _par(m);
+      try {
+        var cards = document.querySelectorAll(".card"); var last = cards[cards.length - 1]; if (!last) return;
+        var cur = S.sndProf || "auto";
+        var opts = [["auto", 1], ["soft", 2], ["normal", 3], ["discreet", 4]];
+        last.insertAdjacentHTML("afterend", '<div class="card mt"><h2 style="margin:0 0 6px">🔉 ' + w(0) + '</h2><div class="chips">' +
+          opts.map(function (o) { return '<button class="chip ' + (cur === o[0] ? "on" : "") + '" onclick="sgSnd(\'' + o[0] + '\')">' + w(o[1]) + '</button>'; }).join("") + "</div></div>");
+      } catch (e) { }
+    };
+  }
+} catch (e) { } })();
+
+/* Claude 2026-12-05 – grădiniță: întrebările de „clasa 0” din pachet (răspunsuri doar emoji, citite cu voce; vezi GRADINITA.md)
+   se amestecă cu jocurile generate de aplicație la Științe, pentru mai multă varietate. */
+(function () { try {
+  if (typeof SM === "undefined" || !SM.sci || typeof getBank !== "function" || typeof fromBank !== "function") return;
+  var g0 = SM.sci.g;
+  SM.sci.g = function (c, l) {
+    if (c === 0 && Math.random() < 0.5) {
+      try {
+        var rows = getBank("sci", LC).filter(function (r) { return r.g === 0; });
+        if (rows.length >= 5) { var q = fromBank(rows, 0, l); if (q) { q.say = q.say || q.q; return q; } }
+      } catch (e) { }
+    }
+    return g0.apply(this, arguments);
+  };
+} catch (e) { } })();
