@@ -1465,13 +1465,21 @@
  const _ob=window.onBack;window.onBack=function(){if(screen==='tb'){tbHome();return true}if(screen==='tbh'){home();return true}return _ob?_ob():false};
 }catch(e){}})();
 
-/* Claude 2026-12-05 – nume nou: jocul = PicoFamilyKids, aplicația părintelui = PicoFamily (doar textele afișate; codurile interne rămân). */
+/* Claude 2026-12-05 – nume nou peste tot: jocul = PicoFamilyKids, aplicația părintelui = PicoFamily, cu logo-ul nou.
+   Doar ce vede omul; codurile interne (pachet Android, servere, chei) rămân, ca actualizările și progresul să meargă. */
 (function(){try{
- const fix=s=>typeof s==='string'?s.replace(/Scuola ?Gioco(?!\|)/g,'PicoFamilyKids').replace(/\bScutul\b/g,'PicoFamily'):s;
+ const fix=s=>typeof s==='string'?s.replace(/Scuola ?Gioco(?![|A-Za-z])/g,'PicoFamilyKids').replace(/SCUOLA ?GIOCO/g,'PICOFAMILYKIDS').replace(/\bScutul\b/g,'PicoFamily'):s;
  if(typeof LP==='object')for(const l in LP){const u=LP[l]&&LP[l].ui;if(u)for(const k in u)u[k]=fix(u[k])}
  document.title='PicoFamilyKids';
- const ob=new MutationObserver(()=>{document.querySelectorAll('.verfoot').forEach(e=>{if(/Scuola ?Gioco/.test(e.textContent))e.textContent=fix(e.textContent)})});
+ const LOGO='logo_pfk.webp';
+ const img=w=>`<img class="pfklogo" src="${LOGO}" alt="PicoFamilyKids" style="width:${w}px;max-width:80vw;height:auto;display:block;margin:0 auto" onerror="this.remove()">`;
+ /* texte afișate de modulele vechi (subsol, salut de pe ecranul principal, răspunsuri din pachetul salvat) */
+ const ob=new MutationObserver(()=>{document.querySelectorAll('.verfoot,.magic-eyebrow,.wqa,.fb,.note').forEach(e=>{if(/Scuola ?Gioco|SCUOLA ?GIOCO|\bScutul\b/.test(e.textContent)&&!e.querySelector('*'))e.textContent=fix(e.textContent)})});
  ob.observe(document.body,{childList:true,subtree:true});
+ /* logo pe ecranul de început (în locul lui Pico mic) */
+ if(typeof onboard==='function'){const _ob=onboard;onboard=function(){const r=_ob.apply(this,arguments);try{const p=document.querySelector('.pwrap');if(p&&!document.querySelector('.pfklogo')){p.insertAdjacentHTML('beforebegin',img(240));const i=document.querySelector('.pfklogo');if(i)i.onload=()=>{p.style.display='none'}}}catch(e){}return r}}
+ /* logo sus în Zona părinților */
+ if(typeof parents==='function'){const _pa=parents;parents=function(){const r=_pa.apply(this,arguments);try{if(!document.querySelector('.pfklogo')){const f=document.querySelector('.card');if(f)f.insertAdjacentHTML('beforebegin',`<div class="center" style="margin:4px 0 8px">${img(150)}</div>`)}}catch(e){}return r}}
 }catch(e){}})();
 
 /* Claude 2026-12-05 – Tutor Pico (ca „Tutor AI” din manualele digitale, dar FĂRĂ AI și fără date trimise):
