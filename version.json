@@ -1,16 +1,16 @@
 {
- "vc": 71,
- "vn": "12.6",
+ "vc": 84,
+ "vn": "12.7",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/ScuolaGioco.apk",
- "date": "2026-11-30",
+ "date": "2026-12-05",
  "n": {
-  "ro": "Pictogramă nouă cu Pico. Apeluri audio și mesaje vocale între prieteni (le pornește părintele), cod de recuperare, blocare și raportare, mesaj de siguranță pe internet. Progresul și stelele rămân.",
-  "it": "Nuova icona con Pico. Chiamate audio e messaggi vocali tra amici (li accende il genitore), codice di recupero, blocco e segnalazione, promemoria sulla sicurezza in internet. Progressi e stelle restano.",
-  "en": "New Pico icon. Audio calls and voice messages between friends (switched on by a parent), recovery code, block and report, online safety reminder. Progress and stars are kept.",
-  "es": "Nuevo icono con Pico. Llamadas de audio y mensajes de voz entre amigos (los activa el padre o la madre), código de recuperación, bloquear y denunciar, aviso de seguridad en internet. Se conservan el progreso y las estrellas.",
-  "fr": "Nouvelle icône avec Pico. Appels audio et messages vocaux entre amis (activés par un parent), code de récupération, blocage et signalement, rappel de sécurité sur internet. La progression et les étoiles sont conservées.",
-  "de": "Neues Pico-Symbol. Audioanrufe und Sprachnachrichten unter Freunden (von den Eltern eingeschaltet), Wiederherstellungscode, Blockieren und Melden, Hinweis zur Sicherheit im Internet. Fortschritt und Sterne bleiben erhalten.",
-  "nb": "Nytt Pico-ikon. Lydsamtaler og talemeldinger mellom venner (slås på av en forelder), gjenopprettingskode, blokkering og rapportering, påminnelse om nettsikkerhet. Fremgang og stjerner beholdes.",
-  "pl": "Nowa ikona z Pico. Rozmowy głosowe i wiadomości głosowe między przyjaciółmi (włącza je rodzic), kod odzyskiwania, blokowanie i zgłaszanie, przypomnienie o bezpieczeństwie w internecie. Postępy i gwiazdki zostają."
+  "ro": "Nume nou: PicoFamilyKids. Tabla înmulțirii și operații până la 10, teste de verificare, exersare adaptată copilului, recapitulare nouă la grădiniță. Chatul și concursul cu prietenii trec acum prin serverul nostru din UE, cu criptare mai puternică. Progresul și stelele rămân.",
+  "it": "Nuovo nome: PicoFamilyKids. Tabelline e operazioni fino a 10, verifiche, esercizi adattati al bambino, nuovo ripasso per la scuola dell’infanzia. Chat e gara con gli amici passano ora dal nostro server nell’UE, con cifratura più forte. Progressi e stelle restano.",
+  "en": "New name: PicoFamilyKids. Times tables and operations up to 10, check-up tests, practice adapted to the child, new kindergarten review. Chat and contests with friends now go through our server in the EU, with stronger encryption. Progress and stars are kept.",
+  "es": "Nuevo nombre: PicoFamilyKids. Tablas y operaciones hasta 10, pruebas de repaso, práctica adaptada al niño, nuevo repaso de infantil. El chat y los concursos con amigos pasan ahora por nuestro servidor en la UE, con cifrado más fuerte. Se conservan el progreso y las estrellas.",
+  "fr": "Nouveau nom : PicoFamilyKids. Tables et opérations jusqu’à 10, tests de contrôle, entraînement adapté à l’enfant, nouvelle révision pour la maternelle. Le chat et les concours entre amis passent maintenant par notre serveur dans l’UE, avec un chiffrement plus fort. La progression et les étoiles sont conservées.",
+  "de": "Neuer Name: PicoFamilyKids. Einmaleins und Rechnen bis 10, Lernkontrollen, an das Kind angepasstes Üben, neue Wiederholung für den Kindergarten. Chat und Wettbewerbe mit Freunden laufen jetzt über unseren Server in der EU, mit stärkerer Verschlüsselung. Fortschritt und Sterne bleiben erhalten.",
+  "nb": "Nytt navn: PicoFamilyKids. Gangetabell og regning opp til 10, kontrollprøver, øving tilpasset barnet, ny repetisjon for barnehagen. Chat og konkurranser med venner går nå via vår server i EU, med sterkere kryptering. Fremgang og stjerner beholdes.",
+  "pl": "Nowa nazwa: PicoFamilyKids. Tabliczka mnożenia i działania do 10, sprawdziany, ćwiczenia dopasowane do dziecka, nowa powtórka dla przedszkola. Czat i konkursy ze znajomymi przechodzą teraz przez nasz serwer w UE, z mocniejszym szyfrowaniem. Postępy i gwiazdki zostają."
  }
 }
