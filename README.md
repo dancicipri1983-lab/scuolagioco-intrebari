@@ -1,5 +1,7 @@
 # Întrebări ScuolaGioco
 
+**Tot ce se publică trebuie să fie potrivit clasei copilului: citește CLASE.md.**
+
 `pack.json` – pachetul de întrebări descărcat zilnic de aplicația ScuolaGioco. Personaje: PERSONAJE.md · Voci: VOCI.md, generate cu `python3 gen_audio.py`.
 
 Format: `b.<limbă>.<materie>` = listă de rânduri `clasa|întrebare|corect|greșit1|greșit2|greșit3`
