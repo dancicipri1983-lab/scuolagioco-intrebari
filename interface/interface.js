@@ -1940,26 +1940,6 @@
  window.vcReset=function(){if(!confirm(tx(1)))return;try{const c=(S.vc=S.vc||{});delete c.taken;delete c.tok;S.pid=null;try{myPid()}catch(e){}save();try{toast('✅')}catch(e){}setTimeout(()=>location.reload(),600)}catch(e){}};
  const _ip=invParents;invParents=function(){let h=_ip.apply(this,arguments);try{const c=S.vc||{};if(c.taken&&!c.tok)h+=`<div class="bar"><button class="big pri" onclick="vcReset()">${esc(tx(0))}</button></div>`}catch(e){}return h};
 }catch(e){}})();
-
-/* ChatGPT: original vector navigation icons; never alter Pico or exercise content. */
-(() => {
- const art={"🗺":["M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2z M9 3v16 M15 5v16","#4265c7"],"📚":["M4 4h5v16H4z M10 4h5v16h-5z M16 5l4-1 3 15-4 1z","#7551bd"],"🏆":["M7 3h10v8a5 5 0 0 1-10 0z M7 5H3v3a4 4 0 0 0 4 4 M17 5h4v3a4 4 0 0 1-4 4 M12 16v5 M8 21h8","#b36b16"],"🎒":["M7 7V5a5 5 0 0 1 10 0v2 M5 7h14v14H5z M8 14h8v4H8z","#16836e"],"🧭":["M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z M16 8l-2 6-6 2 2-6z","#367eac"],"🌳":["M12 2L5 11h4l-6 7h18l-6-7h4z M12 18v4","#32814e"],"🎮":["M7 7h10q4 0 5 9l-2 3-5-4H9l-5 4-2-3q1-9 5-9z M7 9v5 M4.5 11.5h5 M16 10h.1 M19 13h.1","#4265c7"],"⚙":["M9 3h6l1 3 3 1 2 5-2 3-3 1-1 5H9l-1-5-3-1-2-3 2-5 3-1z M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z","#7551bd"],"⭐":["M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z","#b36b16"],"🔊":["M3 9h4l5-5v16l-5-5H3z M16 8q5 4 0 8 M19 5q8 7 0 14","#16836e"],"🔒":["M5 10h14v11H5z M8 10V6a4 4 0 0 1 8 0v4 M12 14v3","#367eac"],"🏠":["M2 11l10-9 10 9 M5 9v12h14V9 M10 21v-7h4v7","#32814e"],"👤":["M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8z M4 21v-2a8 8 0 0 1 16 0v2z","#4265c7"],"🧪":["M9 3h6 M10 3v7L4 20h16l-6-10V3 M7 15h10","#7551bd"],"🌍":["M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z M2 12h20 M12 2q-10 10 0 20 M12 2q10 10 0 20","#b36b16"],"🎵":["M9 18V5l12-3v13 M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0 M21 15a3 3 0 1 1-6 0 3 3 0 0 1 6 0","#16836e"],"📖":["M12 5Q7 1 2 4v15q5-3 10 1 5-4 10-1V4q-5-3-10 1z M12 5v15","#367eac"],"✏":["M4 15L17 2l5 5L9 20l-7 2z M14 5l5 5","#32814e"],"🧮":["M4 3h16v18H4z M7 6h10v4H7z M7 14h2 M15 14h2 M7 18h2 M15 18h2","#4265c7"],"🎨":["M12 3a9 9 0 1 0 0 18h2q3 0 1-4t3-3q6 0 3-6t-9-5z M7 9h.1 M11 6h.1 M16 7h.1 M6 14h.1","#7551bd"],"🧠":["M12 5q-5-6-8 1-5 3-1 8-1 6 6 7l3-3 3 3q7-1 6-7 4-5-1-8-3-7-8-1z M12 5v13 M5 10l4 2 M19 10l-4 2","#b36b16"],"🎈":["M12 2a7 8 0 1 0 0 16 7 8 0 0 0 0-16z M12 18l-2 3h4z M12 21v2","#16836e"],"🧩":["M3 3h7q-2 5 2 5t2-5h7v7q-5-2-5 2t5 2v7h-7q2-5-2-5t-2 5H3z","#367eac"],"❤️":["M12 21L3 12Q-2 3 6 3q4 0 6 4 2-4 6-4 8 0 3 9z","#32814e"],"📊":["M3 3v18h18 M7 17v-5 M12 17V8 M17 17V4","#4265c7"],"🛡":["M12 2l9 4v6q0 6-9 10-9-4-9-10V6z M7 12l3 3 7-7","#7551bd"],"🔔":["M5 16h14l-2-4V8a5 5 0 0 0-10 0v4z M10 20h4","#b36b16"],"⏱":["M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z M12 6v6l4 2","#16836e"],"🔍":["M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14z M15 15l6 6","#367eac"],"❓":["M8 7q0-5 5-4 6 1 2 6l-3 3v2 M12 19h.1","#32814e"],"🔙":["M20 12H4 M10 5l-7 7 7 7","#4265c7"],"▶":["M7 3l15 9-15 9z","#7551bd"],"➕":["M12 4v16 M4 12h16","#b36b16"],"➖":["M4 12h16","#16836e"],"✖":["M5 5l14 14 M19 5L5 19","#367eac"],"➗":["M4 12h16 M12 5h.1 M12 19h.1","#32814e"]};
- const selectors='.sg-journey-button > span[aria-hidden="true"], .sg-play-art > b';
- function paint(){
-  app.querySelectorAll(selectors).forEach(el=>{
-   if(el.closest('.pico,.sg-materials-task,.sg-materials-baskets') || el.querySelector('img,svg') || el.classList.contains('pfk-nav-icon')) return;
-   const key=el.textContent.trim().replace(/\uFE0F/g,'');
-   const item=art[key]; if(!item) return;
-   const svg=document.createElementNS('http://www.w3.org/2000/svg','svg'); svg.setAttribute('viewBox','0 0 24 24'); svg.setAttribute('aria-hidden','true'); svg.setAttribute('focusable','false');
-   const path=document.createElementNS(svg.namespaceURI,'path'); path.setAttribute('d',item[0]); path.setAttribute('fill','none'); path.setAttribute('stroke','currentColor'); path.setAttribute('stroke-width','1.8'); path.setAttribute('stroke-linecap','round'); path.setAttribute('stroke-linejoin','round'); svg.append(path);
-   el.style.setProperty('--pfk-ink',item[1]); el.classList.add('pfk-nav-icon'); el.replaceChildren(svg);
-  });
- }
- const previous=show; show=function(...args){const result=previous.apply(this,args);paint();return result;};
- const previousHome=home; home=function(...args){const result=previousHome.apply(this,args);paint();return result;};
- paint();
-})();
-
 /* Claude 2026-12-06 – remedieri repetare (audit ChatGPT SRS-AUDIT-CHATGPT-2026-12-06):
    1) identitate stabilă a întrebării: materie + text COMPLET + răspuns + imagine (hash), fără trunchiere la 80 de caractere;
    2) o singură coadă activă pe întrebare: o greșeală o scoate din „repetare la distanță” (SRS) și o pune la „greșeli”;
