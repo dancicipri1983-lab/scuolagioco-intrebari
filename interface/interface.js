@@ -1959,3 +1959,42 @@
  const previousHome=home; home=function(...args){const result=previousHome.apply(this,args);paint();return result;};
  paint();
 })();
+
+/* Claude 2026-12-06 – remedieri repetare (audit ChatGPT SRS-AUDIT-CHATGPT-2026-12-06):
+   1) identitate stabilă a întrebării: materie + text COMPLET + răspuns + imagine (hash), fără trunchiere la 80 de caractere;
+   2) o singură coadă activă pe întrebare: o greșeală o scoate din „repetare la distanță” (SRS) și o pune la „greșeli”;
+   3) la recapitulare se folosește cheia originală (rk) și în SRS, deci cutia avansează chiar dacă textul s-a schimbat;
+   4) duelul nu mai intră în coada greșelilor;
+   5) recapitularea nu mai arată aceeași întrebare de două ori (prioritate: greșelile); doar întrebările din limba curentă.
+   Migrare o singură dată (S.srsV=2): cheile vechi se recalculează din datele salvate; dublurile se unesc, nimic nu se pierde. */
+(function(){try{
+ if(typeof misRecord!=='function'||typeof srsRecord!=='function'||typeof misSer!=='function')return;
+ const h53=(str,seed=0)=>{let h1=0xdeadbeef^seed,h2=0x41c6ce57^seed;for(let i=0,ch;i<str.length;i++){ch=str.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677)}
+  h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);return (4294967296*(2097151&h2)+(h1>>>0)).toString(36)};
+ const key2=q=>'v2|'+String(q&&q.sid||'')+'|'+h53(String(q&&q.q||'')+'\u0001'+String(q&&q.a||'')+'\u0001'+String(q&&q.vis||''));
+ misKey=function(q){return key2(q)};
+ const lang=()=>S.lang||LC;
+ const _ser=misSer;misSer=function(q){const o=_ser.apply(this,arguments);try{o.l=lang()}catch(e){}return o};
+ /* migrare */
+ try{if((S.srsV|0)<2){const mis=[],srs=[],seen=new Map();
+   for(const m of (S.mis||[])){if(!m||!m.d)continue;const k=key2(m.d);const o=seen.get(k);if(o){o.c=Math.min(o.c||0,m.c||0);o.due=Math.min(o.due,m.due);continue}const n=Object.assign({},m,{k});seen.set(k,n);mis.push(n)}
+   const sk=new Map();for(const m of (S.srs||[])){if(!m||!m.d)continue;const k=key2(m.d);if(seen.has(k))continue;const o=sk.get(k);if(o){o.b=Math.min(o.b||0,m.b||0);o.due=Math.min(o.due,m.due);continue}const n=Object.assign({},m,{k});sk.set(k,n);srs.push(n)}
+   S.mis=mis;S.srs=srs;S.srsV=2;save()}}catch(e){}
+ const okLang=m=>!m.d||!m.d.l||m.d.l===lang();
+ /* greșeli: fără duel; după o greșeală acceptată, întrebarea iese din SRS */
+ const _mr=misRecord;misRecord=function(q,ok,kind){if(kind==='duel')return;const r=_mr.apply(this,arguments);
+  try{if(!ok&&q){const k=q.rk||misKey(q);if((S.mis||[]).some(x=>x.k===k)&&(S.srs||[]).some(x=>x.k===k)){S.srs=S.srs.filter(x=>x.k!==k);save()}}}catch(e){}return r};
+ /* SRS: cheia originală la recapitulare; nu adaugă ce e deja la greșeli */
+ srsRecord=function(q,ok,kind){try{S.srs=S.srs||[];const k=q.rk||misKey(q);const DAY=864e5;let m=S.srs.find(x=>x.k===k);
+  if(kind==='rev'){if(m){if(ok){m.b++;if(m.b>=SRS_DAYS.length)S.srs=S.srs.filter(x=>x!==m);else m.due=Date.now()+SRS_DAYS[m.b]*DAY}else S.srs=S.srs.filter(x=>x!==m);save()}return}
+  if(!srsOk(q,kind))return;if(!ok){if(m){S.srs=S.srs.filter(x=>x!==m);save()}return}
+  if(!m&&!(S.mis||[]).some(x=>x.k===k)){S.srs.push({k,d:misSer(q),b:0,due:Date.now()+SRS_DAYS[0]*DAY});if(S.srs.length>300)S.srs.splice(0,S.srs.length-300);save()}}catch(e){}};
+ /* recapitularea: greșelile întâi, fără dubluri, doar limba curentă */
+ const misOnly=()=>(S.mis||[]).filter(m=>m.due<=Date.now()&&m.d&&m.d.opts&&okLang(m));
+ const srsOnly=()=>{const mk=new Set((S.mis||[]).map(x=>x.k));return(S.srs||[]).filter(m=>m.due<=Date.now()&&m.d&&m.d.opts&&okLang(m)&&!mk.has(m.k))};
+ srsDue=srsOnly;misDue=function(){return misOnly().concat(srsOnly())};
+ revStart=function(){const mis=misOnly(),sr=srsOnly();if(!mis.length&&!sr.length){toast('🎉 '+t('rev_done'));home();return}
+  const seen=new Set(),list=[];for(const m of shuffle(mis.slice()).slice(0,6).concat(shuffle(sr.slice()))){if(seen.has(m.k))continue;seen.add(m.k);list.push(Object.assign({},m.d,{rk:m.k,opts:shuffle(m.d.opts.slice())}));if(list.length>=10)break}
+  start('mix',{list,kind:'rev',title:'🔁 '+t(sr.length?'srs_t':'rev_t'),again:'revStart()',extra:{col:'#06d6a0'}})};
+ window.__srsKey=key2; /* pentru teste */
+}catch(e){}})();
