@@ -11,3 +11,8 @@
 - Întrebare: „Quanto fa?” · 94 − 83 = ?
 - Răspuns considerat corect: 11 · variante: 9, 13, 12, 11
 - Părere: răspunsul e CORECT. Scăderea cu numere până la 100 fără împrumut face parte din programa clasei a 2-a, deci e potrivită. Dacă se dorește mai ușor, generatorul ar putea folosi la început numere mai mici (de ex. descăzut sub 50), dar nu e necesar.
+
+## 2026-12-06 · it · mat (clasa 2) · motiv: nepotrivită pentru vârstă
+- Întrebare: „Sul pullman ci sono 25 persone. Ne scendono 19. Quante restano?” (problemă cu text)
+- Răspuns considerat corect: 6 · variante: 7, 44, 6, 5
+- Părere: răspunsul e CORECT (25 − 19 = 6; 44 e suma, o capcană bună). Scăderea până la 100 cu împrumut face parte din programa clasei a 2-a în Italia, deci e potrivită. Opțional, generatorul ar putea evita împrumutul la primele probleme ale nivelului (de ex. 25 − 13), dar nu e o eroare.
