@@ -15,3 +15,8 @@ Vârste orientative (Italia): clasa 0 = grădiniță 4–6 ani · clasa 1 ≈ 6 
 - **Educație rutieră**: la clasele 1–3 doar semafor, trecerea străzii, centură, cască, autobuz și haine vizibile; indicatoarele abia de la clasa 3–4.
 - **Explicațiile** („De ce?”, Tutor Pico, Întreabă-l pe Pico) folosesc cuvintele pe care le înțelege copilul din clasa întrebării.
 - **Texte și povești**: vocabularul și lungimea pe măsura clasei (clasa 1: 3–5 propoziții foarte scurte); la clasele mici răspunsul la întrebări e scris clar în text.
+
+## Italia: ce se învață în fiecare clasă
+- Ca orientare (link dat de Cipri): https://risorseperinsegnanti.it/programmazioni – programări anuale pe clase și materii (grădiniță 3–5 ani, primaria clasele 1–5, secondaria di I grado clasele 1–3; italiano, matematica, scienze, storia, geografia, inglese, tecnologia, musica, arte, educazione fisica, educazione civica, religione). Lista și descrierile se citesc liber; descărcarea cere cont.
+- Programările de acolo sunt generate automat (cu AI) după DM 221/2025, deci NU sunt sursă oficială: faptele și temele se verifică la sursa oficială (Indicazioni Nazionali – DM 221/2025, și DM 254/2012 pentru clasele care încă le urmează) și în programe/IT.json.
+- Regula de bază: o întrebare de clasa X folosește doar ce s-a învățat până la sfârșitul clasei X (de preferat ce s-a învățat deja în prima parte a anului).
