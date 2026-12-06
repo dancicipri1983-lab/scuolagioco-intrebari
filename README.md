@@ -1,6 +1,6 @@
 # PicoFamilyKids + PicoFamily – versiune de test / versione di prova / test version
 
-PicoFamilyKids 13.6 (design nou, test) · PicoFamily 11.4 (8 limbi / 8 lingue / 8 languages) (părinte / genitore / parent)
+PicoFamilyKids 13.7 (Cerul lui Pico, test) · PicoFamily 11.4 (8 limbi / 8 lingue / 8 languages) (părinte / genitore / parent)
 
 ## 🇷🇴 Română
 
