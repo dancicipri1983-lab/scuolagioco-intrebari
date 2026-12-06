@@ -1434,6 +1434,7 @@
   pl:{h100:'Do 100',pyt:'Tabliczka mnożenia',t:'Tabliczki',sub:'+ − × : do 100',op:'Wybierz działanie',num:'Wybierz tabliczkę',all:'Wszystkie',learn:'📖 Ucz się',prac:'✏️ Ćwicz',of:'z',res:'Wynik',again:'🔁 Jeszcze raz',err:'🔁 Ćwicz błędy',ok:'Dobrze',home:'Tabliczki',tbl:'Tabliczka'}};
  const tx=k=>(TX[LC]||TX.en)[k];
  const OPS=[['+','➕'],['−','➖'],['×','✖️'],[':','➗']];
+ const preschool=()=>(S.cls|0)===0||(typeof window.sgGrade==='function'&&(window.sgGrade()||[])[0]==='zer');
  let TB={op:'×',n:2,qs:[],i:0,sc:0,bad:[]};
  /* până la 100: + și − cu numere până la 100; × și : toată tabla 10×10 */
  function f100(op){if(op==='+'){const a=R(1,99);const b=R(1,100-a);return{a,b,r:a+b}}if(op==='−'){const a=R(2,100);const b=R(1,a-1);return{a,b,r:a-b}}const x=R(1,10),y=R(1,10);if(op==='×')return{a:x,b:y,r:x*y};return{a:x*y,b:x,r:y}}
@@ -1441,7 +1442,7 @@
  function fact(op,n,k){if(op==='+')return{a:n,b:k,r:n+k};if(op==='−')return{a:n+k,b:n,r:k};if(op==='×')return{a:n,b:k,r:n*k};return{a:n*k,b:n,r:k}}
  const txt=(op,f)=>`${f.a} ${op} ${f.b}`;
  function opts(r){const s=new Set([r]);const c=[r-1,r+1,r-2,r+2,r+10,r-10,r*2,Math.round(r/2)].filter(x=>x>=0&&x!==r);for(const x of shuffle(c)){if(s.size>=4)break;s.add(x)}while(s.size<4)s.add(R(0,r+12));return shuffle([...s])}
- window.tbHome=function(){let h=backBar('🔢 '+tx('t'),'home()')+`<div class="card"><div class="lbl" style="margin-top:0">${esc(tx('op'))}</div><div class="grid2" style="grid-template-columns:repeat(4,1fr)">`+
+ window.tbHome=function(){if(preschool())return home();let h=backBar('🔢 '+tx('t'),'home()')+`<div class="card"><div class="lbl" style="margin-top:0">${esc(tx('op'))}</div><div class="grid2" style="grid-template-columns:repeat(4,1fr)">`+
   OPS.map(([o,e])=>`<button class="big ${TB.op===o?'pri':''}" style="font-size:26px" onclick="tbOp('${o}')">${e}</button>`).join('')+`</div><div class="lbl">${esc(tx('num'))}</div><div class="grid2" style="grid-template-columns:repeat(5,1fr)">`+
   [1,2,3,4,5,6,7,8,9,10].map(n=>`<button class="big ${TB.n===n?'pri':''}" style="font-size:22px" onclick="tbNum(${n})">${n}</button>`).join('')+`</div><button class="big ${TB.n===0?'pri':''}" style="width:100%;margin-top:6px" onclick="tbNum(0)">🎲 ${esc(tx('all'))}</button><button class="big ${TB.n===100?'pri':''}" style="width:100%;margin-top:6px" onclick="tbNum(100)">💯 ${esc(tx('h100'))}</button></div>`;
   if(TB.n===100){if(TB.op==='×'||TB.op===':')h+=`<div class="card"><h2 style="margin:0 0 6px">${esc(tx('pyt'))}</h2><div style="display:grid;grid-template-columns:repeat(11,1fr);gap:2px;font-size:13px;font-weight:700;text-align:center">`+[0,1,2,3,4,5,6,7,8,9,10].map(i=>[0,1,2,3,4,5,6,7,8,9,10].map(j=>{const v=i&&j?i*j:(i||j||'×');const hd=!i||!j;return `<div style="padding:3px 0;border-radius:4px;${hd?'background:var(--pri,#ffd166);':''}">${v}</div>`}).join('')).join('')+'</div></div>'}
@@ -1449,7 +1450,7 @@
    [1,2,3,4,5,6,7,8,9,10].map(k=>{const f=fact(TB.op,TB.n,k);return `<div>${txt(TB.op,f)} = <span style="color:var(--ok,#2a9d8f)">${f.r}</span></div>`}).join('')+'</div></div>'}
   h+=`<div class="bar"><button class="big pri" onclick="tbStart()">${esc(tx('prac'))}</button></div>`;show(h,'tbh')};
  window.tbOp=o=>{TB.op=o;tbHome()};window.tbNum=n=>{TB.n=n;tbHome()};
- window.tbStart=function(list){TB.qs=list||shuffle([1,2,3,4,5,6,7,8,9,10]).map(k=>{const op=TB.op;if(TB.n===100){const f=f100(op);return{q:txt(op,f),a:f.r,o:opts(f.r)}}const n=TB.n||R(1,10);const f=fact(op,n,TB.n?k:R(1,10));return{q:txt(op,f),a:f.r,o:opts(f.r)}});TB.i=0;TB.sc=0;TB.bad=[];tbQ()};
+ window.tbStart=function(list){if(preschool())return home();TB.qs=list||shuffle([1,2,3,4,5,6,7,8,9,10]).map(k=>{const op=TB.op;if(TB.n===100){const f=f100(op);return{q:txt(op,f),a:f.r,o:opts(f.r)}}const n=TB.n||R(1,10);const f=fact(op,n,TB.n?k:R(1,10));return{q:txt(op,f),a:f.r,o:opts(f.r)}});TB.i=0;TB.sc=0;TB.bad=[];tbQ()};
  function tbQ(){const q=TB.qs[TB.i];if(!q){tbEnd();return}show(backBar('🔢 '+tx('t'),'tbHome()')+`<div class="note" style="text-align:center">${TB.i+1} / ${TB.qs.length}</div><div class="card" style="text-align:center"><div style="font-size:44px;font-weight:800;margin:14px 0">${esc(q.q)} = ?</div><div class="grid2">`+q.o.map(x=>`<button class="big" style="font-size:28px" onclick="tbAns(${x})">${x}</button>`).join('')+'</div></div>','tb');}
  window.tbAns=function(x){const q=TB.qs[TB.i];const ok=x===q.a;if(ok){TB.sc++;try{tone([[660,.08],[880,.12]])}catch(e){}}else{TB.bad.push(q);try{tone([[300,.15]],'sawtooth')}catch(e){}}
   const c=document.querySelector('.card');if(c)c.insertAdjacentHTML('beforeend',`<div style="font-size:26px;margin-top:10px;font-weight:700">${ok?'✅':'❌'} ${esc(q.q)} = ${q.a}</div>`);document.querySelectorAll('.card .big').forEach(b=>b.disabled=true);
@@ -1460,7 +1461,7 @@
   if(TB.bad.length)h+=`<div class="card">`+TB.bad.map(q=>`<div style="font-size:20px;padding:4px 0">❌ ${esc(q.q)} = <b>${q.a}</b></div>`).join('')+'</div>';
   h+=`<div class="bar">${TB.bad.length?`<button class="big pri" onclick="tbRetry()">${esc(tx('err'))}</button>`:''}<button class="big ${TB.bad.length?'':'pri'}" onclick="tbStart()">${esc(tx('again'))}</button></div>`;show(h,'tb')}
  window.tbRetry=()=>tbStart(shuffle(TB.bad.map(q=>Object.assign({},q,{o:opts(q.a)}))));
- const _home=home;home=function(){_home.apply(this,arguments);try{if((S.cls|0)<1)return;const anchor=document.querySelector('.vfbtn')||document.querySelector('.revbtn')||document.querySelector('.worldbtn');if(!anchor||document.querySelector('.tbbtn'))return;
+ const _home=home;home=function(){_home.apply(this,arguments);try{if((S.cls|0)<1)return;const anchor=document.querySelector('.vfbtn')||document.querySelector('.revbtn')||document.querySelector('.worldbtn');if(!anchor||document.querySelector('.tbbtn')||preschool())return;
   anchor.insertAdjacentHTML('afterend',`<button class="worldbtn tbbtn" onclick="tbHome()"><span class="wbic">🔢</span><span><div class="nm">${esc(tx('t'))}</div><div class="lv">${esc(tx('sub'))}</div></span><span class="wbarrow">➜</span></button>`)}catch(e){}};
  const _ob=window.onBack;window.onBack=function(){if(screen==='tb'){tbHome();return true}if(screen==='tbh'){home();return true}return _ob?_ob():false};
 }catch(e){}})();
@@ -1634,7 +1635,11 @@
   show(back()+`<div class="note center">${QZ.i+1} / ${QZ.qs.length}</div><div class="card center">${q.vis||''}<div style="font-size:24px;font-weight:800;margin:10px 0">${esc(q.q)}</div><div class="grid2">${q.o.map((x,i)=>`<button class="big acopt" style="font-size:${q.big?40:22}px" onclick="acAns(${i})">${esc(x)}</button>`).join('')}</div><div id="acfb"></div></div>`,'acq')}
  window.acAns=function(i){const q=QZ.qs[QZ.i];const b=[...document.querySelectorAll('.acopt')];b.forEach(x=>x.disabled=true);const good=q.o[i]===q.a;
   if(good){QZ.sc++;ok();b[i].classList.add('ok')}else{ko();b[i].classList.add('ko');const c=q.o.indexOf(q.a);if(b[c])b[c].classList.add('ok')}
-  const fb=document.getElementById('acfb');if(fb&&q.x)fb.innerHTML=`<div class="note" style="margin-top:8px">💡 ${esc(q.x)}</div>`;QZ.i++;setTimeout(qShow,good?900:(q.x?2600:1700))};
+  const fb=document.getElementById('acfb');QZ.i++;
+  /* după greșeală sau explicație: nu trece singur mai departe; copilul apasă când a terminat de citit/ascultat */
+  if(!good||q.x){if(fb)fb.innerHTML=(q.x?`<div class="note" style="margin-top:8px">💡 ${esc(q.x)}</div>`:'')+`<div class="bar"><button class="big pri" onclick="acNext()">${esc(t('next_btn'))}</button></div>`;return}
+  setTimeout(qShow,900)};
+ window.acNext=()=>qShow();
  const opts=(a,pool)=>shuffle([a].concat(shuffle(pool.filter(x=>x!==a)).slice(0,3)));
 
  /* ---------- ceasul ---------- */
@@ -1649,10 +1654,10 @@
   if(k===1){const i=R(0,6);return{q:tx('before',{d:dn[i]}),vis:'<div style="font-size:44px">📅</div>',a:dn[(i+6)%7],o:opts(dn[(i+6)%7],dn)}}
   if(k===2&&cls()>=1){const i=R(0,11);return{q:tx('mafter',{m:mn[i]}),vis:'<div style="font-size:44px">🗓️</div>',a:mn[(i+1)%12],o:opts(mn[(i+1)%12],mn)}}
   return{q:tx('week'),vis:'<div style="font-size:44px">📅</div>',a:'7',o:opts('7',['5','6','8','10','12'])}}
- window.acClock=function(){const qs=[...Array(10)].map((_,i)=>i%3===2?calQ():clockQ());quiz(tx('clock'),qs,'acClock()')};
+ window.acClock=function(){const qs=[...Array(cls()<1?6:10)].map((_,i)=>i%3===2&&cls()>=1?calQ():clockQ());quiz(tx('clock'),qs,'acClock()')};
 
  /* ---------- logică ---------- */
- window.acLogic=function(){show(back()+`<div class="acgrid"><button class="actile" onclick="acMaze()"><span>🌀</span>${esc(tx('maze'))}</button><button class="actile" onclick="acSudoku()"><span>🔢</span>${esc(tx('sudoku'))}</button><button class="actile" onclick="acOdd()"><span>🔍</span>${esc(tx('odd'))}</button><button class="actile" onclick="acSeq()"><span>➡️</span>${esc(tx('seq'))}</button></div>`,'ach')};
+ window.acLogic=function(){show(back()+`<div class="acgrid"><button class="actile" onclick="acMaze()"><span>🌀</span>${esc(tx('maze'))}</button>${cls()>=1?`<button class="actile" onclick="acSudoku()"><span>🔢</span>${esc(tx('sudoku'))}</button>`:''}<button class="actile" onclick="acOdd()"><span>🔍</span>${esc(tx('odd'))}</button><button class="actile" onclick="acSeq()"><span>➡️</span>${esc(tx('seq'))}</button></div>`,'ach')};
  const CAT=[['🐶','🐱','🐭','🐰','🦊','🐻','🐼','🐨','🐯','🦁'],['🍎','🍌','🍇','🍓','🍒','🍐','🍑','🍍','🥝','🍋'],['🚗','🚕','🚌','🚓','🚑','🚒','🚜','🚲','🛵','🚂'],['⚽','🏀','🏈','⚾','🎾','🏐','🏓','🏸'],['🥕','🥦','🌽','🥒','🍆','🥔','🧅','🫑'],['🌲','🌵','🌴','🌳','🌻','🌷','🌹','🍀']];
  window.acOdd=function(){const qs=[...Array(8)].map(()=>{const [A,B]=shuffle(CAT.slice());const g=shuffle(A.slice()).slice(0,3);const x=pick(B);return{q:tx('oddq'),a:x,o:shuffle(g.concat([x])),big:1}});quiz(tx('odd'),qs,'acOdd()')};
  function seqQ(){const c=cls();const k=c<=1?R(0,1):R(0,3);
