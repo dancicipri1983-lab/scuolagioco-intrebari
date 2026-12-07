@@ -1,6 +1,6 @@
 # PicoFamilyKids + PicoFamily – versiune de test / versione di prova / test version
 
-PicoFamilyKids 14.0 (muzică: imagini + sunete instrumente, pauză cu buton ⏸, grafică etapa 1, pauză la explicații, repetare pe limbi, Cerul lui Pico – test) · PicoFamily 11.4 (8 limbi / 8 lingue / 8 languages) (părinte / genitore / parent)
+PicoFamilyKids 14.1 (explicații pe clase, muzică: imagini + sunete instrumente, pauză cu buton ⏸, grafică etapa 1, pauză la explicații, repetare pe limbi, Cerul lui Pico – test) · PicoFamily 11.4 (8 limbi / 8 lingue / 8 languages) (părinte / genitore / parent)
 
 ## 🇷🇴 Română
 
