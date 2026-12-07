@@ -1,16 +1,16 @@
 {
- "vc": 93,
- "vn": "13.6",
+ "vc": 98,
+ "vn": "14.1",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamilyKids.apk",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "n": {
-  "ro": "Design nou: pictograme colorate și animate (se pot opri din Zona părinților). Repetarea greșelilor mai precisă. Memorie mai potrivită pentru clasa a II-a; la grădiniță fără tabla înmulțirii și Sudoku. Grup de prieteni prin cod QR.",
-  "it": "Nuovo design: icone colorate e animate (si possono fermare nell’Area genitori). Ripasso degli errori più preciso. Memory più adatto alla seconda; all’infanzia niente tabelline e Sudoku. Gruppo di amici con codice QR.",
-  "en": "New design: colourful animated icons (can be turned off in the Parents area). More accurate mistake review. Memory better suited to Year 2; no times tables or Sudoku in kindergarten. Friends group by QR code.",
-  "es": "Nuevo diseño: iconos de colores y animados (se pueden desactivar en la zona de padres). Repaso de errores más preciso. Memoria más adecuada para 2.º; en infantil sin tablas ni Sudoku. Grupo de amigos con código QR.",
-  "fr": "Nouveau design : icônes colorées et animées (désactivables dans l’espace parents). Révision des erreurs plus précise. Memory mieux adapté au CE1 ; en maternelle, pas de tables ni de Sudoku. Groupe d’amis par code QR.",
-  "de": "Neues Design: bunte, animierte Symbole (im Elternbereich abschaltbar). Genauere Fehlerwiederholung. Memory passender für die 2. Klasse; im Kindergarten kein Einmaleins und kein Sudoku. Freundesgruppe per QR-Code.",
-  "nb": "Nytt design: fargerike, animerte ikoner (kan slås av i foreldreområdet). Mer presis repetisjon av feil. Memory bedre tilpasset 2. trinn; i barnehagen ingen gangetabell eller Sudoku. Vennegruppe med QR-kode.",
-  "pl": "Nowy wygląd: kolorowe, animowane ikony (można je wyłączyć w strefie rodzica). Dokładniejsza powtórka błędów. Memory lepiej dopasowane do 2. klasy; w przedszkolu bez tabliczki mnożenia i Sudoku. Grupa znajomych przez kod QR."
+  "ro": "Cerul lui Pico: hartă cu portal, poiana merelor și constelația. Grafică nouă la întrebări. Explicații pe măsura clasei, cu desene; pauză cu degetul sau cu butonul ⏸. Muzică: imagini și sunete pentru instrumente. Repetarea greșelilor separat pe limbi.",
+  "it": "Il cielo di Pico: mappa con portale, prato delle mele e costellazione. Nuova grafica delle domande. Spiegazioni adatte alla classe, con disegni; pausa col dito o col pulsante ⏸. Musica: immagini e suoni degli strumenti. Ripasso degli errori separato per lingua.",
+  "en": "Pico’s Sky: map with a portal, apple meadow and constellation. New look for questions. Explanations suited to each year, with drawings; pause with your finger or the ⏸ button. Music: pictures and sounds of instruments. Mistake review kept separate per language.",
+  "es": "El cielo de Pico: mapa con portal, prado de las manzanas y constelación. Nuevo aspecto de las preguntas. Explicaciones adaptadas al curso, con dibujos; pausa con el dedo o con el botón ⏸. Música: imágenes y sonidos de instrumentos. Repaso de errores separado por idioma.",
+  "fr": "Le ciel de Pico : carte avec portail, pré aux pommes et constellation. Nouveau look des questions. Explications adaptées à la classe, avec dessins ; pause avec le doigt ou le bouton ⏸. Musique : images et sons des instruments. Révision des erreurs séparée par langue.",
+  "de": "Picos Himmel: Karte mit Portal, Apfelwiese und Sternbild. Neues Aussehen der Fragen. Erklärungen passend zur Klasse, mit Zeichnungen; Pause mit dem Finger oder der Taste ⏸. Musik: Bilder und Klänge der Instrumente. Fehlerwiederholung getrennt nach Sprache.",
+  "nb": "Picos himmel: kart med portal, epleeng og stjernebilde. Nytt utseende på spørsmålene. Forklaringer tilpasset trinnet, med tegninger; pause med fingeren eller ⏸-knappen. Musikk: bilder og lyder av instrumenter. Repetisjon av feil holdes adskilt per språk.",
+  "pl": "Niebo Pica: mapa z portalem, jabłkowa łąka i gwiazdozbiór. Nowy wygląd pytań. Wyjaśnienia dopasowane do klasy, z rysunkami; pauza palcem lub przyciskiem ⏸. Muzyka: obrazki i dźwięki instrumentów. Powtórka błędów osobno dla każdego języka."
  }
 }
