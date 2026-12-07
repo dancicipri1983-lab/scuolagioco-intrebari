@@ -30,9 +30,13 @@
   [
    "Programe noi pentru liceu (OM 6930/2025, 3224/2026, 3716/2026) – de la clasa a IX-a în 2026-2027",
    "https://www.edu.ro/node/8622"
+  ],
+  [
+   "Programe pentru clasele X–XII (OMEC 4106/09.06.2026, M.Of. 598 bis/22.07.2026) – aplicare pe generații: X 2027-2028, XI 2028-2029, XII 2029-2030",
+   "https://www.edu.ro/"
   ]
  ],
- "note": "Liceul are programe noi începând cu clasa a IX-a din 2026-2027; clasele X–XII urmează încă programele vechi. Pentru liceu: trunchiul comun (profil real/uman).",
+ "note": "Liceul are programe noi pe generații: clasa a IX-a din 2026-2027 (OM 6930/2025 și următoarele), apoi a X-a din 2027-2028, a XI-a din 2028-2029, a XII-a din 2029-2030 (OMEC 4106/2026). Elevii care au început liceul înainte de 2026-2027 continuă cu programele vechi. Pentru liceu: trunchiul comun (profil real/uman).",
  "subj": {
   "mat": "Matematică",
   "lm": "Limba și literatura română",
@@ -274,6 +278,39 @@
    "civ": "filosofie"
   }
  },
- "v": 1,
- "updated": "2026-12-01"
+ "v": 2,
+ "updated": "2026-12-07",
+ "vers": {
+  "start": 2026,
+  "new": "RO26",
+  "old": "ROV",
+  "stages": {
+   "liceu": [
+    "c9",
+    "c10",
+    "c11",
+    "c12"
+   ]
+  },
+  "all": {
+   "preșcolar": "ROV",
+   "primar": "ROV",
+   "gimnaziu": "ROV"
+  },
+  "lab": {
+   "RO26": {
+    "it": "Nuovi programmi per il liceo (dal 2026/27, per generazioni)",
+    "ro": "Programe noi de liceu (din 2026-2027, pe generații)",
+    "en": "New upper-secondary curricula (from 2026/27, by cohort)"
+   },
+   "ROV": {
+    "it": "Programmi scolastici in vigore (precedenti)",
+    "ro": "Programele școlare în vigoare (cele anterioare)",
+    "en": "Current (previous) curricula"
+   }
+  },
+  "tv": {
+   "ROV": {}
+  }
+ }
 }
