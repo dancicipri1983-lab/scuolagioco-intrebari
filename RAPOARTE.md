@@ -16,3 +16,7 @@
 - Întrebare: „Sul pullman ci sono 25 persone. Ne scendono 19. Quante restano?” (problemă cu text)
 - Răspuns considerat corect: 6 · variante: 7, 44, 6, 5
 - Părere: răspunsul e CORECT (25 − 19 = 6; 44 e suma, o capcană bună). Scăderea până la 100 cu împrumut face parte din programa clasei a 2-a în Italia, deci e potrivită. Opțional, generatorul ar putea evita împrumutul la primele probleme ale nivelului (de ex. 25 − 13), dar nu e o eroare.
+
+## 2026-12-12 · ro (toate limbile) · t_ocean (clasa 4) · Tutor Pico
+- Întrebare: „Cam ce parte din suprafața Pământului este acoperită de oceane?” · răspuns: Aproximativ 70%
+- Părere: răspunsul e corect, dar procentele se învață abia în clasele 6–8 (CLASE.md) – prea grea pentru clasa 4. Ar putea fi mutată la clasa 6 sau formulată „mai mult de jumătate / cam două treimi”.
