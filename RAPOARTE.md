@@ -20,3 +20,15 @@
 ## 2026-12-12 · ro (toate limbile) · t_ocean (clasa 4) · Tutor Pico
 - Întrebare: „Cam ce parte din suprafața Pământului este acoperită de oceane?” · răspuns: Aproximativ 70%
 - Părere: răspunsul e corect, dar procentele se învață abia în clasele 6–8 (CLASE.md) – prea grea pentru clasa 4. Ar putea fi mutată la clasa 6 sau formulată „mai mult de jumătate / cam două treimi”.
+
+## 2026-12-13 · ro (toate limbile) · t_football (clasa 5) · Tutor Pico
+- Întrebare: „În ce an s-a jucat primul Campionat Mondial de fotbal?” · răspuns: 1930
+- Părere: răspunsul e corect, dar un an de ținut minte care nu e „foarte important” – prea grea pentru clasa 5 (CLASE.md). Ar putea fi mutată la clasa 6–8.
+
+## 2026-12-13 · ro (toate limbile) · t_dino (clasa 5) · Tutor Pico
+- Întrebare: „În ce perioadă a trăit Tyrannosaurus rex?” · răspuns: Cretacic
+- Părere: răspunsul e corect, dar perioadele geologice (Cretacic, Jurasic, Triasic) nu se învață la clasa 5 – prea grea pentru clasa 5. Ar putea fi mutată la clasa 6–8.
+
+## 2026-12-13 · ro (toate limbile) · t_volcano (clasa 5) · Tutor Pico
+- Întrebare: „În ce an a distrus Vezuviul orașul Pompei?” · răspuns: 79 d.Hr.
+- Părere: răspunsul e corect; anul 79 poate fi greu pentru clasa 5 (doar ani foarte importanți). De luat în calcul mutarea la clasa 6.
