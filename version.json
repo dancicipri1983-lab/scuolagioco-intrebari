@@ -1,16 +1,16 @@
 {
- "vc": 100,
- "vn": "14.3",
+ "vc": 101,
+ "vn": "14.4",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamilyKids.apk",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "n": {
-  "ro": "„Scrie cu degetul” spune din nou dacă ai scris bine litera. Mesaj clar după fiecare literă. Pico arată adunarea pas cu pas. „Seară împreună” arată din nou desenul întrebării. Explicațiile de la împărțire încap pe ecran.",
-  "it": "«Scrivi col dito» dice di nuovo se hai scritto bene la lettera. Messaggio chiaro dopo ogni lettera. Pico mostra l’addizione passo passo. «Sera insieme» mostra di nuovo il disegno della domanda. Le spiegazioni della divisione stanno nello schermo.",
-  "en": "“Write with your finger” tells you again whether you wrote the letter well. Clear message after each letter. Pico shows addition step by step. “Evening together” shows the question’s picture again. Division explanations fit on the screen.",
-  "es": "«Escribe con el dedo» vuelve a decir si escribiste bien la letra. Mensaje claro después de cada letra. Pico muestra la suma paso a paso. «Noche juntos» vuelve a mostrar el dibujo de la pregunta. Las explicaciones de la división caben en la pantalla.",
-  "fr": "« Écris avec le doigt » dit à nouveau si tu as bien écrit la lettre. Message clair après chaque lettre. Pico montre l’addition pas à pas. « Soirée ensemble » montre de nouveau le dessin de la question. Les explications de la division tiennent dans l’écran.",
-  "de": "„Schreib mit dem Finger“ sagt wieder, ob du den Buchstaben gut geschrieben hast. Klare Meldung nach jedem Buchstaben. Pico zeigt das Addieren Schritt für Schritt. „Abend zusammen“ zeigt wieder das Bild der Frage. Erklärungen zum Teilen passen auf den Bildschirm.",
-  "nb": "«Skriv med fingeren» sier igjen om du skrev bokstaven riktig. Tydelig melding etter hver bokstav. Pico viser addisjon steg for steg. «Kveld sammen» viser bildet til spørsmålet igjen. Forklaringene på deling får plass på skjermen.",
-  "pl": "„Pisz palcem” znowu mówi, czy dobrze napisałeś literę. Jasny komunikat po każdej literze. Pico pokazuje dodawanie krok po kroku. „Wieczór razem” znowu pokazuje obrazek pytania. Wyjaśnienia dzielenia mieszczą się na ekranie."
+  "ro": "Mai multă siguranță: grupurile noi au coduri de 10 caractere, concursurile de 8, iar mesajele între doi prieteni sunt criptate doar pentru ei. Codurile vechi merg în continuare.",
+  "it": "Più sicurezza: i nuovi gruppi hanno codici di 10 caratteri, le gare di 8, e i messaggi tra due amici sono cifrati solo per loro. I vecchi codici funzionano ancora.",
+  "en": "More security: new groups get 10-character codes, contests 8, and messages between two friends are encrypted just for them. Old codes still work.",
+  "es": "Más seguridad: los grupos nuevos tienen códigos de 10 caracteres, los concursos de 8, y los mensajes entre dos amigos se cifran solo para ellos. Los códigos antiguos siguen funcionando.",
+  "fr": "Plus de sécurité : les nouveaux groupes ont des codes de 10 caractères, les concours de 8, et les messages entre deux amis sont chiffrés pour eux seuls. Les anciens codes fonctionnent toujours.",
+  "de": "Mehr Sicherheit: Neue Gruppen bekommen 10-stellige Codes, Wettbewerbe 8-stellige, und Nachrichten zwischen zwei Freunden sind nur für sie verschlüsselt. Alte Codes funktionieren weiter.",
+  "nb": "Mer sikkerhet: nye grupper får koder på 10 tegn, konkurranser 8, og meldinger mellom to venner krypteres bare for dem. Gamle koder virker fortsatt.",
+  "pl": "Więcej bezpieczeństwa: nowe grupy mają kody 10-znakowe, konkursy 8-znakowe, a wiadomości między dwojgiem przyjaciół są szyfrowane tylko dla nich. Stare kody nadal działają."
  }
 }
