@@ -30,9 +30,29 @@
   [
    "Programmes du cycle 4 et du lycée (Bulletin officiel)",
    "https://www.education.gouv.fr/programmes-scolaires-de-la-maternelle-au-lycee"
+  ],
+  [
+   "Programmes de français et de mathématiques du cycle 4 (arrêté du 18 février 2026, BO n°10 du 5 mars 2026) : 5e en 2026, 4e en 2027, 3e en 2028",
+   "https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A"
+  ],
+  [
+   "Programmes d'EPS et d'histoire-géographie des cycles 2 et 3 (arrêté du 22 avril 2026, BO n°22 du 28 mai 2026) : CP et CM1 en 2026, CE1, CE2, CM2 et 6e en 2027",
+   "https://www.education.gouv.fr/bo/2026/Hebdo22/MENE2608631A"
+  ],
+  [
+   "Programmes de sciences et technologie des cycles 2 et 3 (arrêté du 5 juin 2026, BO n°24 du 11 juin 2026) : CP et CM1 en 2026, CE1, CE2, CM2 et 6e en 2027",
+   "https://www.education.gouv.fr/bo/2026/Hebdo24/MENE2611650A"
+  ],
+  [
+   "Programmes de langues vivantes de l'école élémentaire (arrêté du 26 février 2026, BO n°12 du 19 mars 2026) : CP et CM1 en 2026, CE1, CE2 et CM2 en 2027",
+   "https://www.education.gouv.fr/bo/2026/Hebdo12/MENE2602911A"
+  ],
+  [
+   "Les programmes du collège (ministère, calendrier 2026-2028)",
+   "https://www.education.gouv.fr/les-programmes-du-college-470408"
   ]
  ],
- "note": "Nouveaux programmes appliqués progressivement de 2025 à 2028 (maternelle–CE2 en 2025, cycle 3 en 2025-2026). Lycée : tronc commun et spécialités.",
+ "note": "Nouveaux programmes appliqués progressivement de 2025 à 2028 : français et mathématiques (maternelle–CE2 en 2025, cycle 3 en 2025-2026, 5e en 2026, 4e en 2027, 3e en 2028) ; sciences et technologie, histoire-géographie et langues vivantes à l'école : CP et CM1 en 2026, CE1, CE2, CM2 (et 6e) en 2027. Lycée : tronc commun et spécialités.",
  "subj": {
   "mat": "Mathématiques",
   "lm": "Français",
@@ -205,8 +225,8 @@
    "civ": "EMC"
   },
   "5e": {
-   "mat": "nombres relatifs, fractions, calcul littéral, proportionnalité, triangles, parallélogrammes, symétrie centrale, statistiques",
-   "lm": "le voyage et l'aventure, le Moyen Âge (Chrétien de Troyes), Molière, grammaire",
+   "mat": "programme 2026 (repères annuels) : nombres relatifs, fractions, calcul littéral, proportionnalité, triangles, parallélogrammes, symétrie centrale, statistiques",
+   "lm": "programme 2026 : « éprouver, expérimenter : la découverte de soi, d'autrui et du monde » (récits, théâtre – Molière, poésie), lecture personnelle, grammaire et vocabulaire",
    "sci": "SVT, Physique-Chimie, Technologie : respiration, nutrition, mélanges, circuits",
    "sto": "Moyen Âge : Byzance, Islam, féodalité, Église, royaume de France",
    "geo": "la question démographique, les ressources, le changement climatique",
@@ -265,6 +285,6 @@
    "civ": "EMC"
   }
  },
- "v": 1,
- "updated": "2026-12-01"
+ "v": 3,
+ "updated": "2026-12-14"
 }
