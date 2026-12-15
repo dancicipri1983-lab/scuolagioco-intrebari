@@ -1,16 +1,16 @@
 {
- "vc": 101,
- "vn": "14.4",
+ "vc": 103,
+ "vn": "14.5",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamilyKids.apk",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "n": {
-  "ro": "Mai multă siguranță: grupurile noi au coduri de 10 caractere, concursurile de 8, iar mesajele între doi prieteni sunt criptate doar pentru ei. Codurile vechi merg în continuare.",
-  "it": "Più sicurezza: i nuovi gruppi hanno codici di 10 caratteri, le gare di 8, e i messaggi tra due amici sono cifrati solo per loro. I vecchi codici funzionano ancora.",
-  "en": "More security: new groups get 10-character codes, contests 8, and messages between two friends are encrypted just for them. Old codes still work.",
-  "es": "Más seguridad: los grupos nuevos tienen códigos de 10 caracteres, los concursos de 8, y los mensajes entre dos amigos se cifran solo para ellos. Los códigos antiguos siguen funcionando.",
-  "fr": "Plus de sécurité : les nouveaux groupes ont des codes de 10 caractères, les concours de 8, et les messages entre deux amis sont chiffrés pour eux seuls. Les anciens codes fonctionnent toujours.",
-  "de": "Mehr Sicherheit: Neue Gruppen bekommen 10-stellige Codes, Wettbewerbe 8-stellige, und Nachrichten zwischen zwei Freunden sind nur für sie verschlüsselt. Alte Codes funktionieren weiter.",
-  "nb": "Mer sikkerhet: nye grupper får koder på 10 tegn, konkurranser 8, og meldinger mellom to venner krypteres bare for dem. Gamle koder virker fortsatt.",
-  "pl": "Więcej bezpieczeństwa: nowe grupy mają kody 10-znakowe, konkursy 8-znakowe, a wiadomości między dwojgiem przyjaciół są szyfrowane tylko dla nich. Stare kody nadal działają."
+  "ro": "3 jocuri noi la Activități: Robotul Pico (programare cu săgeți), Magazinul lui Pico (plătești și dai restul) și Potrivește ceasul. Harta lumii are un peisaj nou, iar fiecare materie arată progresul cu o bară și stele.",
+  "it": "3 nuovi giochi in Attività: il robot Pico (programmare con le frecce), il negozio di Pico (paghi e dai il resto) e Regola l’orologio. La mappa del mondo ha un nuovo paesaggio e ogni materia mostra i progressi con una barra e le stelle.",
+  "en": "3 new games in Activities: Pico the robot (coding with arrows), Pico’s shop (pay and give change) and Set the clock. The world map has a new landscape, and each subject shows progress with a bar and stars.",
+  "es": "3 juegos nuevos en Actividades: el robot Pico (programar con flechas), la tienda de Pico (pagas y das el cambio) y Pon el reloj en hora. El mapa del mundo tiene un paisaje nuevo y cada asignatura muestra el progreso con una barra y estrellas.",
+  "fr": "3 nouveaux jeux dans Activités : le robot Pico (coder avec des flèches), la boutique de Pico (payer et rendre la monnaie) et Règle l’horloge. La carte du monde a un nouveau paysage et chaque matière montre la progression avec une barre et des étoiles.",
+  "de": "3 neue Spiele bei Aktivitäten: Roboter Pico (programmieren mit Pfeilen), Picos Laden (bezahlen und Wechselgeld geben) und Stell die Uhr. Die Weltkarte hat eine neue Landschaft, und jedes Fach zeigt den Fortschritt mit Balken und Sternen.",
+  "nb": "3 nye spill under Aktiviteter: Roboten Pico (programmering med piler), Picos butikk (betal og gi vekslepenger) og Still klokka. Verdenskartet har et nytt landskap, og hvert fag viser fremgangen med en stolpe og stjerner.",
+  "pl": "3 nowe gry w Aktywnościach: Robot Pico (programowanie strzałkami), Sklep Pico (płacisz i wydajesz resztę) i Ustaw zegar. Mapa świata ma nowy krajobraz, a każdy przedmiot pokazuje postępy paskiem i gwiazdkami."
  }
 }
