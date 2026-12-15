@@ -1,16 +1,16 @@
 {
- "vc": 103,
- "vn": "14.5",
+ "vc": 105,
+ "vn": "14.6",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamilyKids.apk",
  "date": "2026-12-15",
  "n": {
-  "ro": "3 jocuri noi la Activități: Robotul Pico (programare cu săgeți), Magazinul lui Pico (plătești și dai restul) și Potrivește ceasul. Harta lumii are un peisaj nou, iar fiecare materie arată progresul cu o bară și stele.",
-  "it": "3 nuovi giochi in Attività: il robot Pico (programmare con le frecce), il negozio di Pico (paghi e dai il resto) e Regola l’orologio. La mappa del mondo ha un nuovo paesaggio e ogni materia mostra i progressi con una barra e le stelle.",
-  "en": "3 new games in Activities: Pico the robot (coding with arrows), Pico’s shop (pay and give change) and Set the clock. The world map has a new landscape, and each subject shows progress with a bar and stars.",
-  "es": "3 juegos nuevos en Actividades: el robot Pico (programar con flechas), la tienda de Pico (pagas y das el cambio) y Pon el reloj en hora. El mapa del mundo tiene un paisaje nuevo y cada asignatura muestra el progreso con una barra y estrellas.",
-  "fr": "3 nouveaux jeux dans Activités : le robot Pico (coder avec des flèches), la boutique de Pico (payer et rendre la monnaie) et Règle l’horloge. La carte du monde a un nouveau paysage et chaque matière montre la progression avec une barre et des étoiles.",
-  "de": "3 neue Spiele bei Aktivitäten: Roboter Pico (programmieren mit Pfeilen), Picos Laden (bezahlen und Wechselgeld geben) und Stell die Uhr. Die Weltkarte hat eine neue Landschaft, und jedes Fach zeigt den Fortschritt mit Balken und Sternen.",
-  "nb": "3 nye spill under Aktiviteter: Roboten Pico (programmering med piler), Picos butikk (betal og gi vekslepenger) og Still klokka. Verdenskartet har et nytt landskap, og hvert fag viser fremgangen med en stolpe og stjerner.",
-  "pl": "3 nowe gry w Aktywnościach: Robot Pico (programowanie strzałkami), Sklep Pico (płacisz i wydajesz resztę) i Ustaw zegar. Mapa świata ma nowy krajobraz, a każdy przedmiot pokazuje postępy paskiem i gwiazdkami."
+  "ro": "Aspect nou: întrebările au răspunsuri colorate, rezultatul apare pe un card luminos, poveștile se citesc ca într-o carte, iar prietenii și chatul au culori noi. Zona părinților e mai clară.",
+  "it": "Nuovo aspetto: le domande hanno risposte colorate, il risultato appare su una scheda luminosa, le storie si leggono come in un libro, e amici e chat hanno nuovi colori. L’area genitori è più chiara.",
+  "en": "New look: questions have colorful answers, results appear on a bright card, stories read like a book, and friends and chat have new colors. The parents’ area is clearer.",
+  "es": "Nuevo aspecto: las preguntas tienen respuestas de colores, el resultado aparece en una tarjeta luminosa, los cuentos se leen como en un libro, y los amigos y el chat tienen colores nuevos. La zona de padres es más clara.",
+  "fr": "Nouveau look : les questions ont des réponses colorées, le résultat s’affiche sur une carte lumineuse, les histoires se lisent comme un livre, et les amis et le chat ont de nouvelles couleurs. L’espace parents est plus clair.",
+  "de": "Neues Aussehen: Die Fragen haben bunte Antworten, das Ergebnis erscheint auf einer hellen Karte, Geschichten liest man wie in einem Buch, und Freunde und Chat haben neue Farben. Der Elternbereich ist übersichtlicher.",
+  "nb": "Nytt utseende: spørsmålene har fargerike svar, resultatet vises på et lyst kort, historiene leses som i en bok, og venner og chat har nye farger. Foreldreområdet er tydeligere.",
+  "pl": "Nowy wygląd: pytania mają kolorowe odpowiedzi, wynik pojawia się na jasnej karcie, bajki czyta się jak w książce, a przyjaciele i czat mają nowe kolory. Strefa rodzica jest bardziej przejrzysta."
  }
 }
