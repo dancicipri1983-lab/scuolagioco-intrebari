@@ -4,7 +4,7 @@ Construite pe 12.12.2026 pentru testul pe două telefoane (P0). Semnătura este 
 
 | Fișier | Versiune | Pentru |
 |---|---|---|
-| PicoFamily-parinte.apk | PicoFamily 11.8 (vc 70, 16.12.2026), varianta APK completă: limbile în care scrie copilul + fără alarme false | telefonul părintelui **și** al copilului (protocol v2) |
+| PicoFamily-parinte.apk | PicoFamily 11.9 (vc 71, 19.12.2026), varianta APK completă: aplicații noi (notificare + blocare până la aprobare, blocare APK) + limbile copilului | telefonul părintelui **și** al copilului (protocol v2) |
 | PicoFamily-play-test.apk | PicoFamily 11.7 (vc 67), varianta Google Play | test opțional al variantei Play (fără citirea textului, fără jurnal) |
 | PicoFamilyKids-test.apk | PicoFamilyKids 14.3-test (vc 100) | Centrul de confidențialitate, coduri noi, mesaje criptate pe pereche |
 
