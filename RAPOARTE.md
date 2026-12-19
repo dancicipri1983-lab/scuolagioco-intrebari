@@ -32,3 +32,7 @@
 ## 2026-12-13 · ro (toate limbile) · t_volcano (clasa 5) · Tutor Pico
 - Întrebare: „În ce an a distrus Vezuviul orașul Pompei?” · răspuns: 79 d.Hr.
 - Părere: răspunsul e corect; anul 79 poate fi greu pentru clasa 5 (doar ani foarte importanți). De luat în calcul mutarea la clasa 6.
+
+## 2026-12-20 · ro (toate limbile) · dig (clasa 4) · Tutor Pico
+- Întrebare: „Ce arată lacătul 🔒 de lângă adresa unui site?” · răspuns: că legătura este criptată
+- Părere: răspunsul e corect, dar cuvântul „criptată” (criptare) e prea greu pentru clasa 4 – prea grea pentru clasa 4. Ar putea fi formulat „că legătura e protejată / secretă” sau mutată la clasa 6.
