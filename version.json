@@ -1,16 +1,16 @@
 {
- "vc": 114,
- "vn": "14.10",
+ "vc": 115,
+ "vn": "14.11",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamilyKids.apk",
  "date": "2026-12-21",
  "n": {
-  "ro": "Iconițe animate noi pentru materiile Educație civică, Educație rutieră, Educație financiară, Mediu și reciclare și pentru atelierele de muzică și arte.",
-  "it": "Nuove icone animate per Educazione civica, Educazione stradale, Educazione finanziaria, Ambiente e riciclo e per i laboratori di musica e arte.",
-  "en": "New animated icons for Civics, Road safety, Money skills, Environment and recycling, and for the music and art workshops.",
-  "es": "Nuevos iconos animados para Educación cívica, Educación vial, Educación financiera, Medio ambiente y reciclaje y para los talleres de música y arte.",
-  "fr": "Nouvelles icônes animées pour l’Éducation civique, la Sécurité routière, l’Éducation financière, l’Environnement et le recyclage, et pour les ateliers de musique et d’art.",
-  "de": "Neue animierte Symbole für Gemeinschaftskunde, Verkehrserziehung, Finanzbildung, Umwelt und Recycling sowie für die Musik- und Kunstwerkstatt.",
-  "nb": "Nye animerte ikoner for samfunnsfag, trafikk, økonomi, miljø og gjenvinning, og for musikk- og kunstverkstedet.",
-  "pl": "Nowe animowane ikony dla wiedzy o społeczeństwie, wychowania komunikacyjnego, edukacji finansowej, środowiska i recyklingu oraz pracowni muzyki i sztuki."
+  "ro": "Pianul magic: clapa de cântat se vede mult mai bine (contur galben, mânuță care arată), 8 cântece noi, iar lista se schimbă de 2 ori pe săptămână.",
+  "it": "Pianoforte magico: il tasto da suonare si vede molto meglio (bordo giallo, manina che indica), 8 canzoni nuove e la lista cambia 2 volte a settimana.",
+  "en": "Magic piano: the key to play is much easier to see (yellow outline, pointing hand), 8 new songs, and the list changes twice a week.",
+  "es": "Piano mágico: la tecla que hay que tocar se ve mucho mejor (borde amarillo, manita que señala), 8 canciones nuevas y la lista cambia 2 veces por semana.",
+  "fr": "Piano magique : la touche à jouer se voit beaucoup mieux (contour jaune, petite main qui montre), 8 nouvelles chansons et la liste change 2 fois par semaine.",
+  "de": "Zauberklavier: Die richtige Taste ist viel besser zu sehen (gelber Rand, zeigende Hand), 8 neue Lieder, und die Liste wechselt 2-mal pro Woche.",
+  "nb": "Magisk piano: tangenten du skal spille, synes mye bedre (gul kant, hånd som peker), 8 nye sanger, og lista byttes 2 ganger i uka.",
+  "pl": "Magiczne pianino: klawisz do zagrania widać dużo lepiej (żółta ramka, wskazująca rączka), 8 nowych piosenek, a lista zmienia się 2 razy w tygodniu."
  }
 }
