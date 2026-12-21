@@ -36,3 +36,7 @@
 ## 2026-12-20 · ro (toate limbile) · dig (clasa 4) · Tutor Pico
 - Întrebare: „Ce arată lacătul 🔒 de lângă adresa unui site?” · răspuns: că legătura este criptată
 - Părere: răspunsul e corect, dar cuvântul „criptată” (criptare) e prea greu pentru clasa 4 – prea grea pentru clasa 4. Ar putea fi formulat „că legătura e protejată / secretă” sau mutată la clasa 6.
+
+## 2026-12-22 · ro (toate limbile) · sto (clasa 5) · Tutor Pico
+- Întrebare: „Ce matematician din Grecia antică a dat numele unei teoreme celebre despre triunghiul dreptunghic?” · răspuns: Pitagora
+- Părere: răspunsul e corect, dar teorema lui Pitagora și „triunghiul dreptunghic” se învață abia în clasa a 7-a – prea grea pentru clasa 5. Ar putea fi mutată la clasa 7.
