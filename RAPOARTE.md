@@ -40,3 +40,7 @@
 ## 2026-12-22 · ro (toate limbile) · sto (clasa 5) · Tutor Pico
 - Întrebare: „Ce matematician din Grecia antică a dat numele unei teoreme celebre despre triunghiul dreptunghic?” · răspuns: Pitagora
 - Părere: răspunsul e corect, dar teorema lui Pitagora și „triunghiul dreptunghic” se învață abia în clasa a 7-a – prea grea pentru clasa 5. Ar putea fi mutată la clasa 7.
+
+## 2026-12-23 · ro (toate limbile) · t_dino (clasa 6) · Tutor Pico
+- Întrebare: „Ce eră este numită „era dinozaurilor”?” · răspuns: Mezozoic
+- Părere: răspunsul e corect, dar erele geologice (Mezozoic, Paleozoic, Cenozoic) nu se învață în clasa 6 – prea grea pentru clasa 6. Ar putea fi mutată la clasa 8 sau la liceu.
