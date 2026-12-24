@@ -34,9 +34,13 @@
   [
    "GCSE and A level subject content (DfE)",
    "https://www.gov.uk/government/collections/gcse-subject-content"
+  ],
+  [
+   "Education for all: a national curriculum with ambition for every child – DfE consultation on the draft new national curriculum (30 Nov 2026 – 7 Feb 2027)",
+   "https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child"
   ]
  ],
- "note": "Valid for England only (Scotland, Wales and Northern Ireland have their own curricula). Years 12–13: A level content (subjects chosen by the student).",
+ "note": "Valid for England only (Scotland, Wales and Northern Ireland have their own curricula). Years 12–13: A level content (subjects chosen by the student). A new national curriculum is in draft (DfE consultation until 7 February 2027); the government intends to publish it in summer 2027 with first teaching from September 2028. Until then the current programmes of study apply.",
  "subj": {
   "mat": "Maths",
   "lm": "English",
@@ -284,6 +288,6 @@
    "civ": "—"
   }
  },
- "v": 1,
- "updated": "2026-12-01"
+ "v": 2,
+ "updated": "2026-12-24"
 }
