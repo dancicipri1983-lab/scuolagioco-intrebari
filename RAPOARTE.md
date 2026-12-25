@@ -52,3 +52,7 @@
 ## 2026-12-25 · ro (toate limbile) · sci (clasa 6) · Tutor Pico
 - Întrebare: „Care este simbolul chimic al aurului?” · răspuns: Au
 - Părere: răspunsul e corect, dar simbolurile chimice și tabelul periodic se învață de obicei abia la chimie, în clasele 7–8 – prea grea pentru clasa 6. Ar putea fi mutată la clasa 8.
+
+## 2026-12-26 · ro (toate limbile) · t_dino (clasa 7) · Tutor Pico
+- Întrebare: „Care perioadă a erei mezozoice a fost prima?” · răspuns: Triasic
+- Părere: răspunsul e corect, dar perioadele geologice (Triasic, Jurasic, Cretacic) nu se învață în clasa 7 – prea grea pentru clasa 7. Ar putea fi mutată la liceu.
