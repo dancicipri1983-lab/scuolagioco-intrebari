@@ -1,16 +1,16 @@
 {
- "vc": 125,
- "vn": "14.21",
+ "vc": 126,
+ "vn": "14.22",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamilyKids.apk",
  "date": "2026-12-25",
  "n": {
-  "ro": "Desenul pe tabletă merge corect: linia apare exact sub deget, iar la „Desenează cu Pico” pașii sunt recunoscuți. Foaia de desen e mai mare pe tabletă.",
-  "it": "Il disegno sul tablet funziona bene: la linea appare esattamente sotto il dito e in “Disegna con Pico” i passi vengono riconosciuti. Il foglio è più grande sul tablet.",
-  "en": "Drawing on tablets works properly: the line appears right under your finger and “Draw with Pico” recognises every step. The drawing sheet is bigger on tablets.",
-  "es": "Dibujar en la tableta funciona bien: la línea aparece justo bajo el dedo y en “Dibuja con Pico” se reconocen los pasos. La hoja es más grande en la tableta.",
-  "fr": "Le dessin sur tablette fonctionne bien : le trait apparaît juste sous le doigt et « Dessine avec Pico » reconnaît chaque étape. La feuille est plus grande sur tablette.",
-  "de": "Malen auf dem Tablet funktioniert richtig: Die Linie erscheint genau unter dem Finger und „Malen mit Pico“ erkennt jeden Schritt. Das Blatt ist auf dem Tablet größer.",
-  "nb": "Tegning på nettbrett virker som den skal: streken kommer rett under fingeren, og «Tegn med Pico» kjenner igjen hvert steg. Arket er større på nettbrett.",
-  "pl": "Rysowanie na tablecie działa poprawnie: linia pojawia się dokładnie pod palcem, a w „Rysuj z Pico” każdy krok jest rozpoznawany. Kartka jest większa na tablecie."
+  "ro": "„Desenează cu Pico” are 10 desene noi (14 în total): floare, copac, om de zăpadă, mașină, rachetă, stea, inimă, fluture, înghețată și cățel.",
+  "it": "„Disegna con Pico” ha 10 disegni nuovi (14 in tutto): fiore, albero, pupazzo di neve, macchina, razzo, stella, cuore, farfalla, gelato e cagnolino.",
+  "en": "“Draw with Pico” has 10 new drawings (14 in total): flower, tree, snowman, car, rocket, star, heart, butterfly, ice cream and puppy.",
+  "es": "“Dibuja con Pico” tiene 10 dibujos nuevos (14 en total): flor, árbol, muñeco de nieve, coche, cohete, estrella, corazón, mariposa, helado y perrito.",
+  "fr": "« Dessine avec Pico » a 10 nouveaux dessins (14 en tout) : fleur, arbre, bonhomme de neige, voiture, fusée, étoile, cœur, papillon, glace et chiot.",
+  "de": "„Malen mit Pico“ hat 10 neue Bilder (insgesamt 14): Blume, Baum, Schneemann, Auto, Rakete, Stern, Herz, Schmetterling, Eis und Hündchen.",
+  "nb": "«Tegn med Pico» har 10 nye tegninger (14 i alt): blomst, tre, snømann, bil, rakett, stjerne, hjerte, sommerfugl, iskrem og valp.",
+  "pl": "„Rysuj z Pico” ma 10 nowych rysunków (14 razem): kwiat, drzewo, bałwan, samochód, rakieta, gwiazdka, serce, motyl, lody i piesek."
  }
 }
