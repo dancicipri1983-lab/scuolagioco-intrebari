@@ -1,16 +1,16 @@
 {
- "vc": 123,
- "vn": "14.19",
+ "vc": 124,
+ "vn": "14.20",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamilyKids.apk",
- "date": "2026-12-23",
+ "date": "2026-12-25",
  "n": {
-  "ro": "Personaje noi, desenate pentru PicoFamilyKids: toți cei 32 de prieteni arată nou și sunt animați – se bucură, se miră și se gândesc după poveste și după joc. Plus Surpriza zilei, melodii și peisaje surpriză și mii de fraze noi ale lui Pico.",
-  "it": "Nuovi personaggi disegnati per PicoFamilyKids: tutti i 32 amici hanno un aspetto nuovo e sono animati – si rallegrano, si stupiscono e pensano secondo la storia e il gioco. In più la Sorpresa del giorno, melodie e paesaggi a sorpresa e migliaia di nuove frasi di Pico.",
-  "en": "New characters drawn for PicoFamilyKids: all 32 friends have a new look and are animated – they cheer, get surprised and think along with the story and the game. Plus the Surprise of the day, surprise tunes and landscapes, and thousands of new Pico phrases.",
-  "es": "Nuevos personajes dibujados para PicoFamilyKids: los 32 amigos tienen un aspecto nuevo y están animados: se alegran, se sorprenden y piensan según el cuento y el juego. Además, la Sorpresa del día, melodías y paisajes sorpresa y miles de frases nuevas de Pico.",
-  "fr": "Nouveaux personnages dessinés pour PicoFamilyKids : les 32 amis ont un nouveau look et sont animés – ils se réjouissent, s’étonnent et réfléchissent selon l’histoire et le jeu. En plus : la Surprise du jour, des mélodies et paysages surprises et des milliers de nouvelles phrases de Pico.",
-  "de": "Neue, für PicoFamilyKids gezeichnete Figuren: Alle 32 Freunde sehen neu aus und sind animiert – sie freuen sich, staunen und überlegen passend zur Geschichte und zum Spiel. Dazu die Überraschung des Tages, Überraschungsmelodien und -landschaften und Tausende neue Sätze von Pico.",
-  "nb": "Nye figurer tegnet for PicoFamilyKids: alle de 32 vennene har nytt utseende og er animerte – de jubler, blir overrasket og tenker etter historien og spillet. I tillegg Dagens overraskelse, overraskelsesmelodier og -landskap og tusenvis av nye setninger fra Pico.",
-  "pl": "Nowe postacie narysowane dla PicoFamilyKids: wszyscy 32 przyjaciele wyglądają na nowo i są animowani – cieszą się, dziwią i myślą zgodnie z bajką i grą. Do tego Niespodzianka dnia, melodie i krajobrazy niespodzianki oraz tysiące nowych zdań Pico."
+  "ro": "Concursul online cu prietenii are din nou un card mare pe ecranul principal, imediat sub Surpriza zilei.",
+  "it": "La sfida online con gli amici ha di nuovo una grande scheda nella schermata principale, subito sotto la Sorpresa del giorno.",
+  "en": "The online contest with friends has a big card on the home screen again, right below the Surprise of the day.",
+  "es": "El concurso en línea con amigos vuelve a tener una tarjeta grande en la pantalla principal, justo debajo de la Sorpresa del día.",
+  "fr": "Le concours en ligne entre amis a de nouveau une grande carte sur l’écran d’accueil, juste sous la Surprise du jour.",
+  "de": "Der Online-Wettbewerb mit Freunden hat wieder eine große Karte auf dem Startbildschirm, direkt unter der Überraschung des Tages.",
+  "nb": "Nettkonkurransen med venner har igjen et stort kort på startskjermen, rett under Dagens overraskelse.",
+  "pl": "Konkurs online z przyjaciółmi znów ma dużą kartę na ekranie głównym, tuż pod Niespodzianką dnia."
  }
 }
