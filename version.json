@@ -1,16 +1,16 @@
 {
- "vc": 124,
- "vn": "14.20",
+ "vc": 125,
+ "vn": "14.21",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamilyKids.apk",
  "date": "2026-12-25",
  "n": {
-  "ro": "Concursul online cu prietenii are din nou un card mare pe ecranul principal, imediat sub Surpriza zilei.",
-  "it": "La sfida online con gli amici ha di nuovo una grande scheda nella schermata principale, subito sotto la Sorpresa del giorno.",
-  "en": "The online contest with friends has a big card on the home screen again, right below the Surprise of the day.",
-  "es": "El concurso en línea con amigos vuelve a tener una tarjeta grande en la pantalla principal, justo debajo de la Sorpresa del día.",
-  "fr": "Le concours en ligne entre amis a de nouveau une grande carte sur l’écran d’accueil, juste sous la Surprise du jour.",
-  "de": "Der Online-Wettbewerb mit Freunden hat wieder eine große Karte auf dem Startbildschirm, direkt unter der Überraschung des Tages.",
-  "nb": "Nettkonkurransen med venner har igjen et stort kort på startskjermen, rett under Dagens overraskelse.",
-  "pl": "Konkurs online z przyjaciółmi znów ma dużą kartę na ekranie głównym, tuż pod Niespodzianką dnia."
+  "ro": "Desenul pe tabletă merge corect: linia apare exact sub deget, iar la „Desenează cu Pico” pașii sunt recunoscuți. Foaia de desen e mai mare pe tabletă.",
+  "it": "Il disegno sul tablet funziona bene: la linea appare esattamente sotto il dito e in “Disegna con Pico” i passi vengono riconosciuti. Il foglio è più grande sul tablet.",
+  "en": "Drawing on tablets works properly: the line appears right under your finger and “Draw with Pico” recognises every step. The drawing sheet is bigger on tablets.",
+  "es": "Dibujar en la tableta funciona bien: la línea aparece justo bajo el dedo y en “Dibuja con Pico” se reconocen los pasos. La hoja es más grande en la tableta.",
+  "fr": "Le dessin sur tablette fonctionne bien : le trait apparaît juste sous le doigt et « Dessine avec Pico » reconnaît chaque étape. La feuille est plus grande sur tablette.",
+  "de": "Malen auf dem Tablet funktioniert richtig: Die Linie erscheint genau unter dem Finger und „Malen mit Pico“ erkennt jeden Schritt. Das Blatt ist auf dem Tablet größer.",
+  "nb": "Tegning på nettbrett virker som den skal: streken kommer rett under fingeren, og «Tegn med Pico» kjenner igjen hvert steg. Arket er større på nettbrett.",
+  "pl": "Rysowanie na tablecie działa poprawnie: linia pojawia się dokładnie pod palcem, a w „Rysuj z Pico” każdy krok jest rozpoznawany. Kartka jest większa na tablecie."
  }
 }
