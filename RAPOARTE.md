@@ -48,3 +48,7 @@
 ## 2026-12-24 · ro (toate limbile) · sci (clasa 6) · Tutor Pico
 - Întrebare: „Ce particulă are sarcină electrică negativă?” · răspuns: electronul
 - Părere: răspunsul e corect, dar structura atomului (protoni, neutroni, electroni) se învață de obicei abia în clasele 7–8 – prea grea pentru clasa 6. Ar putea fi mutată la clasa 8.
+
+## 2026-12-25 · ro (toate limbile) · sci (clasa 6) · Tutor Pico
+- Întrebare: „Care este simbolul chimic al aurului?” · răspuns: Au
+- Părere: răspunsul e corect, dar simbolurile chimice și tabelul periodic se învață de obicei abia la chimie, în clasele 7–8 – prea grea pentru clasa 6. Ar putea fi mutată la clasa 8.
