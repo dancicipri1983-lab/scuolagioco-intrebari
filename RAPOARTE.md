@@ -56,3 +56,7 @@
 ## 2026-12-26 · ro (toate limbile) · t_dino (clasa 7) · Tutor Pico
 - Întrebare: „Care perioadă a erei mezozoice a fost prima?” · răspuns: Triasic
 - Părere: răspunsul e corect, dar perioadele geologice (Triasic, Jurasic, Cretacic) nu se învață în clasa 7 – prea grea pentru clasa 7. Ar putea fi mutată la liceu.
+
+## 2026-12-27 · fr (și celelalte limbi) · Tutor Pico · mărimea fișierelor
+- tu/fr.json are acum 796 184 de caractere, aproape de limita de 800 000; tu/it.json, tu/de.json și tu/es.json au în jur de 750 000.
+- Mai sunt 1 479 de întrebări fără texte. Ca să încapă, fișierele tu/ trebuie împărțite (de exemplu un fișier pe limbă și pe materie) sau limita trebuie mărită în aplicație. Până atunci, la franceză nu se mai pot adăuga texte noi.
