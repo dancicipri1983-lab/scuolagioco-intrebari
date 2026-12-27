@@ -60,3 +60,7 @@
 ## 2026-12-27 · fr (și celelalte limbi) · Tutor Pico · mărimea fișierelor
 - tu/fr.json are acum 796 184 de caractere, aproape de limita de 800 000; tu/it.json, tu/de.json și tu/es.json au în jur de 750 000.
 - Mai sunt 1 479 de întrebări fără texte. Ca să încapă, fișierele tu/ trebuie împărțite (de exemplu un fișier pe limbă și pe materie) sau limita trebuie mărită în aplicație. Până atunci, la franceză nu se mai pot adăuga texte noi.
+
+## 2026-12-28 · fr (și celelalte limbi) · Tutor Pico · fișierele sunt pline
+- Azi au încăput doar 8 întrebări noi (în loc de 120): tu/fr.json are acum 799 012 caractere, chiar sub limita de 800 000; tu/it.json, tu/es.json și tu/de.json au 750 000–757 000.
+- Mai sunt 1 535 de întrebări fără texte. Fără o schimbare în aplicație (de exemplu tu/<limbă>.json împărțit pe materii, ori o limită mai mare), Tutorul Pico nu mai poate primi texte noi.
