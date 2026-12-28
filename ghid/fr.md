@@ -48,6 +48,7 @@ Le jeu ne demande pas de compte et n’a pas de publicité. La progression reste
 - **🚨 Alertes :** si quelque chose de dangereux apparaît dans une conversation (demandes de photos, rendez-vous, secrets, insultes), tu reçois une alerte avec cette phrase.
 - **📜 Journal :** ce qui est apparu à l’écran dans les applis lues, seulement pour les 7 derniers jours. Le journal complet peut être désactivé dans les Règles.
 - **⚙️ Plus :** tu changes le code PIN et la langue, vérifies les mises à jour, relies un autre téléphone et revois le guide **📖 Comment ça marche**.
+- **❓ (en haut, dans le coin) :** la page Aide – explique chaque onglet, bouton et règle, depuis n’importe quel écran.
 
 **Désinstaller du téléphone de l’enfant :** PicoFamily → 🔑 Espace parent → PIN → **⛔ Déconnecter (pour désinstaller)**, puis désinstalle normalement.
 

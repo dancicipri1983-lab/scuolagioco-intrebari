@@ -48,6 +48,7 @@ Das Spiel braucht kein Konto und hat keine Werbung. Der Fortschritt bleibt auf d
 - **🚨 Warnungen:** Taucht in einem Chat etwas Gefährliches auf (Bitten um Fotos, Treffen, Geheimnisse, Beleidigungen), bekommst du eine Warnung mit diesem Satz.
 - **📜 Protokoll:** was in den mitgelesenen Apps auf dem Bildschirm stand, nur für die letzten 7 Tage. Das vollständige Protokoll lässt sich in den Regeln abschalten.
 - **⚙️ Mehr:** PIN und Sprache ändern, Updates suchen, ein weiteres Handy verbinden und die Anleitung **📖 So funktioniert’s** wieder ansehen.
+- **❓ (oben in der Ecke):** die Hilfe-Seite – erklärt jeden Reiter, Knopf und jede Regel, auf jedem Bildschirm.
 
 **Deinstallieren vom Kinderhandy:** PicoFamily → 🔑 Elternbereich → PIN → **⛔ Trennen (zum Deinstallieren)**, dann ganz normal deinstallieren.
 

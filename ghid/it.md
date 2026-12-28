@@ -48,6 +48,7 @@ Il gioco non chiede un account e non ha pubblicità. I progressi restano sul tel
 - **🚨 Avvisi:** se in chat compare qualcosa di pericoloso (richieste di foto, incontri, segreti, insulti), ricevi un avviso con quella frase.
 - **📜 Diario:** cosa è comparso sullo schermo nelle app lette, solo per gli ultimi 7 giorni. Il registro completo si può spegnere nelle Regole.
 - **⚙️ Altro:** cambi PIN e lingua, controlli gli aggiornamenti, colleghi un altro telefono e rivedi la guida **📖 Come funziona**.
+- **❓ (in alto, nell’angolo):** la pagina Aiuto – spiega ogni scheda, tasto e regola, da qualsiasi schermata.
 
 **Disinstallazione dal telefono del bambino:** PicoFamily → 🔑 Area del genitore → PIN → **⛔ Scollega (per disinstallare)**, poi disinstalli normalmente.
 

@@ -48,6 +48,7 @@ Gra nie wymaga konta i nie ma reklam. Postępy zostają w telefonie; kodem odzys
 - **🚨 Alerty:** gdy w czacie pojawi się coś niebezpiecznego (prośby o zdjęcia, spotkania, sekrety, obelgi), dostaniesz alert z tym zdaniem.
 - **📜 Dziennik:** co pojawiło się na ekranie w czytanych aplikacjach, tylko z ostatnich 7 dni. Pełny dziennik można wyłączyć w Zasadach.
 - **⚙️ Więcej:** zmieniasz PIN i język, sprawdzasz aktualizacje, łączysz kolejny telefon i ponownie oglądasz przewodnik **📖 Jak to działa**.
+- **❓ (w górnym rogu):** strona Pomocy – wyjaśnia każdą zakładkę, przycisk i zasadę, na każdym ekranie.
 
 **Odinstalowanie z telefonu dziecka:** PicoFamily → 🔑 Strefa rodzica → PIN → **⛔ Odłącz (aby odinstalować)**, a potem odinstaluj normalnie.
 

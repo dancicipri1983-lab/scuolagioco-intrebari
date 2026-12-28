@@ -48,6 +48,7 @@ The game needs no account and has no ads. Progress stays on the phone; the recov
 - **🚨 Alerts:** if something dangerous appears in a chat (requests for photos, meetings, secrets, insults), you get an alert with that sentence.
 - **📜 Log:** what appeared on screen in the apps that are read, only for the last 7 days. The full log can be turned off in Rules.
 - **⚙️ More:** change PIN and language, check for updates, link another phone and see the **📖 How it works** guide again.
+- **❓ (top corner):** the Help page – explains every tab, button and rule, from any screen.
 
 **Uninstalling from the child’s phone:** PicoFamily → 🔑 Parent's area → PIN → **⛔ Disconnect (to uninstall)**, then uninstall as usual.
 

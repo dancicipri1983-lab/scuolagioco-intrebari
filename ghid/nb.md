@@ -48,6 +48,7 @@ Spillet krever ingen konto og har ingen reklame. Fremgangen blir på telefonen; 
 - **🚨 Varsler:** dukker noe farlig opp i en chat (ønsker om bilder, møter, hemmeligheter, fornærmelser), får du et varsel med den setningen.
 - **📜 Logg:** det som sto på skjermen i appene som leses, bare for de siste 7 dagene. Den fulle loggen kan slås av under Regler.
 - **⚙️ Mer:** bytt PIN og språk, se etter oppdateringer, koble en ny telefon og se veiledningen **📖 Slik fungerer det** igjen.
+- **❓ (øverst i hjørnet):** Hjelp-siden – forklarer hver fane, knapp og regel, fra hvilken som helst skjerm.
 
 **Avinstallere fra barnets telefon:** PicoFamily → 🔑 Foreldresonen → PIN → **⛔ Koble fra (for avinstallering)**, og avinstaller som vanlig.
 

@@ -48,6 +48,7 @@ El juego no pide cuenta y no tiene publicidad. El progreso se queda en el teléf
 - **🚨 Alertas:** si en un chat aparece algo peligroso (peticiones de fotos, citas, secretos, insultos), recibes una alerta con esa frase.
 - **📜 Registro:** lo que apareció en pantalla en las apps leídas, solo de los últimos 7 días. El registro completo se puede desactivar en Reglas.
 - **⚙️ Más:** cambias el PIN y el idioma, buscas actualizaciones, vinculas otro teléfono y vuelves a ver la guía **📖 Cómo funciona**.
+- **❓ (arriba, en la esquina):** la página de Ayuda – explica cada pestaña, botón y regla, desde cualquier pantalla.
 
 **Desinstalar del teléfono del niño:** PicoFamily → 🔑 Zona del padre/madre → PIN → **⛔ Desconectar (para desinstalar)**, y luego desinstalas como siempre.
 

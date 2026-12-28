@@ -48,6 +48,7 @@ Jocul nu cere cont și nu are reclame. Progresul rămâne pe telefon. Codul de r
 - **🚨 Alerte:** dacă în chat apare ceva periculos (cereri de poze, întâlniri, secrete, jigniri), primești o alertă cu fraza respectivă.
 - **📜 Jurnal:** ce a apărut pe ecran în aplicațiile citite, doar pentru ultimele 7 zile. Jurnalul complet se poate opri din Reguli.
 - **⚙️ Mai mult:** schimbi PIN-ul și limba, verifici actualizările, legi alt telefon și revezi ghidul **📖 Cum funcționează**.
+- **❓ (sus, în colț):** pagina de Ajutor – explică fiecare filă, buton și regulă, pe orice ecran.
 
 **Dezinstalare de pe telefonul copilului:** PicoFamily → 🔑 Zona părintelui → PIN → **⛔ Deconectează (pentru dezinstalare)**, apoi dezinstalezi normal.
 
