@@ -1,16 +1,16 @@
 {
- "vc": 73,
- "vn": "11.4.3",
+ "vc": 74,
+ "vn": "11.4.4",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
  "date": "2026-12-28",
  "n": {
-  "ro": "Nou: butonul ❓ sus pe orice ecran deschide pagina de Ajutor, care explică fiecare filă, buton și regulă. Ghidul „📖 Cum funcționează PicoFamily” (8 pași) pornește o dată și pe telefoanele deja configurate.",
-  "it": "Novità: il tasto ❓ in alto su ogni schermata apre la pagina Aiuto, che spiega ogni scheda, tasto e regola. La guida «📖 Come funziona PicoFamily» (8 passi) parte una volta anche sui telefoni già configurati.",
-  "en": "New: the ❓ button at the top of every screen opens the Help page, explaining every tab, button and rule. The “📖 How PicoFamily works” guide (8 steps) now opens once on phones that are already set up too.",
-  "es": "Novedad: el botón ❓ arriba en cada pantalla abre la página de Ayuda, que explica cada pestaña, botón y regla. La guía «📖 Cómo funciona PicoFamily» (8 pasos) se abre una vez también en teléfonos ya configurados.",
-  "fr": "Nouveau : le bouton ❓ en haut de chaque écran ouvre la page Aide, qui explique chaque onglet, bouton et règle. Le guide « 📖 Comment fonctionne PicoFamily » (8 étapes) s’ouvre aussi une fois sur les téléphones déjà configurés.",
-  "de": "Neu: Der Knopf ❓ oben auf jedem Bildschirm öffnet die Hilfe mit Erklärungen zu jedem Reiter, Knopf und jeder Regel. Die Anleitung „📖 So funktioniert PicoFamily“ (8 Schritte) öffnet sich jetzt einmal auch auf bereits eingerichteten Handys.",
-  "nb": "Nytt: knappen ❓ øverst på hver skjerm åpner Hjelp-siden, som forklarer hver fane, knapp og regel. Veiledningen «📖 Slik fungerer PicoFamily» (8 steg) åpnes nå én gang også på telefoner som allerede er satt opp.",
-  "pl": "Nowość: przycisk ❓ na górze każdego ekranu otwiera stronę Pomocy, która wyjaśnia każdą zakładkę, przycisk i zasadę. Przewodnik „📖 Jak działa PicoFamily” (8 kroków) otwiera się raz także na już skonfigurowanych telefonach."
+  "ro": "🎬 Nou: video „Cum funcționează” în limba aplicației – pe primul ecran, în ⚙️ Mai mult, în ❓ Ajutor și pe telefonul copilului. Se deschide de pe internet.",
+  "it": "🎬 Novità: video «Come funziona» nella lingua dell’app – nella prima schermata, in ⚙️ Altro, in ❓ Aiuto e sul telefono del bambino. Si apre da internet.",
+  "en": "🎬 New: “How it works” video in the app’s language – on the first screen, in ⚙️ More, in ❓ Help and on the child’s phone. It opens from the internet.",
+  "es": "🎬 Novedad: vídeo «Cómo funciona» en el idioma de la app – en la primera pantalla, en ⚙️ Más, en ❓ Ayuda y en el teléfono del niño. Se abre desde internet.",
+  "fr": "🎬 Nouveau : vidéo « Comment ça marche » dans la langue de l’appli – au premier écran, dans ⚙️ Plus, dans ❓ Aide et sur le téléphone de l’enfant. Depuis internet.",
+  "de": "🎬 Neu: Video „So funktioniert’s“ in der App-Sprache – auf dem ersten Bildschirm, unter ⚙️ Mehr, in der ❓ Hilfe und auf dem Kinderhandy. Aus dem Internet.",
+  "nb": "🎬 Nytt: video «Slik fungerer det» på appens språk – på første skjerm, under ⚙️ Mer, i ❓ Hjelp og på barnets telefon. Åpnes fra internett.",
+  "pl": "🎬 Nowość: wideo „Jak to działa” w języku aplikacji – na pierwszym ekranie, w ⚙️ Więcej, w ❓ Pomocy i na telefonie dziecka. Otwiera się z internetu."
  }
 }
