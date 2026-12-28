@@ -1,16 +1,16 @@
 {
- "vc": 69,
- "vn": "11.4.1",
+ "vc": 72,
+ "vn": "11.4.2",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
- "date": "2026-12-16",
+ "date": "2026-12-28",
  "n": {
-  "ro": "Mai puține alarme false pentru „limbaj vulgar”: cuvinte obișnuite (ex. „cum”, „minge”, italianul „con”) nu mai sunt luate drept înjurături din altă limbă. Nou în Reguli: „Limbile în care scrie copilul” – alege doar limbile folosite de copil, apoi Salvează și trimite copilului.",
-  "it": "Meno falsi allarmi per «linguaggio volgare»: parole comuni (es. «con», «ero», «massa») non vengono più scambiate per parolacce di un’altra lingua. Novità nelle Regole: «Lingue in cui scrive il bambino» – scegli solo le lingue che usa, poi Salva e invia al bambino.",
-  "en": "Fewer false “vulgar language” alerts: ordinary words (e.g. Italian “con”, Romanian “cum”) are no longer taken for swear words from another language. New in Rules: “Languages your child writes in” – choose only the languages your child uses, then Save and send to the child.",
-  "es": "Menos falsas alarmas de «lenguaje vulgar»: palabras comunes (p. ej. «con») ya no se confunden con palabrotas de otro idioma. Novedad en Reglas: «Idiomas en los que escribe el niño»: elige solo los idiomas que usa y luego Guardar y enviar al niño.",
-  "fr": "Moins de fausses alertes « langage vulgaire » : des mots courants (ex. l’italien « con ») ne sont plus pris pour des gros mots d’une autre langue. Nouveau dans Règles : « Langues dans lesquelles l’enfant écrit » – choisissez seulement ses langues, puis Enregistrer et envoyer à l’enfant.",
-  "de": "Weniger Fehlalarme für „vulgäre Sprache“: normale Wörter (z. B. „bitte“, „Lust“) gelten nicht mehr als Schimpfwörter einer anderen Sprache. Neu in Regeln: „Sprachen, in denen das Kind schreibt“ – nur die genutzten Sprachen wählen, dann Speichern und an das Kind senden.",
-  "nb": "Færre falske varsler om «vulgært språk»: vanlige ord (f.eks. «slutt») tas ikke lenger for banneord fra et annet språk. Nytt i Regler: «Språk barnet skriver på» – velg bare språkene barnet bruker, og trykk Lagre og send til barnet.",
-  "pl": "Mniej fałszywych alarmów „wulgarny język”: zwykłe słowa (np. „nad”) nie są już brane za przekleństwa z innego języka. Nowość w Regułach: „Języki, w których pisze dziecko” – wybierz tylko języki dziecka, potem Zapisz i wyślij dziecku."
+  "ro": "Nou: ghidul „📖 Cum funcționează PicoFamily” – 8 pași scurți: instalare pe cele două telefoane, legare, reguli, timp câștigat prin învățare, alerte și dezinstalare. Îl găsești la ⚙️ Mai mult.",
+  "it": "Novità: la guida «📖 Come funziona PicoFamily» – 8 brevi passi: installazione sui due telefoni, collegamento, regole, tempo guadagnato imparando, avvisi e disinstallazione. La trovi in ⚙️ Altro.",
+  "en": "New: the “📖 How PicoFamily works” guide – 8 short steps: installing on both phones, linking, rules, time earned by learning, alerts and uninstalling. Find it in ⚙️ More.",
+  "es": "Novedad: la guía «📖 Cómo funciona PicoFamily» – 8 pasos breves: instalación en los dos teléfonos, vinculación, reglas, tiempo ganado aprendiendo, alertas y desinstalación. Está en ⚙️ Más.",
+  "fr": "Nouveau : le guide « 📖 Comment fonctionne PicoFamily » – 8 étapes courtes : installation sur les deux téléphones, liaison, règles, temps gagné en apprenant, alertes et désinstallation. Dans ⚙️ Plus.",
+  "de": "Neu: die Anleitung „📖 So funktioniert PicoFamily“ – 8 kurze Schritte: Installation auf beiden Handys, Verbinden, Regeln, Zeit durch Lernen, Warnungen und Deinstallation. Unter ⚙️ Mehr.",
+  "nb": "Nytt: veiledningen «📖 Slik fungerer PicoFamily» – 8 korte steg: installering på begge telefonene, kobling, regler, tid tjent ved læring, varsler og avinstallering. Under ⚙️ Mer.",
+  "pl": "Nowość: przewodnik „📖 Jak działa PicoFamily” – 8 krótkich kroków: instalacja na obu telefonach, łączenie, zasady, czas zdobyty nauką, alerty i odinstalowanie. W ⚙️ Więcej."
  }
 }

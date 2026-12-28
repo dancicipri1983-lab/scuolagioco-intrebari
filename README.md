@@ -1,5 +1,7 @@
 # Întrebări ScuolaGioco
 
+📖 **Ghid pentru părinți (PicoFamilyKids + PicoFamily), 8 limbi: [ghid/](ghid/README.md)**
+
 **Tot ce se publică trebuie să fie potrivit clasei copilului: citește CLASE.md.**
 
 `pack.json` – pachetul de întrebări descărcat zilnic de aplicația ScuolaGioco. Personaje: PERSONAJE.md · Voci: VOCI.md, generate cu `python3 gen_audio.py`.
