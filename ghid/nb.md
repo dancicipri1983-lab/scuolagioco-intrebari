@@ -2,6 +2,11 @@
 
 🌐 [Română](ro.md) · [Italiano](it.md) · [English](en.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Norsk](nb.md) · [Polski](pl.md)
 
+
+## 🎬 Videoveiledning (2–3 minutter)
+
+▶️ [Se videoveiledningen](https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/video/PicoFamily-tutorial-nb.mp4)
+
 ## De to appene
 
 | | **PicoFamilyKids** | **PicoFamily** |

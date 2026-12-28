@@ -2,6 +2,11 @@
 
 🌐 [Română](ro.md) · [Italiano](it.md) · [English](en.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Norsk](nb.md) · [Polski](pl.md)
 
+
+## 🎬 Video-Anleitung (2–3 Minuten)
+
+▶️ [Video-Anleitung ansehen](https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/video/PicoFamily-tutorial-de.mp4)
+
 ## Die beiden Apps
 
 | | **PicoFamilyKids** | **PicoFamily** |

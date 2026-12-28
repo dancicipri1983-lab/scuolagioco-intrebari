@@ -1,6 +1,6 @@
 # Întrebări ScuolaGioco
 
-📖 **Ghid pentru părinți (PicoFamilyKids + PicoFamily), 8 limbi: [ghid/](ghid/README.md)**
+📖 **Ghid pentru părinți (PicoFamilyKids + PicoFamily), 8 limbi: [ghid/](ghid/README.md)** · 🎬 **Video tutorial în 8 limbi: [video/](ghid/README.md#-video)**
 
 **Tot ce se publică trebuie să fie potrivit clasei copilului: citește CLASE.md.**
 
