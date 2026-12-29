@@ -1,16 +1,16 @@
 {
- "vc": 78,
- "vn": "11.5.3",
+ "vc": 79,
+ "vn": "11.5.4",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
  "date": "2026-12-29",
  "n": {
-  "ro": "🗑 PicoFamily se dezinstalează de pe telefonul copilului doar cu acordul tău (amprentă, cod sau PIN). 🔄 „Verifică actualizări” pe orice ecran. 🛡️ Protecție maximă opțională.",
-  "it": "🗑 PicoFamily si disinstalla dal telefono del bambino solo con il tuo permesso (impronta, codice o PIN). 🔄 «Controlla aggiornamenti» in ogni schermata. 🛡️ Protezione massima facoltativa.",
-  "en": "🗑 PicoFamily can only be uninstalled from the child’s phone with your permission (fingerprint, code or PIN). 🔄 “Check for updates” on every screen. 🛡️ Optional maximum protection.",
-  "es": "🗑 PicoFamily solo se desinstala del teléfono del niño con tu permiso (huella, código o PIN). 🔄 «Buscar actualizaciones» en todas las pantallas. 🛡️ Protección máxima opcional.",
-  "fr": "🗑 PicoFamily ne se désinstalle du téléphone de l’enfant qu’avec ton accord (empreinte, code ou PIN). 🔄 « Rechercher des mises à jour » sur chaque écran. 🛡️ Protection maximale facultative.",
-  "de": "🗑 PicoFamily lässt sich nur mit deiner Erlaubnis vom Kinderhandy deinstallieren (Fingerabdruck, Code oder PIN). 🔄 „Nach Updates suchen“ auf jedem Bildschirm. 🛡️ Optionaler maximaler Schutz.",
-  "nb": "🗑 PicoFamily kan bare avinstalleres fra barnets telefon med din tillatelse (fingeravtrykk, kode eller PIN). 🔄 «Se etter oppdateringer» på alle skjermer. 🛡️ Valgfri maksimal beskyttelse.",
-  "pl": "🗑 PicoFamily można odinstalować z telefonu dziecka tylko za twoją zgodą (odcisk palca, kod lub PIN). 🔄 „Sprawdź aktualizacje” na każdym ekranie. 🛡️ Opcjonalna maksymalna ochrona."
+  "ro": "🔗 Repară legarea telefonului copilului (răspunsul părintelui ajungea fără cod). Actualizează ambele telefoane, apoi creează un cod nou.",
+  "it": "🔗 Ripara il collegamento del telefono del bambino (la risposta del genitore arrivava senza codice). Aggiorna entrambi i telefoni, poi crea un nuovo codice.",
+  "en": "🔗 Fixes linking the child’s phone (the parent’s reply arrived without the code). Update both phones, then create a new code.",
+  "es": "🔗 Arregla la vinculación del teléfono del niño (la respuesta del padre o la madre llegaba sin código). Actualiza ambos teléfonos y crea un código nuevo.",
+  "fr": "🔗 Corrige la liaison du téléphone de l’enfant (la réponse du parent arrivait sans code). Mets à jour les deux téléphones, puis crée un nouveau code.",
+  "de": "🔗 Behebt das Verbinden des Kinderhandys (die Antwort der Eltern kam ohne Code). Aktualisiere beide Handys und erstelle dann einen neuen Code.",
+  "nb": "🔗 Retter tilkoblingen av barnets telefon (forelderens svar kom uten kode). Oppdater begge telefonene og lag så en ny kode.",
+  "pl": "🔗 Naprawia łączenie telefonu dziecka (odpowiedź rodzica przychodziła bez kodu). Zaktualizuj oba telefony, potem utwórz nowy kod."
  }
 }
