@@ -1,16 +1,16 @@
 {
- "vc": 76,
- "vn": "11.5.1",
+ "vc": 77,
+ "vn": "11.5.2",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
  "date": "2026-12-29",
  "n": {
-  "ro": "🔄 Actualizările apar și când revii în aplicație, iar „Verifică actualizări” e pe ecranul principal. Include 11.5: copii nelimitați, fiecare cu codul QR lui.",
-  "it": "🔄 Gli aggiornamenti compaiono anche quando torni nell’app e «Controlla aggiornamenti» è nella schermata principale. Include la 11.5: bambini illimitati, ognuno con il suo codice QR.",
-  "en": "🔄 Updates now also show up when you return to the app, and “Check for updates” is on the main screen. Includes 11.5: unlimited children, each with their own QR code.",
-  "es": "🔄 Las actualizaciones aparecen también al volver a la app y «Buscar actualizaciones» está en la pantalla principal. Incluye la 11.5: niños ilimitados, cada uno con su código QR.",
-  "fr": "🔄 Les mises à jour apparaissent aussi quand tu reviens dans l’appli, et « Rechercher des mises à jour » est sur l’écran principal. Inclut la 11.5 : enfants illimités, chacun avec son QR code.",
-  "de": "🔄 Updates erscheinen jetzt auch, wenn du zur App zurückkehrst, und „Nach Updates suchen“ ist auf dem Hauptbildschirm. Enthält 11.5: unbegrenzt viele Kinder, jedes mit eigenem QR-Code.",
-  "nb": "🔄 Oppdateringer vises nå også når du går tilbake til appen, og «Se etter oppdateringer» er på hovedskjermen. Inkluderer 11.5: ubegrenset antall barn, hvert med egen QR-kode.",
-  "pl": "🔄 Aktualizacje pojawiają się też po powrocie do aplikacji, a „Sprawdź aktualizacje” jest na ekranie głównym. Zawiera 11.5: dowolna liczba dzieci, każde z własnym kodem QR."
+  "ro": "🔗 Legarea telefonului copilului merge și când PicoFamily nu e deschisă pe ecranul părintelui. Include copiii nelimitați (11.5).",
+  "it": "🔗 Il collegamento del telefono del bambino funziona anche quando PicoFamily non è aperta sullo schermo del genitore. Include i bambini illimitati (11.5).",
+  "en": "🔗 Linking the child’s phone now works even when PicoFamily isn’t open on the parent’s screen. Includes unlimited children (11.5).",
+  "es": "🔗 La vinculación del teléfono del niño funciona aunque PicoFamily no esté abierta en la pantalla del padre o la madre. Incluye niños ilimitados (11.5).",
+  "fr": "🔗 La liaison du téléphone de l’enfant fonctionne même quand PicoFamily n’est pas ouverte sur l’écran du parent. Inclut les enfants illimités (11.5).",
+  "de": "🔗 Das Verbinden des Kinderhandys klappt jetzt auch, wenn PicoFamily auf dem Elternhandy nicht geöffnet ist. Enthält unbegrenzt viele Kinder (11.5).",
+  "nb": "🔗 Tilkobling av barnets telefon virker nå også når PicoFamily ikke er åpen på forelderens skjerm. Inkluderer ubegrenset antall barn (11.5).",
+  "pl": "🔗 Łączenie telefonu dziecka działa teraz także, gdy PicoFamily nie jest otwarta na ekranie rodzica. Zawiera dowolną liczbę dzieci (11.5)."
  }
 }
