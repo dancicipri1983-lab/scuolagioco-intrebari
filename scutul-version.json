@@ -1,16 +1,16 @@
 {
- "vc": 80,
- "vn": "11.5.5",
+ "vc": 81,
+ "vn": "11.5.6",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
  "date": "2026-12-29",
  "n": {
-  "ro": "🔗 Scanarea codului QR pornește legarea singură. Dacă telefonul părintelui are configurarea incompletă, îți cere PIN-ul și o reface. Actualizează ambele telefoane.",
-  "it": "🔗 La scansione del codice QR avvia da sola il collegamento. Se il telefono del genitore ha la configurazione incompleta, chiede il PIN e la rifà. Aggiorna entrambi i telefoni.",
-  "en": "🔗 Scanning the QR code now starts linking by itself. If the parent phone’s setup is incomplete, it asks for the PIN and redoes it. Update both phones.",
-  "es": "🔗 Escanear el código QR inicia la vinculación sola. Si la configuración del teléfono del padre/madre está incompleta, pide el PIN y la rehace. Actualiza ambos teléfonos.",
-  "fr": "🔗 Scanner le QR code lance la liaison tout seul. Si la configuration du téléphone parent est incomplète, il demande le PIN et la refait. Mets à jour les deux téléphones.",
-  "de": "🔗 Das Scannen des QR-Codes startet das Verbinden von selbst. Ist die Einrichtung des Elternhandys unvollständig, fragt es nach der PIN und richtet sie neu ein. Aktualisiere beide Handys.",
-  "nb": "🔗 Skanning av QR-koden starter tilkoblingen selv. Hvis forelderens telefon har ufullstendig oppsett, ber den om PIN og gjør det på nytt. Oppdater begge telefonene.",
-  "pl": "🔗 Zeskanowanie kodu QR samo rozpoczyna łączenie. Jeśli konfiguracja telefonu rodzica jest niepełna, poprosi o PIN i ją odtworzy. Zaktualizuj oba telefony."
+  "ro": "✏️ Numele copilului se scrie acum cu tastatura cu litere (nu mai cere cifre ca la PIN). Include legarea reparată (QR) și copiii nelimitați.",
+  "it": "✏️ Il nome del bambino ora si scrive con la tastiera delle lettere (non chiede più cifre come per il PIN). Include il collegamento riparato (QR) e i bambini illimitati.",
+  "en": "✏️ The child’s name is now typed with the letter keyboard (no longer asks for digits like a PIN). Includes the fixed linking (QR) and unlimited children.",
+  "es": "✏️ El nombre del niño ahora se escribe con el teclado de letras (ya no pide números como el PIN). Incluye la vinculación arreglada (QR) y niños ilimitados.",
+  "fr": "✏️ Le prénom de l’enfant se saisit maintenant avec le clavier des lettres (plus de chiffres comme pour le PIN). Inclut la liaison corrigée (QR) et les enfants illimités.",
+  "de": "✏️ Der Name des Kindes wird jetzt mit der Buchstabentastatur eingegeben (keine Ziffern mehr wie bei der PIN). Enthält das reparierte Verbinden (QR) und unbegrenzt viele Kinder.",
+  "nb": "✏️ Barnets navn skrives nå med bokstavtastaturet (ber ikke lenger om tall som ved PIN). Inkluderer reparert tilkobling (QR) og ubegrenset antall barn.",
+  "pl": "✏️ Imię dziecka wpisujesz teraz klawiaturą z literami (już nie cyframi jak PIN). Zawiera naprawione łączenie (QR) i dowolną liczbę dzieci."
  }
 }
