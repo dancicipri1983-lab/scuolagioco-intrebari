@@ -1,16 +1,16 @@
 {
- "vc": 79,
- "vn": "11.5.4",
+ "vc": 80,
+ "vn": "11.5.5",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
  "date": "2026-12-29",
  "n": {
-  "ro": "🔗 Repară legarea telefonului copilului (răspunsul părintelui ajungea fără cod). Actualizează ambele telefoane, apoi creează un cod nou.",
-  "it": "🔗 Ripara il collegamento del telefono del bambino (la risposta del genitore arrivava senza codice). Aggiorna entrambi i telefoni, poi crea un nuovo codice.",
-  "en": "🔗 Fixes linking the child’s phone (the parent’s reply arrived without the code). Update both phones, then create a new code.",
-  "es": "🔗 Arregla la vinculación del teléfono del niño (la respuesta del padre o la madre llegaba sin código). Actualiza ambos teléfonos y crea un código nuevo.",
-  "fr": "🔗 Corrige la liaison du téléphone de l’enfant (la réponse du parent arrivait sans code). Mets à jour les deux téléphones, puis crée un nouveau code.",
-  "de": "🔗 Behebt das Verbinden des Kinderhandys (die Antwort der Eltern kam ohne Code). Aktualisiere beide Handys und erstelle dann einen neuen Code.",
-  "nb": "🔗 Retter tilkoblingen av barnets telefon (forelderens svar kom uten kode). Oppdater begge telefonene og lag så en ny kode.",
-  "pl": "🔗 Naprawia łączenie telefonu dziecka (odpowiedź rodzica przychodziła bez kodu). Zaktualizuj oba telefony, potem utwórz nowy kod."
+  "ro": "🔗 Scanarea codului QR pornește legarea singură. Dacă telefonul părintelui are configurarea incompletă, îți cere PIN-ul și o reface. Actualizează ambele telefoane.",
+  "it": "🔗 La scansione del codice QR avvia da sola il collegamento. Se il telefono del genitore ha la configurazione incompleta, chiede il PIN e la rifà. Aggiorna entrambi i telefoni.",
+  "en": "🔗 Scanning the QR code now starts linking by itself. If the parent phone’s setup is incomplete, it asks for the PIN and redoes it. Update both phones.",
+  "es": "🔗 Escanear el código QR inicia la vinculación sola. Si la configuración del teléfono del padre/madre está incompleta, pide el PIN y la rehace. Actualiza ambos teléfonos.",
+  "fr": "🔗 Scanner le QR code lance la liaison tout seul. Si la configuration du téléphone parent est incomplète, il demande le PIN et la refait. Mets à jour les deux téléphones.",
+  "de": "🔗 Das Scannen des QR-Codes startet das Verbinden von selbst. Ist die Einrichtung des Elternhandys unvollständig, fragt es nach der PIN und richtet sie neu ein. Aktualisiere beide Handys.",
+  "nb": "🔗 Skanning av QR-koden starter tilkoblingen selv. Hvis forelderens telefon har ufullstendig oppsett, ber den om PIN og gjør det på nytt. Oppdater begge telefonene.",
+  "pl": "🔗 Zeskanowanie kodu QR samo rozpoczyna łączenie. Jeśli konfiguracja telefonu rodzica jest niepełna, poprosi o PIN i ją odtworzy. Zaktualizuj oba telefony."
  }
 }
