@@ -1,16 +1,16 @@
 {
- "vc": 77,
- "vn": "11.5.2",
+ "vc": 78,
+ "vn": "11.5.3",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
  "date": "2026-12-29",
  "n": {
-  "ro": "🔗 Legarea telefonului copilului merge și când PicoFamily nu e deschisă pe ecranul părintelui. Include copiii nelimitați (11.5).",
-  "it": "🔗 Il collegamento del telefono del bambino funziona anche quando PicoFamily non è aperta sullo schermo del genitore. Include i bambini illimitati (11.5).",
-  "en": "🔗 Linking the child’s phone now works even when PicoFamily isn’t open on the parent’s screen. Includes unlimited children (11.5).",
-  "es": "🔗 La vinculación del teléfono del niño funciona aunque PicoFamily no esté abierta en la pantalla del padre o la madre. Incluye niños ilimitados (11.5).",
-  "fr": "🔗 La liaison du téléphone de l’enfant fonctionne même quand PicoFamily n’est pas ouverte sur l’écran du parent. Inclut les enfants illimités (11.5).",
-  "de": "🔗 Das Verbinden des Kinderhandys klappt jetzt auch, wenn PicoFamily auf dem Elternhandy nicht geöffnet ist. Enthält unbegrenzt viele Kinder (11.5).",
-  "nb": "🔗 Tilkobling av barnets telefon virker nå også når PicoFamily ikke er åpen på forelderens skjerm. Inkluderer ubegrenset antall barn (11.5).",
-  "pl": "🔗 Łączenie telefonu dziecka działa teraz także, gdy PicoFamily nie jest otwarta na ekranie rodzica. Zawiera dowolną liczbę dzieci (11.5)."
+  "ro": "🗑 PicoFamily se dezinstalează de pe telefonul copilului doar cu acordul tău (amprentă, cod sau PIN). 🔄 „Verifică actualizări” pe orice ecran. 🛡️ Protecție maximă opțională.",
+  "it": "🗑 PicoFamily si disinstalla dal telefono del bambino solo con il tuo permesso (impronta, codice o PIN). 🔄 «Controlla aggiornamenti» in ogni schermata. 🛡️ Protezione massima facoltativa.",
+  "en": "🗑 PicoFamily can only be uninstalled from the child’s phone with your permission (fingerprint, code or PIN). 🔄 “Check for updates” on every screen. 🛡️ Optional maximum protection.",
+  "es": "🗑 PicoFamily solo se desinstala del teléfono del niño con tu permiso (huella, código o PIN). 🔄 «Buscar actualizaciones» en todas las pantallas. 🛡️ Protección máxima opcional.",
+  "fr": "🗑 PicoFamily ne se désinstalle du téléphone de l’enfant qu’avec ton accord (empreinte, code ou PIN). 🔄 « Rechercher des mises à jour » sur chaque écran. 🛡️ Protection maximale facultative.",
+  "de": "🗑 PicoFamily lässt sich nur mit deiner Erlaubnis vom Kinderhandy deinstallieren (Fingerabdruck, Code oder PIN). 🔄 „Nach Updates suchen“ auf jedem Bildschirm. 🛡️ Optionaler maximaler Schutz.",
+  "nb": "🗑 PicoFamily kan bare avinstalleres fra barnets telefon med din tillatelse (fingeravtrykk, kode eller PIN). 🔄 «Se etter oppdateringer» på alle skjermer. 🛡️ Valgfri maksimal beskyttelse.",
+  "pl": "🗑 PicoFamily można odinstalować z telefonu dziecka tylko za twoją zgodą (odcisk palca, kod lub PIN). 🔄 „Sprawdź aktualizacje” na każdym ekranie. 🛡️ Opcjonalna maksymalna ochrona."
  }
 }
