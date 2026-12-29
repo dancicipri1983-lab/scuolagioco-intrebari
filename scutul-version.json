@@ -1,16 +1,16 @@
 {
- "vc": 75,
- "vn": "11.5",
+ "vc": 76,
+ "vn": "11.5.1",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
  "date": "2026-12-29",
  "n": {
-  "ro": "👨‍👩‍👧‍👦 Nou: copii nelimitați. Fiecare copil cu codul QR lui, nume, reguli și jurnal separate; „Blochează toți” dintr-o apăsare. Actualizează și telefoanele copiilor.",
-  "it": "👨‍👩‍👧‍👦 Novità: bambini illimitati. Ogni bambino con il suo codice QR, nome, regole e diario separati; «Blocca tutti» con un tocco. Aggiorna anche i telefoni dei bambini.",
-  "en": "👨‍👩‍👧‍👦 New: unlimited children. Each child has their own QR code, name, rules and log; “Lock all” with one tap. Update the children’s phones too.",
-  "es": "👨‍👩‍👧‍👦 Novedad: niños ilimitados. Cada niño con su código QR, nombre, reglas y registro propios; «Bloquear todos» con un toque. Actualiza también los teléfonos de los niños.",
-  "fr": "👨‍👩‍👧‍👦 Nouveau : enfants illimités. Chaque enfant a son QR code, son prénom, ses règles et son journal ; « Tout bloquer » d’un geste. Mets aussi à jour les téléphones des enfants.",
-  "de": "👨‍👩‍👧‍👦 Neu: unbegrenzt viele Kinder. Jedes Kind mit eigenem QR-Code, Namen, Regeln und Protokoll; „Alle sperren“ mit einem Tipp. Aktualisiere auch die Kinderhandys.",
-  "nb": "👨‍👩‍👧‍👦 Nytt: ubegrenset antall barn. Hvert barn med egen QR-kode, navn, regler og logg; «Lås alle» med ett trykk. Oppdater også barnas telefoner.",
-  "pl": "👨‍👩‍👧‍👦 Nowość: dowolna liczba dzieci. Każde dziecko ma własny kod QR, imię, zasady i dziennik; „Zablokuj wszystkie” jednym dotknięciem. Zaktualizuj też telefony dzieci."
+  "ro": "🔄 Actualizările apar și când revii în aplicație, iar „Verifică actualizări” e pe ecranul principal. Include 11.5: copii nelimitați, fiecare cu codul QR lui.",
+  "it": "🔄 Gli aggiornamenti compaiono anche quando torni nell’app e «Controlla aggiornamenti» è nella schermata principale. Include la 11.5: bambini illimitati, ognuno con il suo codice QR.",
+  "en": "🔄 Updates now also show up when you return to the app, and “Check for updates” is on the main screen. Includes 11.5: unlimited children, each with their own QR code.",
+  "es": "🔄 Las actualizaciones aparecen también al volver a la app y «Buscar actualizaciones» está en la pantalla principal. Incluye la 11.5: niños ilimitados, cada uno con su código QR.",
+  "fr": "🔄 Les mises à jour apparaissent aussi quand tu reviens dans l’appli, et « Rechercher des mises à jour » est sur l’écran principal. Inclut la 11.5 : enfants illimités, chacun avec son QR code.",
+  "de": "🔄 Updates erscheinen jetzt auch, wenn du zur App zurückkehrst, und „Nach Updates suchen“ ist auf dem Hauptbildschirm. Enthält 11.5: unbegrenzt viele Kinder, jedes mit eigenem QR-Code.",
+  "nb": "🔄 Oppdateringer vises nå også når du går tilbake til appen, og «Se etter oppdateringer» er på hovedskjermen. Inkluderer 11.5: ubegrenset antall barn, hvert med egen QR-kode.",
+  "pl": "🔄 Aktualizacje pojawiają się też po powrocie do aplikacji, a „Sprawdź aktualizacje” jest na ekranie głównym. Zawiera 11.5: dowolna liczba dzieci, każde z własnym kodem QR."
  }
 }
