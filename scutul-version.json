@@ -1,16 +1,16 @@
 {
- "vc": 81,
- "vn": "11.5.6",
+ "vc": 84,
+ "vn": "11.5.9",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "n": {
-  "ro": "✏️ Numele copilului se scrie acum cu tastatura cu litere (nu mai cere cifre ca la PIN). Include legarea reparată (QR) și copiii nelimitați.",
-  "it": "✏️ Il nome del bambino ora si scrive con la tastiera delle lettere (non chiede più cifre come per il PIN). Include il collegamento riparato (QR) e i bambini illimitati.",
-  "en": "✏️ The child’s name is now typed with the letter keyboard (no longer asks for digits like a PIN). Includes the fixed linking (QR) and unlimited children.",
-  "es": "✏️ El nombre del niño ahora se escribe con el teclado de letras (ya no pide números como el PIN). Incluye la vinculación arreglada (QR) y niños ilimitados.",
-  "fr": "✏️ Le prénom de l’enfant se saisit maintenant avec le clavier des lettres (plus de chiffres comme pour le PIN). Inclut la liaison corrigée (QR) et les enfants illimités.",
-  "de": "✏️ Der Name des Kindes wird jetzt mit der Buchstabentastatur eingegeben (keine Ziffern mehr wie bei der PIN). Enthält das reparierte Verbinden (QR) und unbegrenzt viele Kinder.",
-  "nb": "✏️ Barnets navn skrives nå med bokstavtastaturet (ber ikke lenger om tall som ved PIN). Inkluderer reparert tilkobling (QR) og ubegrenset antall barn.",
-  "pl": "✏️ Imię dziecka wpisujesz teraz klawiaturą z literami (już nie cyframi jak PIN). Zawiera naprawione łączenie (QR) i dowolną liczbę dzieci."
+  "ro": "📲 Copilul instalează aplicații doar cu acordul tău (vezi numele aplicației cerute și instalate). ⏻ Poți opri telefonul copilului: merg doar apelurile și mesajele. Actualizează ambele telefoane.",
+  "it": "📲 Il bambino installa app solo con il tuo permesso (vedi il nome dell’app richiesta e installata). ⏻ Puoi spegnere il telefono del bambino: funzionano solo chiamate e messaggi. Aggiorna entrambi i telefoni.",
+  "en": "📲 The child installs apps only with your permission (you see the name of the requested and installed app). ⏻ You can turn off the child’s phone: only calls and messages work. Update both phones.",
+  "es": "📲 El niño instala apps solo con tu permiso (ves el nombre de la app pedida e instalada). ⏻ Puedes apagar el teléfono del niño: solo funcionan llamadas y mensajes. Actualiza ambos teléfonos.",
+  "fr": "📲 L’enfant installe des applis seulement avec ton accord (tu vois le nom de l’appli demandée et installée). ⏻ Tu peux éteindre le téléphone de l’enfant : seuls les appels et messages fonctionnent. Mets à jour les deux téléphones.",
+  "de": "📲 Das Kind installiert Apps nur mit deiner Erlaubnis (du siehst den Namen der gewünschten und installierten App). ⏻ Du kannst das Kinderhandy ausschalten: Nur Anrufe und Nachrichten funktionieren. Aktualisiere beide Handys.",
+  "nb": "📲 Barnet installerer apper bare med din tillatelse (du ser navnet på appen som ønskes og installeres). ⏻ Du kan slå av barnets telefon: bare samtaler og meldinger virker. Oppdater begge telefonene.",
+  "pl": "📲 Dziecko instaluje aplikacje tylko za twoją zgodą (widzisz nazwę żądanej i zainstalowanej aplikacji). ⏻ Możesz wyłączyć telefon dziecka: działają tylko połączenia i wiadomości. Zaktualizuj oba telefony."
  }
 }
