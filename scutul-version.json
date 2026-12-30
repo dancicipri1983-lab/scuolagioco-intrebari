@@ -1,16 +1,16 @@
 {
- "vc": 86,
- "vn": "11.6.1",
+ "vc": 87,
+ "vn": "11.6.2",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
  "date": "2026-12-30",
  "n": {
-  "ro": "🔔 Cererile și alertele copilului apar pe ecranul părintelui, chiar și în stand-by (ecranul se aprinde). Include aplicațiile noi cu acordul tău și oprirea telefonului copilului.",
-  "it": "🔔 Le richieste e gli avvisi del bambino appaiono sullo schermo del genitore, anche in stand-by (lo schermo si accende). Include le nuove app con il tuo permesso e lo spegnimento del telefono del bambino.",
-  "en": "🔔 The child’s requests and alerts appear on the parent’s screen, even in standby (the screen turns on). Includes new apps with your permission and turning off the child’s phone.",
-  "es": "🔔 Las peticiones y alertas del niño aparecen en la pantalla del padre o la madre, incluso en reposo (la pantalla se enciende). Incluye apps nuevas con tu permiso y apagar el teléfono del niño.",
-  "fr": "🔔 Les demandes et alertes de l’enfant s’affichent sur l’écran du parent, même en veille (l’écran s’allume). Inclut les nouvelles applis avec ton accord et l’extinction du téléphone de l’enfant.",
-  "de": "🔔 Anfragen und Warnungen des Kindes erscheinen auf dem Elternbildschirm, auch im Standby (der Bildschirm geht an). Enthält neue Apps mit deiner Erlaubnis und das Ausschalten des Kinderhandys.",
-  "nb": "🔔 Barnets forespørsler og varsler vises på forelderens skjerm, også i hvilemodus (skjermen slås på). Inkluderer nye apper med din tillatelse og avslåing av barnets telefon.",
-  "pl": "🔔 Prośby i alerty dziecka pojawiają się na ekranie rodzica, także w trybie czuwania (ekran się włącza). Zawiera nowe aplikacje za twoją zgodą i wyłączanie telefonu dziecka."
+  "ro": "⏻ Telefonul oprit de părinte nu mai poate fi deblocat de copil (fără „Închide”, ecranul principal blocat); merg doar apelurile și mesajele. Actualizează telefonul copilului.",
+  "it": "⏻ Il telefono spento dal genitore non può più essere sbloccato dal bambino (niente «Chiudi», schermata home bloccata); funzionano solo chiamate e messaggi. Aggiorna il telefono del bambino.",
+  "en": "⏻ A phone turned off by the parent can no longer be unlocked by the child (no “Close”, home screen blocked); only calls and messages work. Update the child’s phone.",
+  "es": "⏻ El teléfono apagado por el padre o la madre ya no lo puede desbloquear el niño (sin «Cerrar», pantalla de inicio bloqueada); solo funcionan llamadas y mensajes. Actualiza el teléfono del niño.",
+  "fr": "⏻ Le téléphone éteint par le parent ne peut plus être débloqué par l’enfant (pas de « Fermer », écran d’accueil bloqué) ; seuls les appels et messages fonctionnent. Mets à jour le téléphone de l’enfant.",
+  "de": "⏻ Ein von den Eltern ausgeschaltetes Handy kann das Kind nicht mehr entsperren (kein „Schließen“, Startbildschirm gesperrt); nur Anrufe und Nachrichten funktionieren. Aktualisiere das Kinderhandy.",
+  "nb": "⏻ En telefon som forelderen har slått av, kan ikke lenger låses opp av barnet (ingen «Lukk», startskjermen blokkert); bare samtaler og meldinger virker. Oppdater barnets telefon.",
+  "pl": "⏻ Telefonu wyłączonego przez rodzica dziecko nie może już odblokować (bez „Zamknij”, ekran główny zablokowany); działają tylko połączenia i wiadomości. Zaktualizuj telefon dziecka."
  }
 }
