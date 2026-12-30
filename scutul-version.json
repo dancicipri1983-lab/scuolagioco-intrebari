@@ -1,16 +1,16 @@
 {
- "vc": 89,
- "vn": "11.6.4",
+ "vc": 90,
+ "vn": "11.6.5",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
  "date": "2026-12-30",
  "n": {
-  "ro": "🗑 Poți dezinstala aplicații de pe telefonul copilului direct de pe telefonul tău („📱 Aplicațiile de pe telefon”). Actualizează ambele telefoane.",
-  "it": "🗑 Puoi disinstallare app dal telefono del bambino direttamente dal tuo telefono («📱 App sul telefono»). Aggiorna entrambi i telefoni.",
-  "en": "🗑 You can uninstall apps from the child’s phone right from your phone (“📱 Apps on the phone”). Update both phones.",
-  "es": "🗑 Puedes desinstalar apps del teléfono del niño directamente desde tu teléfono («📱 Apps del teléfono»). Actualiza ambos teléfonos.",
-  "fr": "🗑 Tu peux désinstaller des applis du téléphone de l’enfant directement depuis ton téléphone (« 📱 Applis du téléphone »). Mets à jour les deux téléphones.",
-  "de": "🗑 Du kannst Apps vom Kinderhandy direkt von deinem Handy aus deinstallieren („📱 Apps auf dem Handy“). Aktualisiere beide Handys.",
-  "nb": "🗑 Du kan avinstallere apper fra barnets telefon rett fra din telefon («📱 Apper på telefonen»). Oppdater begge telefonene.",
-  "pl": "🗑 Możesz odinstalować aplikacje z telefonu dziecka prosto ze swojego telefonu („📱 Aplikacje na telefonie”). Zaktualizuj oba telefony."
+  "ro": "🌙 La ora de culcare se blochează toate aplicațiile (rămân apelurile, mesajele, alarma). 🗑 Dezinstalarea de la distanță se confirmă singură pe mai multe telefoane. Actualizează ambele telefoane.",
+  "it": "🌙 All’ora di dormire si bloccano tutte le app (restano chiamate, messaggi, sveglia). 🗑 La disinstallazione a distanza si conferma da sola su più telefoni. Aggiorna entrambi i telefoni.",
+  "en": "🌙 At bedtime all apps are blocked (calls, messages and the alarm stay). 🗑 Remote uninstall now confirms itself on more phones. Update both phones.",
+  "es": "🌙 A la hora de dormir se bloquean todas las apps (quedan llamadas, mensajes y despertador). 🗑 La desinstalación a distancia se confirma sola en más teléfonos. Actualiza ambos teléfonos.",
+  "fr": "🌙 À l’heure du coucher, toutes les applis sont bloquées (restent appels, messages, réveil). 🗑 La désinstallation à distance se confirme toute seule sur plus de téléphones. Mets à jour les deux téléphones.",
+  "de": "🌙 Zur Schlafenszeit werden alle Apps gesperrt (Anrufe, Nachrichten und Wecker bleiben). 🗑 Die Deinstallation aus der Ferne bestätigt sich auf mehr Handys selbst. Aktualisiere beide Handys.",
+  "nb": "🌙 Ved leggetid blokkeres alle apper (samtaler, meldinger og alarm virker). 🗑 Avinstallering på avstand bekreftes nå selv på flere telefoner. Oppdater begge telefonene.",
+  "pl": "🌙 W porze snu blokowane są wszystkie aplikacje (zostają połączenia, wiadomości, budzik). 🗑 Zdalne odinstalowanie samo się potwierdza na większej liczbie telefonów. Zaktualizuj oba telefony."
  }
 }
