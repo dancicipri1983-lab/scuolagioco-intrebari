@@ -1,16 +1,16 @@
 {
- "vc": 88,
- "vn": "11.6.3",
+ "vc": 89,
+ "vn": "11.6.4",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
  "date": "2026-12-30",
  "n": {
-  "ro": "💬 Cu telefonul oprit, copilul îți poate scrie prin PicoFamily (mesaj liber sau gata făcut); mesajul îți apare pe ecran. Actualizează ambele telefoane.",
-  "it": "💬 Con il telefono spento, il bambino può scriverti tramite PicoFamily (messaggio libero o già pronto); il messaggio appare sul tuo schermo. Aggiorna entrambi i telefoni.",
-  "en": "💬 With the phone turned off, the child can write to you through PicoFamily (own text or a ready message); it appears on your screen. Update both phones.",
-  "es": "💬 Con el teléfono apagado, el niño puede escribirte por PicoFamily (mensaje libre o ya preparado); aparece en tu pantalla. Actualiza ambos teléfonos.",
-  "fr": "💬 Téléphone éteint, l’enfant peut t’écrire via PicoFamily (message libre ou tout prêt) ; il s’affiche sur ton écran. Mets à jour les deux téléphones.",
-  "de": "💬 Bei ausgeschaltetem Handy kann das Kind dir über PicoFamily schreiben (eigener Text oder fertige Nachricht); sie erscheint auf deinem Bildschirm. Aktualisiere beide Handys.",
-  "nb": "💬 Når telefonen er slått av, kan barnet skrive til deg via PicoFamily (egen tekst eller ferdig melding); den vises på skjermen din. Oppdater begge telefonene.",
-  "pl": "💬 Przy wyłączonym telefonie dziecko może napisać do ciebie przez PicoFamily (własny tekst lub gotowa wiadomość); pojawi się na twoim ekranie. Zaktualizuj oba telefony."
+  "ro": "🗑 Poți dezinstala aplicații de pe telefonul copilului direct de pe telefonul tău („📱 Aplicațiile de pe telefon”). Actualizează ambele telefoane.",
+  "it": "🗑 Puoi disinstallare app dal telefono del bambino direttamente dal tuo telefono («📱 App sul telefono»). Aggiorna entrambi i telefoni.",
+  "en": "🗑 You can uninstall apps from the child’s phone right from your phone (“📱 Apps on the phone”). Update both phones.",
+  "es": "🗑 Puedes desinstalar apps del teléfono del niño directamente desde tu teléfono («📱 Apps del teléfono»). Actualiza ambos teléfonos.",
+  "fr": "🗑 Tu peux désinstaller des applis du téléphone de l’enfant directement depuis ton téléphone (« 📱 Applis du téléphone »). Mets à jour les deux téléphones.",
+  "de": "🗑 Du kannst Apps vom Kinderhandy direkt von deinem Handy aus deinstallieren („📱 Apps auf dem Handy“). Aktualisiere beide Handys.",
+  "nb": "🗑 Du kan avinstallere apper fra barnets telefon rett fra din telefon («📱 Apper på telefonen»). Oppdater begge telefonene.",
+  "pl": "🗑 Możesz odinstalować aplikacje z telefonu dziecka prosto ze swojego telefonu („📱 Aplikacje na telefonie”). Zaktualizuj oba telefony."
  }
 }
