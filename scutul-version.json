@@ -1,16 +1,16 @@
 {
- "vc": 87,
- "vn": "11.6.2",
+ "vc": 88,
+ "vn": "11.6.3",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
  "date": "2026-12-30",
  "n": {
-  "ro": "⏻ Telefonul oprit de părinte nu mai poate fi deblocat de copil (fără „Închide”, ecranul principal blocat); merg doar apelurile și mesajele. Actualizează telefonul copilului.",
-  "it": "⏻ Il telefono spento dal genitore non può più essere sbloccato dal bambino (niente «Chiudi», schermata home bloccata); funzionano solo chiamate e messaggi. Aggiorna il telefono del bambino.",
-  "en": "⏻ A phone turned off by the parent can no longer be unlocked by the child (no “Close”, home screen blocked); only calls and messages work. Update the child’s phone.",
-  "es": "⏻ El teléfono apagado por el padre o la madre ya no lo puede desbloquear el niño (sin «Cerrar», pantalla de inicio bloqueada); solo funcionan llamadas y mensajes. Actualiza el teléfono del niño.",
-  "fr": "⏻ Le téléphone éteint par le parent ne peut plus être débloqué par l’enfant (pas de « Fermer », écran d’accueil bloqué) ; seuls les appels et messages fonctionnent. Mets à jour le téléphone de l’enfant.",
-  "de": "⏻ Ein von den Eltern ausgeschaltetes Handy kann das Kind nicht mehr entsperren (kein „Schließen“, Startbildschirm gesperrt); nur Anrufe und Nachrichten funktionieren. Aktualisiere das Kinderhandy.",
-  "nb": "⏻ En telefon som forelderen har slått av, kan ikke lenger låses opp av barnet (ingen «Lukk», startskjermen blokkert); bare samtaler og meldinger virker. Oppdater barnets telefon.",
-  "pl": "⏻ Telefonu wyłączonego przez rodzica dziecko nie może już odblokować (bez „Zamknij”, ekran główny zablokowany); działają tylko połączenia i wiadomości. Zaktualizuj telefon dziecka."
+  "ro": "💬 Cu telefonul oprit, copilul îți poate scrie prin PicoFamily (mesaj liber sau gata făcut); mesajul îți apare pe ecran. Actualizează ambele telefoane.",
+  "it": "💬 Con il telefono spento, il bambino può scriverti tramite PicoFamily (messaggio libero o già pronto); il messaggio appare sul tuo schermo. Aggiorna entrambi i telefoni.",
+  "en": "💬 With the phone turned off, the child can write to you through PicoFamily (own text or a ready message); it appears on your screen. Update both phones.",
+  "es": "💬 Con el teléfono apagado, el niño puede escribirte por PicoFamily (mensaje libre o ya preparado); aparece en tu pantalla. Actualiza ambos teléfonos.",
+  "fr": "💬 Téléphone éteint, l’enfant peut t’écrire via PicoFamily (message libre ou tout prêt) ; il s’affiche sur ton écran. Mets à jour les deux téléphones.",
+  "de": "💬 Bei ausgeschaltetem Handy kann das Kind dir über PicoFamily schreiben (eigener Text oder fertige Nachricht); sie erscheint auf deinem Bildschirm. Aktualisiere beide Handys.",
+  "nb": "💬 Når telefonen er slått av, kan barnet skrive til deg via PicoFamily (egen tekst eller ferdig melding); den vises på skjermen din. Oppdater begge telefonene.",
+  "pl": "💬 Przy wyłączonym telefonie dziecko może napisać do ciebie przez PicoFamily (własny tekst lub gotowa wiadomość); pojawi się na twoim ekranie. Zaktualizuj oba telefony."
  }
 }
