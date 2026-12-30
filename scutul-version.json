@@ -1,16 +1,16 @@
 {
- "vc": 85,
- "vn": "11.6",
+ "vc": 86,
+ "vn": "11.6.1",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
  "date": "2026-12-30",
  "n": {
-  "ro": "📲 Actualizările aplicațiilor merg normal; o aplicație nouă instalată de copil rămâne blocată până o aprobi (vezi numele ei). ⏻ Poți opri telefonul copilului.",
-  "it": "📲 Gli aggiornamenti delle app funzionano normalmente; una nuova app installata dal bambino resta bloccata finché non la approvi (ne vedi il nome). ⏻ Puoi spegnere il telefono del bambino.",
-  "en": "📲 App updates work normally; a new app installed by the child stays blocked until you approve it (you see its name). ⏻ You can turn off the child’s phone.",
-  "es": "📲 Las actualizaciones funcionan con normalidad; una app nueva instalada por el niño sigue bloqueada hasta que la apruebes (ves su nombre). ⏻ Puedes apagar el teléfono del niño.",
-  "fr": "📲 Les mises à jour fonctionnent normalement ; une nouvelle appli installée par l’enfant reste bloquée jusqu’à ce que tu l’approuves (tu vois son nom). ⏻ Tu peux éteindre le téléphone de l’enfant.",
-  "de": "📲 App-Updates funktionieren normal; eine neue App des Kindes bleibt gesperrt, bis du sie erlaubst (du siehst ihren Namen). ⏻ Du kannst das Kinderhandy ausschalten.",
-  "nb": "📲 Appoppdateringer fungerer som vanlig; en ny app barnet installerer forblir blokkert til du godkjenner den (du ser navnet). ⏻ Du kan slå av barnets telefon.",
-  "pl": "📲 Aktualizacje działają normalnie; nowa aplikacja zainstalowana przez dziecko pozostaje zablokowana, dopóki jej nie zatwierdzisz (widzisz nazwę). ⏻ Możesz wyłączyć telefon dziecka."
+  "ro": "🔔 Cererile și alertele copilului apar pe ecranul părintelui, chiar și în stand-by (ecranul se aprinde). Include aplicațiile noi cu acordul tău și oprirea telefonului copilului.",
+  "it": "🔔 Le richieste e gli avvisi del bambino appaiono sullo schermo del genitore, anche in stand-by (lo schermo si accende). Include le nuove app con il tuo permesso e lo spegnimento del telefono del bambino.",
+  "en": "🔔 The child’s requests and alerts appear on the parent’s screen, even in standby (the screen turns on). Includes new apps with your permission and turning off the child’s phone.",
+  "es": "🔔 Las peticiones y alertas del niño aparecen en la pantalla del padre o la madre, incluso en reposo (la pantalla se enciende). Incluye apps nuevas con tu permiso y apagar el teléfono del niño.",
+  "fr": "🔔 Les demandes et alertes de l’enfant s’affichent sur l’écran du parent, même en veille (l’écran s’allume). Inclut les nouvelles applis avec ton accord et l’extinction du téléphone de l’enfant.",
+  "de": "🔔 Anfragen und Warnungen des Kindes erscheinen auf dem Elternbildschirm, auch im Standby (der Bildschirm geht an). Enthält neue Apps mit deiner Erlaubnis und das Ausschalten des Kinderhandys.",
+  "nb": "🔔 Barnets forespørsler og varsler vises på forelderens skjerm, også i hvilemodus (skjermen slås på). Inkluderer nye apper med din tillatelse og avslåing av barnets telefon.",
+  "pl": "🔔 Prośby i alerty dziecka pojawiają się na ekranie rodzica, także w trybie czuwania (ekran się włącza). Zawiera nowe aplikacje za twoją zgodą i wyłączanie telefonu dziecka."
  }
 }
