@@ -1,16 +1,16 @@
 {
- "vc": 91,
- "vn": "11.6.6",
+ "vc": 92,
+ "vn": "11.7",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
  "date": "2026-12-31",
  "n": {
-  "ro": "🚀 Aviz mare de actualizare, cu butonul „Actualizează acum”; bara de descărcare nu mai dispare când se redesenează ecranul.",
-  "it": "🚀 Grande avviso di aggiornamento con il pulsante «Aggiorna ora»; la barra del download non sparisce più quando lo schermo si ridisegna.",
-  "en": "🚀 Big update notice with an “Update now” button; the download bar no longer disappears when the screen redraws.",
-  "es": "🚀 Gran aviso de actualización con el botón «Actualizar ahora»; la barra de descarga ya no desaparece cuando se redibuja la pantalla.",
-  "fr": "🚀 Grand avis de mise à jour avec le bouton « Mettre à jour » ; la barre de téléchargement ne disparaît plus quand l’écran se redessine.",
-  "de": "🚀 Großer Update-Hinweis mit „Jetzt aktualisieren“; der Download-Balken verschwindet nicht mehr, wenn der Bildschirm neu gezeichnet wird.",
-  "nb": "🚀 Stort oppdateringsvarsel med knappen «Oppdater nå»; nedlastingslinjen forsvinner ikke lenger når skjermen tegnes på nytt.",
-  "pl": "🚀 Duże powiadomienie o aktualizacji z przyciskiem „Aktualizuj teraz”; pasek pobierania już nie znika przy odświeżeniu ekranu."
+  "ro": "📊 Timp pe telefon: vezi cât a stat copilul pe telefon, la ce ore și cât pe fiecare aplicație (azi, orice zi din ultima săptămână sau 7 zile). ⬆️ Actualizezi PicoFamily pe telefonul copilului de pe telefonul tău.",
+  "it": "📊 Tempo al telefono: vedi quanto è stato al telefono il bambino, a che ore e quanto su ogni app (oggi, un giorno dell’ultima settimana o 7 giorni). ⬆️ Aggiorni PicoFamily sul telefono del bambino dal tuo telefono.",
+  "en": "📊 Screen time: see how long your child was on the phone, at what times and how long on each app (today, any day of the last week or 7 days). ⬆️ Update PicoFamily on the child’s phone from your phone.",
+  "es": "📊 Tiempo de pantalla: ves cuánto estuvo el niño con el teléfono, a qué horas y cuánto en cada app (hoy, cualquier día de la última semana o 7 días). ⬆️ Actualizas PicoFamily en el teléfono del niño desde el tuyo.",
+  "fr": "📊 Temps d’écran : vois combien de temps l’enfant a passé sur le téléphone, à quelles heures et sur chaque appli (aujourd’hui, un jour de la dernière semaine ou 7 jours). ⬆️ Mets à jour PicoFamily sur le téléphone de l’enfant depuis le tien.",
+  "de": "📊 Bildschirmzeit: Sieh, wie lange dein Kind am Handy war, zu welchen Uhrzeiten und wie lange in jeder App (heute, ein Tag der letzten Woche oder 7 Tage). ⬆️ Aktualisiere PicoFamily auf dem Handy des Kindes von deinem Handy aus.",
+  "nb": "📊 Skjermtid: se hvor lenge barnet var på telefonen, når og hvor lenge i hver app (i dag, en dag siste uke eller 7 dager). ⬆️ Oppdater PicoFamily på barnets telefon fra din telefon.",
+  "pl": "📊 Czas przed ekranem: zobacz, ile dziecko siedziało przy telefonie, o których godzinach i ile w każdej aplikacji (dziś, dowolny dzień z ostatniego tygodnia lub 7 dni). ⬆️ Aktualizujesz PicoFamily na telefonie dziecka ze swojego telefonu."
  }
 }
