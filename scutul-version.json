@@ -1,16 +1,16 @@
 {
- "vc": 90,
- "vn": "11.6.5",
+ "vc": 91,
+ "vn": "11.6.6",
  "url": "https://raw.githubusercontent.com/dancicipri1983-lab/scuolagioco-intrebari/main/apk/PicoFamily.apk",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "n": {
-  "ro": "🌙 La ora de culcare se blochează toate aplicațiile (rămân apelurile, mesajele, alarma). 🗑 Dezinstalarea de la distanță se confirmă singură pe mai multe telefoane. Actualizează ambele telefoane.",
-  "it": "🌙 All’ora di dormire si bloccano tutte le app (restano chiamate, messaggi, sveglia). 🗑 La disinstallazione a distanza si conferma da sola su più telefoni. Aggiorna entrambi i telefoni.",
-  "en": "🌙 At bedtime all apps are blocked (calls, messages and the alarm stay). 🗑 Remote uninstall now confirms itself on more phones. Update both phones.",
-  "es": "🌙 A la hora de dormir se bloquean todas las apps (quedan llamadas, mensajes y despertador). 🗑 La desinstalación a distancia se confirma sola en más teléfonos. Actualiza ambos teléfonos.",
-  "fr": "🌙 À l’heure du coucher, toutes les applis sont bloquées (restent appels, messages, réveil). 🗑 La désinstallation à distance se confirme toute seule sur plus de téléphones. Mets à jour les deux téléphones.",
-  "de": "🌙 Zur Schlafenszeit werden alle Apps gesperrt (Anrufe, Nachrichten und Wecker bleiben). 🗑 Die Deinstallation aus der Ferne bestätigt sich auf mehr Handys selbst. Aktualisiere beide Handys.",
-  "nb": "🌙 Ved leggetid blokkeres alle apper (samtaler, meldinger og alarm virker). 🗑 Avinstallering på avstand bekreftes nå selv på flere telefoner. Oppdater begge telefonene.",
-  "pl": "🌙 W porze snu blokowane są wszystkie aplikacje (zostają połączenia, wiadomości, budzik). 🗑 Zdalne odinstalowanie samo się potwierdza na większej liczbie telefonów. Zaktualizuj oba telefony."
+  "ro": "🚀 Aviz mare de actualizare, cu butonul „Actualizează acum”; bara de descărcare nu mai dispare când se redesenează ecranul.",
+  "it": "🚀 Grande avviso di aggiornamento con il pulsante «Aggiorna ora»; la barra del download non sparisce più quando lo schermo si ridisegna.",
+  "en": "🚀 Big update notice with an “Update now” button; the download bar no longer disappears when the screen redraws.",
+  "es": "🚀 Gran aviso de actualización con el botón «Actualizar ahora»; la barra de descarga ya no desaparece cuando se redibuja la pantalla.",
+  "fr": "🚀 Grand avis de mise à jour avec le bouton « Mettre à jour » ; la barre de téléchargement ne disparaît plus quand l’écran se redessine.",
+  "de": "🚀 Großer Update-Hinweis mit „Jetzt aktualisieren“; der Download-Balken verschwindet nicht mehr, wenn der Bildschirm neu gezeichnet wird.",
+  "nb": "🚀 Stort oppdateringsvarsel med knappen «Oppdater nå»; nedlastingslinjen forsvinner ikke lenger når skjermen tegnes på nytt.",
+  "pl": "🚀 Duże powiadomienie o aktualizacji z przyciskiem „Aktualizuj teraz”; pasek pobierania już nie znika przy odświeżeniu ekranu."
  }
 }
